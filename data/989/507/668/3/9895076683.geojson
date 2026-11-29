@@ -9,6 +9,18 @@
     "geom:bbox":"43.4808,15.84243,43.4808,15.84243",
     "geom:latitude":15.84243,
     "geom:longitude":43.4808,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ad Dakamah",
+    "gn:country_code":"YE",
+    "gn:dem":1351,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027554,
+    "gn:latitude":15.84243,
+    "gn:longitude":43.4808,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ad Dakamah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923719 (Ash Shahil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027554: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027554"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076683,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Dakamah",
     "wof:parent_id":1091923719,
     "wof:placetype":"locality",

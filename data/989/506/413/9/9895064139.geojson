@@ -9,6 +9,18 @@
     "geom:bbox":"43.89043,14.2548,43.89043,14.2548",
     "geom:latitude":14.2548,
     "geom:longitude":43.89043,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Sahlah",
+    "gn:country_code":"YE",
+    "gn:dem":2411,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894344,
+    "gn:latitude":14.2548,
+    "gn:longitude":43.89043,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"As Sahlah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894344"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064139,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sahlah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

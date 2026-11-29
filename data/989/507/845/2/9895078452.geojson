@@ -9,6 +9,18 @@
     "geom:bbox":"43.68975,15.93543,43.68975,15.93543",
     "geom:latitude":15.93543,
     "geom:longitude":43.68975,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Majarin",
+    "gn:country_code":"YE",
+    "gn:dem":939,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049092,
+    "gn:latitude":15.93543,
+    "gn:longitude":43.68975,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Maj\u0101r\u012bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049092: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049092"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078452,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maj\u0101r\u012bn",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

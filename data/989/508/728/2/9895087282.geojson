@@ -9,6 +9,19 @@
     "geom:bbox":"43.26285,15.1867,43.26285,15.1867",
     "geom:latitude":15.1867,
     "geom:longitude":43.26285,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1810",
+    "gn:asciiname":"Darwish",
+    "gn:country_code":"YE",
+    "gn:dem":241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13430774,
+    "gn:latitude":15.1867,
+    "gn:longitude":43.26285,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Darw\u012bsh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421183315 (Bajil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13430774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13430774"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087282,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Darw\u012bsh",
     "wof:parent_id":421183315,
     "wof:placetype":"locality",

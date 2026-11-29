@@ -9,6 +9,19 @@
     "geom:bbox":"44.07479,13.15149,44.07479,13.15149",
     "geom:latitude":13.15149,
     "geom:longitude":44.07479,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1515",
+    "gn:asciiname":"Al Maraqib",
+    "gn:country_code":"YE",
+    "gn:dem":1736,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447016,
+    "gn:latitude":13.15149,
+    "gn:longitude":44.07479,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Mar\u0101qib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447016: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447016"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089357,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mar\u0101qib",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

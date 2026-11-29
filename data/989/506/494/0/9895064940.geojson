@@ -9,6 +9,18 @@
     "geom:bbox":"43.84089,14.09876,43.84089,14.09876",
     "geom:latitude":14.09876,
     "geom:longitude":43.84089,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Jarrar",
+    "gn:country_code":"YE",
+    "gn:dem":1214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11896430,
+    "gn:latitude":14.09876,
+    "gn:longitude":43.84089,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Jarr\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896430: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896430"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064940,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jarr\u0101r",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

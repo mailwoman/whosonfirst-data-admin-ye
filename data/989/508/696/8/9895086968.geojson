@@ -9,6 +9,19 @@
     "geom:bbox":"43.34841,14.53403,43.34841,14.53403",
     "geom:latitude":14.53403,
     "geom:longitude":43.34841,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1817",
+    "gn:asciiname":"Majahisah",
+    "gn:country_code":"YE",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406388,
+    "gn:latitude":14.53403,
+    "gn:longitude":43.34841,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Maj\u0101hi\u015fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421202517 (Bayt Al Faqiah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406388: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406388"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895086968,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Maj\u0101hi\u015fah",
     "wof:parent_id":421202517,
     "wof:placetype":"locality",

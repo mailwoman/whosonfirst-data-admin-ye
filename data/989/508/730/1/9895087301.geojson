@@ -9,6 +9,19 @@
     "geom:bbox":"44.56693,14.26375,44.56693,14.26375",
     "geom:latitude":14.26375,
     "geom:longitude":44.56693,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1103",
+    "gn:asciiname":"Al Mansurah",
+    "gn:country_code":"YE",
+    "gn:dem":2162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13441938,
+    "gn:latitude":14.26375,
+    "gn:longitude":44.56693,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Man\u015f\u016brah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924483 (Ar Radmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13441938: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13441938"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087301,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Man\u015f\u016brah",
     "wof:parent_id":1091924483,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.64788,14.58119,43.64788,14.58119",
     "geom:latitude":14.58119,
     "geom:longitude":43.64788,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Mihujrah",
+    "gn:country_code":"YE",
+    "gn:dem":2348,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064500,
+    "gn:latitude":14.58119,
+    "gn:longitude":43.64788,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Mi\u1e29\u016bjrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064500: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064500"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081664,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mi\u1e29\u016bjrah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

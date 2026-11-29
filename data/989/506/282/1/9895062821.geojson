@@ -9,6 +9,18 @@
     "geom:bbox":"43.80621,14.41028,43.80621,14.41028",
     "geom:latitude":14.41028,
     "geom:longitude":43.80621,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Saddah",
+    "gn:country_code":"YE",
+    "gn:dem":2142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882510,
+    "gn:latitude":14.41028,
+    "gn:longitude":43.80621,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"As Saddah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882510: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882510"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062821,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Saddah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

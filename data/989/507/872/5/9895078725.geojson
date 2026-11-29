@@ -9,6 +9,18 @@
     "geom:bbox":"43.61347,15.6674,43.61347,15.6674",
     "geom:latitude":15.6674,
     "geom:longitude":43.61347,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Maghriyah",
+    "gn:country_code":"YE",
+    "gn:dem":1769,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049596,
+    "gn:latitude":15.6674,
+    "gn:longitude":43.61347,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Maghr\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923885 (Hajjah City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049596: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049596"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078725,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maghr\u012byah",
     "wof:parent_id":1091923885,
     "wof:placetype":"locality",

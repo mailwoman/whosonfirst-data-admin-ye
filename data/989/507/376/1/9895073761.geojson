@@ -9,6 +9,18 @@
     "geom:bbox":"43.54792,15.02821,43.54792,15.02821",
     "geom:latitude":15.02821,
     "geom:longitude":43.54792,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Haddiyah",
+    "gn:country_code":"YE",
+    "gn:dem":524,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968033,
+    "gn:latitude":15.02821,
+    "gn:longitude":43.54792,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al \u1e28add\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925849 (Sa'fan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968033: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968033"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073761,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28add\u012byah",
     "wof:parent_id":1091925849,
     "wof:placetype":"locality",

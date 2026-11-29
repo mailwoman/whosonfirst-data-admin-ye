@@ -9,6 +9,18 @@
     "geom:bbox":"44.14011,14.17122,44.14011,14.17122",
     "geom:latitude":14.17122,
     "geom:longitude":44.14011,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Zahrat al Mahattah",
+    "gn:country_code":"YE",
+    "gn:dem":1306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12014561,
+    "gn:latitude":14.17122,
+    "gn:longitude":44.14011,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Z\u0327ahrat al Ma\u1e29a\u0163\u0163ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12014561: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12014561"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076317,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahrat al Ma\u1e29a\u0163\u0163ah",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

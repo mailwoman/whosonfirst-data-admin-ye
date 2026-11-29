@@ -9,6 +9,19 @@
     "geom:bbox":"43.44234,16.28094,43.44234,16.28094",
     "geom:latitude":16.28094,
     "geom:longitude":43.44234,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1731",
+    "gn:asciiname":"Al Hadabah",
+    "gn:country_code":"YE",
+    "gn:dem":939,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13409577,
+    "gn:latitude":16.28094,
+    "gn:longitude":43.44234,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al \u1e28adabah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924239 (Qarah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409577"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087086,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28adabah",
     "wof:parent_id":1091924239,
     "wof:placetype":"locality",

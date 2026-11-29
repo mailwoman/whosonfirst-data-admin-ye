@@ -9,6 +9,18 @@
     "geom:bbox":"43.61931,14.7787,43.61931,14.7787",
     "geom:latitude":14.7787,
     "geom:longitude":43.61931,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Sarbah",
+    "gn:country_code":"YE",
+    "gn:dem":889,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005042,
+    "gn:latitude":14.7787,
+    "gn:longitude":43.61931,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"As Sarbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005042"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074930,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sarbah",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

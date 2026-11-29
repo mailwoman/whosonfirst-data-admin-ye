@@ -9,6 +9,18 @@
     "geom:bbox":"43.9761,13.53203,43.9761,13.53203",
     "geom:latitude":13.53203,
     "geom:longitude":43.9761,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Wadi Jar",
+    "gn:country_code":"YE",
+    "gn:dem":1420,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949572,
+    "gn:latitude":13.53203,
+    "gn:longitude":43.9761,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"W\u0101d\u012b J\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949572: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949572"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070174,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b J\u0101r",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.62384,15.7134,43.62384,15.7134",
     "geom:latitude":15.7134,
     "geom:longitude":43.62384,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"At Tunbah",
+    "gn:country_code":"YE",
+    "gn:dem":1704,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049609,
+    "gn:latitude":15.7134,
+    "gn:longitude":43.62384,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"A\u0163 \u0162unbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923885 (Hajjah City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049609"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078736,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u0163 \u0162unbah",
     "wof:parent_id":1091923885,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.62266,15.85742,43.62266,15.85742",
     "geom:latitude":15.85742,
     "geom:longitude":43.62266,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Aqhaziyah",
+    "gn:country_code":"YE",
+    "gn:dem":963,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048564,
+    "gn:latitude":15.85742,
+    "gn:longitude":43.62266,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Aq\u1e29az\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048564"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078083,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Aq\u1e29az\u012byah",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

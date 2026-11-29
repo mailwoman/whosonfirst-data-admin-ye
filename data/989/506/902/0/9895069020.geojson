@@ -9,6 +9,18 @@
     "geom:bbox":"44.03422,14.09952,44.03422,14.09952",
     "geom:latitude":14.09952,
     "geom:longitude":44.03422,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Suq al Jabjab",
+    "gn:country_code":"YE",
+    "gn:dem":1480,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11945958,
+    "gn:latitude":14.09952,
+    "gn:longitude":44.03422,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"S\u016bq al Jabjab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11945958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11945958"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069020,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"S\u016bq al Jabjab",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.87188,14.32208,43.87188,14.32208",
     "geom:latitude":14.32208,
     "geom:longitude":43.87188,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt al Hablah",
+    "gn:country_code":"YE",
+    "gn:dem":2625,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008263,
+    "gn:latitude":14.32208,
+    "gn:longitude":43.87188,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Bayt al \u1e28ablah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008263"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075941,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al \u1e28ablah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

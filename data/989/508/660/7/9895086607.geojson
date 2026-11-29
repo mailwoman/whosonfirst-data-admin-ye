@@ -9,6 +9,18 @@
     "geom:bbox":"44.22792,15.50035,44.22792,15.50035",
     "geom:latitude":15.50035,
     "geom:longitude":44.22792,
+    "gn:admin1_code":"26",
+    "gn:asciiname":"Al Wadi",
+    "gn:country_code":"YE",
+    "gn:dem":2186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12120322,
+    "gn:latitude":15.50035,
+    "gn:longitude":44.22792,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Al W\u0101d\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921523 (Bani Al Harith), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12120322: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12120322"
         }
     ],
     "mz:is_current":1,
@@ -63,7 +80,7 @@
         }
     ],
     "wof:id":9895086607,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al W\u0101d\u012b",
     "wof:parent_id":1091921523,
     "wof:placetype":"locality",

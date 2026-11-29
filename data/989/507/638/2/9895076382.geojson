@@ -9,6 +9,18 @@
     "geom:bbox":"43.20498,15.84374,43.20498,15.84374",
     "geom:latitude":15.84374,
     "geom:longitude":43.20498,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Wakit",
+    "gn:country_code":"YE",
+    "gn:dem":175,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027121,
+    "gn:latitude":15.84374,
+    "gn:longitude":43.20498,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Wak\u012bt",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920353 (Az Zuhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027121: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027121"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076382,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Wak\u012bt",
     "wof:parent_id":1091920353,
     "wof:placetype":"locality",

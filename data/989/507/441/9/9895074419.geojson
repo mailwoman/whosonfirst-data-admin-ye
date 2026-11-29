@@ -9,6 +9,18 @@
     "geom:bbox":"44.35562,15.494,44.35562,15.494",
     "geom:latitude":15.494,
     "geom:longitude":44.35562,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Ghawlah",
+    "gn:country_code":"YE",
+    "gn:dem":2234,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971257,
+    "gn:latitude":15.494,
+    "gn:longitude":44.35562,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Ghawlah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925759 (Bani Hushaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971257"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074419,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghawlah",
     "wof:parent_id":1091925759,
     "wof:placetype":"locality",

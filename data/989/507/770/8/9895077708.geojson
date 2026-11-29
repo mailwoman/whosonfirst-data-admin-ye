@@ -9,6 +9,18 @@
     "geom:bbox":"43.27586,15.87992,43.27586,15.87992",
     "geom:latitude":15.87992,
     "geom:longitude":43.27586,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Zahr al Mizan",
+    "gn:country_code":"YE",
+    "gn:dem":278,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029089,
+    "gn:latitude":15.87992,
+    "gn:longitude":43.27586,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Z\u0327ahr al M\u012bz\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029089: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029089"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077708,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahr al M\u012bz\u0101n",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.50081,15.93802,43.50081,15.93802",
     "geom:latitude":15.93802,
     "geom:longitude":43.50081,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Wadi Sharif",
+    "gn:country_code":"YE",
+    "gn:dem":1288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049268,
+    "gn:latitude":15.93802,
+    "gn:longitude":43.50081,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"W\u0101d\u012b Shar\u012bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923689 (Al Miftah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049268: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049268"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078552,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b Shar\u012bf",
     "wof:parent_id":1091923689,
     "wof:placetype":"locality",

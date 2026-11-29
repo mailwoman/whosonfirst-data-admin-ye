@@ -9,6 +9,18 @@
     "geom:bbox":"44.06923,13.91683,44.06923,13.91683",
     "geom:latitude":13.91683,
     "geom:longitude":44.06923,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"As Sumaynah",
+    "gn:country_code":"YE",
+    "gn:dem":1645,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006512,
+    "gn:latitude":13.91683,
+    "gn:longitude":44.06923,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"As Sumaynah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924651 (Jiblah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075512,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sumaynah",
     "wof:parent_id":1091924651,
     "wof:placetype":"locality",

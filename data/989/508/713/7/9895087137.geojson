@@ -9,6 +9,19 @@
     "geom:bbox":"43.35356,16.76498,43.35356,16.76498",
     "geom:latitude":16.76498,
     "geom:longitude":43.35356,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"2208",
+    "gn:asciiname":"Al Hisn",
+    "gn:country_code":"YE",
+    "gn:dem":1488,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13410997,
+    "gn:latitude":16.76498,
+    "gn:longitude":43.35356,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al \u1e28i\u015fn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925425 (Haydan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13410997: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13410997"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087137,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28i\u015fn",
     "wof:parent_id":1091925425,
     "wof:placetype":"locality",

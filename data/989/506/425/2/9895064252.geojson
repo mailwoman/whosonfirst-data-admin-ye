@@ -9,6 +9,18 @@
     "geom:bbox":"43.88467,14.32668,43.88467,14.32668",
     "geom:latitude":14.32668,
     "geom:longitude":43.88467,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt al Mihdad",
+    "gn:country_code":"YE",
+    "gn:dem":1926,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894507,
+    "gn:latitude":14.32668,
+    "gn:longitude":43.88467,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt al Mi\u1e29d\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894507: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894507"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064252,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Mi\u1e29d\u0101d",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

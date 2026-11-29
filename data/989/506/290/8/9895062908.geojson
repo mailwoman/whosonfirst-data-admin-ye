@@ -9,6 +9,18 @@
     "geom:bbox":"43.76006,14.4276,43.76006,14.4276",
     "geom:latitude":14.4276,
     "geom:longitude":43.76006,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Sararah",
+    "gn:country_code":"YE",
+    "gn:dem":1268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882625,
+    "gn:latitude":14.4276,
+    "gn:longitude":43.76006,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"\u015earara\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882625: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882625"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062908,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u015earara\u1e29",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

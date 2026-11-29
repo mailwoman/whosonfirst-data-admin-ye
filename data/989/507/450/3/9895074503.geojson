@@ -9,6 +9,18 @@
     "geom:bbox":"44.42817,15.3962,44.42817,15.3962",
     "geom:latitude":15.3962,
     "geom:longitude":44.42817,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"As Saratih",
+    "gn:country_code":"YE",
+    "gn:dem":2566,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971384,
+    "gn:latitude":15.3962,
+    "gn:longitude":44.42817,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"As Sar\u0101\u0163i\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925719 (Attyal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074503,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sar\u0101\u0163i\u1e29",
     "wof:parent_id":1091925719,
     "wof:placetype":"locality",

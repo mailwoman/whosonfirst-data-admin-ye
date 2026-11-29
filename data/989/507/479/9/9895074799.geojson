@@ -9,6 +9,18 @@
     "geom:bbox":"43.62405,14.90054,43.62405,14.90054",
     "geom:latitude":14.90054,
     "geom:longitude":43.62405,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Khawr",
+    "gn:country_code":"YE",
+    "gn:dem":616,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004873,
+    "gn:latitude":14.90054,
+    "gn:longitude":43.62405,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Khawr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004873: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004873"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074799,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khawr",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

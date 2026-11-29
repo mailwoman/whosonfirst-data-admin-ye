@@ -9,6 +9,18 @@
     "geom:bbox":"43.25433,15.58582,43.25433,15.58582",
     "geom:latitude":15.58582,
     "geom:longitude":43.25433,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ar Rafsah as Sufla",
+    "gn:country_code":"YE",
+    "gn:dem":237,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028231,
+    "gn:latitude":15.58582,
+    "gn:longitude":43.25433,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ar Raf\u015fah as Sufl\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028231: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028231"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077133,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Raf\u015fah as Sufl\u00e1",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

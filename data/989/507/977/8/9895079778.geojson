@@ -9,6 +9,18 @@
     "geom:bbox":"43.83073,14.98668,43.83073,14.98668",
     "geom:latitude":14.98668,
     "geom:longitude":43.83073,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt Dawud",
+    "gn:country_code":"YE",
+    "gn:dem":2304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051573,
+    "gn:latitude":14.98668,
+    "gn:longitude":43.83073,
+    "gn:modification_date":"2019-08-09",
+    "gn:name":"Bayt D\u0101wud",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051573"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079778,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt D\u0101wud",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

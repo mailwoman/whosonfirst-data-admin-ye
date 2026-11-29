@@ -9,6 +9,18 @@
     "geom:bbox":"44.32533,13.95629,44.32533,13.95629",
     "geom:latitude":13.95629,
     "geom:longitude":44.32533,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt al Buri",
+    "gn:country_code":"YE",
+    "gn:dem":2079,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066897,
+    "gn:latitude":13.95629,
+    "gn:longitude":44.32533,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Bayt al B\u016br\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066897: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066897"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082523,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al B\u016br\u012b",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.57575,13.54454,43.57575,13.54454",
     "geom:latitude":13.54454,
     "geom:longitude":43.57575,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Muthaf",
+    "gn:country_code":"YE",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954409,
+    "gn:latitude":13.54454,
+    "gn:longitude":43.57575,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Mu\u0163haf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926707 (Mawza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954409: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954409"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070655,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mu\u0163haf",
     "wof:parent_id":1091926707,
     "wof:placetype":"locality",

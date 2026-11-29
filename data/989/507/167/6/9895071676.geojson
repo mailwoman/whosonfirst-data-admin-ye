@@ -9,6 +9,18 @@
     "geom:bbox":"44.1758,13.34035,44.1758,13.34035",
     "geom:latitude":13.34035,
     "geom:longitude":44.1758,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Mahrud",
+    "gn:country_code":"YE",
+    "gn:dem":1795,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958200,
+    "gn:latitude":13.34035,
+    "gn:longitude":44.1758,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Ma\u1e29r\u016b\u1e11",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926439 (As Silw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071676,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29r\u016b\u1e11",
     "wof:parent_id":1091926439,
     "wof:placetype":"locality",

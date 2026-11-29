@@ -9,6 +9,18 @@
     "geom:bbox":"44.9261,14.71323,44.9261,14.71323",
     "geom:latitude":14.71323,
     "geom:longitude":44.9261,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Kawlat al Farish",
+    "gn:country_code":"YE",
+    "gn:dem":1786,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872824,
+    "gn:latitude":14.71323,
+    "gn:longitude":44.9261,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Kawlat al Far\u012bsh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919083 (Al Quraishyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872824"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061095,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kawlat al Far\u012bsh",
     "wof:parent_id":1091919083,
     "wof:placetype":"locality",

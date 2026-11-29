@@ -9,6 +9,18 @@
     "geom:bbox":"43.7732,14.5069,43.7732,14.5069",
     "geom:latitude":14.5069,
     "geom:longitude":43.7732,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"At Tarahah",
+    "gn:country_code":"YE",
+    "gn:dem":1312,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12053143,
+    "gn:latitude":14.5069,
+    "gn:longitude":43.7732,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"At Tar\u0101\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12053143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12053143"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080867,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"At Tar\u0101\u1e29ah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

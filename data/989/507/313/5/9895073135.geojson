@@ -9,6 +9,18 @@
     "geom:bbox":"44.34464,13.4978,44.34464,13.4978",
     "geom:latitude":13.4978,
     "geom:longitude":44.34464,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Jurayjiran",
+    "gn:country_code":"YE",
+    "gn:dem":999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966649,
+    "gn:latitude":13.4978,
+    "gn:longitude":44.34464,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Jurayjir\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966649: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966649"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073135,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jurayjir\u0101n",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.25178,15.85093,43.25178,15.85093",
     "geom:latitude":15.85093,
     "geom:longitude":43.25178,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ash Shabiri",
+    "gn:country_code":"YE",
+    "gn:dem":223,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029081,
+    "gn:latitude":15.85093,
+    "gn:longitude":43.25178,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ash Sh\u0101bir\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029081"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077703,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sh\u0101bir\u012b",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

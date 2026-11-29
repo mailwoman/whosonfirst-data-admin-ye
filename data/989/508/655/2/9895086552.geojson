@@ -9,6 +9,18 @@
     "geom:bbox":"43.60209,14.58914,43.60209,14.58914",
     "geom:latitude":14.58914,
     "geom:longitude":43.60209,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Hasurah",
+    "gn:country_code":"YE",
+    "gn:dem":1345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118985,
+    "gn:latitude":14.58914,
+    "gn:longitude":43.60209,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Al \u1e28a\u015f\u016brah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118985: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118985"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086552,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28a\u015f\u016brah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

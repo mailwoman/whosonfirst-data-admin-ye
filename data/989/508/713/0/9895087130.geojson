@@ -9,6 +9,19 @@
     "geom:bbox":"43.32513,16.97171,43.32513,16.97171",
     "geom:latitude":16.97171,
     "geom:longitude":43.32513,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"2204",
+    "gn:asciiname":"As Sarw",
+    "gn:country_code":"YE",
+    "gn:dem":1617,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13410868,
+    "gn:latitude":16.97171,
+    "gn:longitude":43.32513,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"As Sarw",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925419 (Ghamr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13410868: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13410868"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087130,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sarw",
     "wof:parent_id":1091925419,
     "wof:placetype":"locality",

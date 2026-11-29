@@ -9,6 +9,18 @@
     "geom:bbox":"43.6848,14.70391,43.6848,14.70391",
     "geom:latitude":14.70391,
     "geom:longitude":43.6848,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ad Dirah",
+    "gn:country_code":"YE",
+    "gn:dem":2204,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063961,
+    "gn:latitude":14.70391,
+    "gn:longitude":43.6848,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"A\u1e11 \u1e10irah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063961: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063961"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081264,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10irah",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

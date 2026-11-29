@@ -9,6 +9,18 @@
     "geom:bbox":"43.79684,14.41105,43.79684,14.41105",
     "geom:latitude":14.41105,
     "geom:longitude":43.79684,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Durus",
+    "gn:country_code":"YE",
+    "gn:dem":2158,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882321,
+    "gn:latitude":14.41105,
+    "gn:longitude":43.79684,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Dur\u016bs",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882321"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062676,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dur\u016bs",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

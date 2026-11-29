@@ -9,6 +9,18 @@
     "geom:bbox":"43.80222,15.30492,43.80222,15.30492",
     "geom:latitude":15.30492,
     "geom:longitude":43.80222,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt as Sanahani",
+    "gn:country_code":"YE",
+    "gn:dem":1584,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102218,
+    "gn:latitude":15.30492,
+    "gn:longitude":43.80222,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt as Sana\u1e29\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102218: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102218"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085716,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt as Sana\u1e29\u0101n\u012b",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

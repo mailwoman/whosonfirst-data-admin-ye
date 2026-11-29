@@ -9,6 +9,18 @@
     "geom:bbox":"43.35006,15.96754,43.35006,15.96754",
     "geom:latitude":15.96754,
     "geom:longitude":43.35006,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bani Ahmad",
+    "gn:country_code":"YE",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028518,
+    "gn:latitude":15.96754,
+    "gn:longitude":43.35006,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ban\u012b A\u1e29mad",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923953 (Khayran Al Muharraq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028518"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077319,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b A\u1e29mad",
     "wof:parent_id":1091923953,
     "wof:placetype":"locality",

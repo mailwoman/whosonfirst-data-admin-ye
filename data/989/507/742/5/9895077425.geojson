@@ -9,6 +9,18 @@
     "geom:bbox":"43.38361,15.90665,43.38361,15.90665",
     "geom:latitude":15.90665,
     "geom:longitude":43.38361,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Qasabah",
+    "gn:country_code":"YE",
+    "gn:dem":1178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028669,
+    "gn:latitude":15.90665,
+    "gn:longitude":43.38361,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Qa\u015fabah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924209 (Qafl Shamer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028669: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028669"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077425,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qa\u015fabah",
     "wof:parent_id":1091924209,
     "wof:placetype":"locality",

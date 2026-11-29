@@ -9,6 +9,18 @@
     "geom:bbox":"43.93941,13.87164,43.93941,13.87164",
     "geom:latitude":13.87164,
     "geom:longitude":43.93941,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ad Dahabilah",
+    "gn:country_code":"YE",
+    "gn:dem":2180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918648,
+    "gn:latitude":13.87164,
+    "gn:longitude":43.93941,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Ad Dah\u0101bilah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918648: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918648"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068734,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Dah\u0101bilah",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

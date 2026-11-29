@@ -9,6 +9,18 @@
     "geom:bbox":"43.76147,14.58047,43.76147,14.58047",
     "geom:latitude":14.58047,
     "geom:longitude":43.76147,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Mawdinah",
+    "gn:country_code":"YE",
+    "gn:dem":1447,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052411,
+    "gn:latitude":14.58047,
+    "gn:longitude":43.76147,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mawdinah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052411"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080310,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mawdinah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

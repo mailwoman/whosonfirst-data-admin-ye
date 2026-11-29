@@ -9,6 +9,18 @@
     "geom:bbox":"43.62601,15.73448,43.62601,15.73448",
     "geom:latitude":15.73448,
     "geom:longitude":43.62601,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mihraq",
+    "gn:country_code":"YE",
+    "gn:dem":1012,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049686,
+    "gn:latitude":15.73448,
+    "gn:longitude":43.62601,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mi\u1e29r\u0101q",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924267 (Sharas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049686: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049686"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078784,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mi\u1e29r\u0101q",
     "wof:parent_id":1091924267,
     "wof:placetype":"locality",

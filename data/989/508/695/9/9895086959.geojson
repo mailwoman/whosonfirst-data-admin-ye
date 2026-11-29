@@ -9,7 +9,20 @@
     "geom:bbox":"44.41215,13.22179,44.41215,13.22179",
     "geom:latitude":13.22179,
     "geom:longitude":44.41215,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"2510",
+    "gn:asciiname":"Najd Al Tha'ub",
+    "gn:country_code":"YE",
+    "gn:dem":1008,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12167138,
+    "gn:latitude":13.22179,
+    "gn:longitude":44.41215,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Najd Al Tha'ub",
     "gn:population":1000,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12167138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12167138"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895086959,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Najd Al Tha'ub",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

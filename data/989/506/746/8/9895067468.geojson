@@ -9,6 +9,18 @@
     "geom:bbox":"44.09326,14.06805,44.09326,14.06805",
     "geom:latitude":14.06805,
     "geom:longitude":44.09326,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hawlat Hamid",
+    "gn:country_code":"YE",
+    "gn:dem":2205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11914503,
+    "gn:latitude":14.06805,
+    "gn:longitude":44.09326,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"\u1e28awlat \u1e28am\u012bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11914503: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11914503"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067468,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awlat \u1e28am\u012bd",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.45922,15.70867,43.45922,15.70867",
     "geom:latitude":15.70867,
     "geom:longitude":43.45922,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mahall al Madar",
+    "gn:country_code":"YE",
+    "gn:dem":507,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029414,
+    "gn:latitude":15.70867,
+    "gn:longitude":43.45922,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ma\u1e29all al Mad\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924297 (Wadhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029414: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029414"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29all al Mad\u0101r",
     "wof:parent_id":1091924297,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.95984,14.77065,43.95984,14.77065",
     "geom:latitude":14.77065,
     "geom:longitude":43.95984,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt al Hamati",
+    "gn:country_code":"YE",
+    "gn:dem":2146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051338,
+    "gn:latitude":14.77065,
+    "gn:longitude":43.95984,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt al \u1e28am\u0101\u0163\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051338: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051338"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079620,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al \u1e28am\u0101\u0163\u012b",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.01259,14.415,44.01259,14.415",
     "geom:latitude":14.415,
     "geom:longitude":44.01259,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Najd al Qaramid",
+    "gn:country_code":"YE",
+    "gn:dem":1295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898357,
+    "gn:latitude":14.415,
+    "gn:longitude":44.01259,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Najd al Qar\u0101m\u012bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898357: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898357"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065747,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Najd al Qar\u0101m\u012bd",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

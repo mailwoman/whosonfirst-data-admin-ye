@@ -9,6 +9,19 @@
     "geom:bbox":"44.21425,14.29889,44.21425,14.29889",
     "geom:latitude":14.29889,
     "geom:longitude":44.21425,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1101",
+    "gn:asciiname":"Al Lakmah",
+    "gn:country_code":"YE",
+    "gn:dem":2064,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13429464,
+    "gn:latitude":14.29889,
+    "gn:longitude":44.21425,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al Lakmah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13429464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13429464"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087236,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Lakmah",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

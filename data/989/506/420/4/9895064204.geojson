@@ -9,6 +9,18 @@
     "geom:bbox":"43.90122,14.35369,43.90122,14.35369",
     "geom:latitude":14.35369,
     "geom:longitude":43.90122,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Qaryat al Jinn",
+    "gn:country_code":"YE",
+    "gn:dem":1993,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894431,
+    "gn:latitude":14.35369,
+    "gn:longitude":43.90122,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Qaryat al Jinn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894431"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064204,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qaryat al Jinn",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

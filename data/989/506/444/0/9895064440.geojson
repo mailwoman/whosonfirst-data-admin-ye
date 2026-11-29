@@ -9,6 +9,18 @@
     "geom:bbox":"43.83575,14.12971,43.83575,14.12971",
     "geom:latitude":14.12971,
     "geom:longitude":43.83575,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Khilw",
+    "gn:country_code":"YE",
+    "gn:dem":779,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894944,
+    "gn:latitude":14.12971,
+    "gn:longitude":43.83575,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Khilw",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894944"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064440,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khilw",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

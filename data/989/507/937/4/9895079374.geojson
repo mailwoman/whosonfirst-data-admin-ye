@@ -9,6 +9,18 @@
     "geom:bbox":"43.64835,15.98909,43.64835,15.98909",
     "geom:latitude":15.98909,
     "geom:longitude":43.64835,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Qarn Abu Shamah",
+    "gn:country_code":"YE",
+    "gn:dem":977,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050606,
+    "gn:latitude":15.98909,
+    "gn:longitude":43.64835,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Qarn Ab\u016b Sh\u0101mah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050606: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050606"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079374,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qarn Ab\u016b Sh\u0101mah",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

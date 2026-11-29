@@ -9,6 +9,18 @@
     "geom:bbox":"43.91084,15.04535,43.91084,15.04535",
     "geom:latitude":15.04535,
     "geom:longitude":43.91084,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Manaqili",
+    "gn:country_code":"YE",
+    "gn:dem":1800,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12101991,
+    "gn:latitude":15.04535,
+    "gn:longitude":43.91084,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Man\u0101qil\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12101991: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12101991"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085565,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Man\u0101qil\u012b",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

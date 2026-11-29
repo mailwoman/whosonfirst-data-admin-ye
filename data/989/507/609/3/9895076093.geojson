@@ -9,6 +9,18 @@
     "geom:bbox":"43.84444,14.36003,43.84444,14.36003",
     "geom:latitude":14.36003,
     "geom:longitude":43.84444,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Sawmar",
+    "gn:country_code":"YE",
+    "gn:dem":2262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008479,
+    "gn:latitude":14.36003,
+    "gn:longitude":43.84444,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"A\u015f \u015eawmar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008479: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008479"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076093,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eawmar",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

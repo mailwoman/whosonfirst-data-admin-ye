@@ -9,6 +9,18 @@
     "geom:bbox":"43.76022,13.92103,43.76022,13.92103",
     "geom:latitude":13.92103,
     "geom:longitude":43.76022,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Jamjam",
+    "gn:country_code":"YE",
+    "gn:dem":1042,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917825,
+    "gn:latitude":13.92103,
+    "gn:longitude":43.76022,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Jamj\u0101m",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917825: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917825"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068277,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jamj\u0101m",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

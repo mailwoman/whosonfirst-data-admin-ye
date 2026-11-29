@@ -9,6 +9,18 @@
     "geom:bbox":"44.84902,14.00198,44.84902,14.00198",
     "geom:latitude":14.00198,
     "geom:longitude":44.84902,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Al Qandul",
+    "gn:country_code":"YE",
+    "gn:dem":2017,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879657,
+    "gn:latitude":14.00198,
+    "gn:longitude":44.84902,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Qand\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919781 (Juban), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879657: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879657"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061594,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qand\u016bl",
     "wof:parent_id":1091919781,
     "wof:placetype":"locality",

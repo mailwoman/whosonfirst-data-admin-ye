@@ -9,6 +9,18 @@
     "geom:bbox":"43.6291,14.60224,43.6291,14.60224",
     "geom:latitude":14.60224,
     "geom:longitude":43.6291,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Armikh",
+    "gn:country_code":"YE",
+    "gn:dem":2238,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064027,
+    "gn:latitude":14.60224,
+    "gn:longitude":43.6291,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Arm\u012bkh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064027: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064027"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081307,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Arm\u012bkh",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

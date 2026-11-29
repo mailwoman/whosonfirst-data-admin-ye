@@ -9,6 +9,19 @@
     "geom:bbox":"43.38159,16.29143,43.38159,16.29143",
     "geom:latitude":16.29143,
     "geom:longitude":43.38159,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1730",
+    "gn:asciiname":"Ash Sharqi",
+    "gn:country_code":"YE",
+    "gn:dem":1067,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13409617,
+    "gn:latitude":16.29143,
+    "gn:longitude":43.38159,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ash Sharq\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924327 (Washhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409617: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409617"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087088,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharq\u012b",
     "wof:parent_id":1091924327,
     "wof:placetype":"locality",

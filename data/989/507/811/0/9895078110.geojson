@@ -9,6 +9,18 @@
     "geom:bbox":"43.56216,15.60021,43.56216,15.60021",
     "geom:latitude":15.60021,
     "geom:longitude":43.56216,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bahush",
+    "gn:country_code":"YE",
+    "gn:dem":1085,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048611,
+    "gn:latitude":15.60021,
+    "gn:longitude":43.56216,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ba\u1e29\u016bsh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923703 (Ash Shaghadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048611: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048611"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078110,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ba\u1e29\u016bsh",
     "wof:parent_id":1091923703,
     "wof:placetype":"locality",

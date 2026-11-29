@@ -9,6 +9,18 @@
     "geom:bbox":"43.44529,15.9615,43.44529,15.9615",
     "geom:latitude":15.9615,
     "geom:longitude":43.44529,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Gharbi",
+    "gn:country_code":"YE",
+    "gn:dem":1638,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028013,
+    "gn:latitude":15.9615,
+    "gn:longitude":43.44529,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Gharb\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028013: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028013"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076976,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Gharb\u012b",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

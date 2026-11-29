@@ -9,6 +9,18 @@
     "geom:bbox":"43.6457,14.60767,43.6457,14.60767",
     "geom:latitude":14.60767,
     "geom:longitude":43.6457,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Saflah",
+    "gn:country_code":"YE",
+    "gn:dem":2241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064090,
+    "gn:latitude":14.60767,
+    "gn:longitude":43.6457,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"As Saflah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064090: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064090"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081354,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Saflah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

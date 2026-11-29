@@ -9,6 +9,18 @@
     "geom:bbox":"44.46225,14.00778,44.46225,14.00778",
     "geom:latitude":14.00778,
     "geom:longitude":44.46225,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qassah",
+    "gn:country_code":"YE",
+    "gn:dem":2023,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901499,
+    "gn:latitude":14.00778,
+    "gn:longitude":44.46225,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Qa\u015f\u015fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924467 (An Nadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901499"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066600,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qa\u015f\u015fah",
     "wof:parent_id":1091924467,
     "wof:placetype":"locality",

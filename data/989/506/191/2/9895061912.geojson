@@ -9,6 +9,18 @@
     "geom:bbox":"43.74746,14.35742,43.74746,14.35742",
     "geom:latitude":14.35742,
     "geom:longitude":43.74746,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Kadhah",
+    "gn:country_code":"YE",
+    "gn:dem":1283,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880271,
+    "gn:latitude":14.35742,
+    "gn:longitude":43.74746,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Kad\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880271: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880271"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kad\u1e29ah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

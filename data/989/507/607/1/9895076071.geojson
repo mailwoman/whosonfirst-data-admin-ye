@@ -9,6 +9,18 @@
     "geom:bbox":"43.81571,14.33326,43.81571,14.33326",
     "geom:latitude":14.33326,
     "geom:longitude":43.81571,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ashraf",
+    "gn:country_code":"YE",
+    "gn:dem":1538,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008442,
+    "gn:latitude":14.33326,
+    "gn:longitude":43.81571,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ashr\u0101f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008442"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076071,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ashr\u0101f",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

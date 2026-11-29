@@ -9,6 +9,18 @@
     "geom:bbox":"43.757,14.19099,43.757,14.19099",
     "geom:latitude":14.19099,
     "geom:longitude":43.757,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Muqaybarah",
+    "gn:country_code":"YE",
+    "gn:dem":809,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894984,
+    "gn:latitude":14.19099,
+    "gn:longitude":43.757,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Muqaybarah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894984: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894984"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064466,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Muqaybarah",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

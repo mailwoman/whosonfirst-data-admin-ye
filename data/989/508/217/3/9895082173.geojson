@@ -9,6 +9,18 @@
     "geom:bbox":"44.17776,13.84499,44.17776,13.84499",
     "geom:latitude":13.84499,
     "geom:longitude":44.17776,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dar az Zahrah",
+    "gn:country_code":"YE",
+    "gn:dem":1862,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066150,
+    "gn:latitude":13.84499,
+    "gn:longitude":44.17776,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"D\u0101r az\u0327 Z\u0327ahrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066150"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082173,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r az\u0327 Z\u0327ahrah",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

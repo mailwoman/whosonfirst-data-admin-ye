@@ -9,6 +9,18 @@
     "geom:bbox":"43.73999,14.54035,43.73999,14.54035",
     "geom:latitude":14.54035,
     "geom:longitude":43.73999,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Maqtarah",
+    "gn:country_code":"YE",
+    "gn:dem":1789,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064321,
+    "gn:latitude":14.54035,
+    "gn:longitude":43.73999,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Maq\u0163arah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064321"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081528,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Maq\u0163arah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

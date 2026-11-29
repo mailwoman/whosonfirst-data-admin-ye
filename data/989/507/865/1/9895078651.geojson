@@ -9,6 +9,18 @@
     "geom:bbox":"43.64216,15.59815,43.64216,15.59815",
     "geom:latitude":15.59815,
     "geom:longitude":43.64216,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Nasir Saghir",
+    "gn:country_code":"YE",
+    "gn:dem":1972,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049442,
+    "gn:latitude":15.59815,
+    "gn:longitude":43.64216,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt N\u0101\u015fir \u015eagh\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049442"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078651,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt N\u0101\u015fir \u015eagh\u012br",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

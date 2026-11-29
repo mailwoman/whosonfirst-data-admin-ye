@@ -9,6 +9,18 @@
     "geom:bbox":"43.77949,14.36351,43.77949,14.36351",
     "geom:latitude":14.36351,
     "geom:longitude":43.77949,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Di Nimr",
+    "gn:country_code":"YE",
+    "gn:dem":1301,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008023,
+    "gn:latitude":14.36351,
+    "gn:longitude":43.77949,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"D\u012b Nimr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008023: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008023"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075764,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u012b Nimr",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

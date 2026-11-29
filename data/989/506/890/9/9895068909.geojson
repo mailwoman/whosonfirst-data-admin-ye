@@ -9,6 +9,18 @@
     "geom:bbox":"43.89022,13.79425,43.89022,13.79425",
     "geom:latitude":13.79425,
     "geom:longitude":43.89022,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dujayr",
+    "gn:country_code":"YE",
+    "gn:dem":1179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918910,
+    "gn:latitude":13.79425,
+    "gn:longitude":43.89022,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Dujayr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926691 (Shara'b As Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918910"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068909,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dujayr",
     "wof:parent_id":1091926691,
     "wof:placetype":"locality",

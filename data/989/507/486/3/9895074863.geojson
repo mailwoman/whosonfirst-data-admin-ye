@@ -9,6 +9,18 @@
     "geom:bbox":"43.52226,14.8248,43.52226,14.8248",
     "geom:latitude":14.8248,
     "geom:longitude":43.52226,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Manzar",
+    "gn:country_code":"YE",
+    "gn:dem":1018,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004954,
+    "gn:latitude":14.8248,
+    "gn:longitude":43.52226,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Manz\u0327ar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004954: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004954"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074863,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Manz\u0327ar",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

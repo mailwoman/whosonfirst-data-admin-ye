@@ -9,6 +9,18 @@
     "geom:bbox":"43.46184,15.90735,43.46184,15.90735",
     "geom:latitude":15.90735,
     "geom:longitude":43.46184,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"At Tarifah",
+    "gn:country_code":"YE",
+    "gn:dem":995,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028116,
+    "gn:latitude":15.90735,
+    "gn:longitude":43.46184,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"A\u0163 \u0162ar\u012bfah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028116: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028116"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077054,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u0163 \u0162ar\u012bfah",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

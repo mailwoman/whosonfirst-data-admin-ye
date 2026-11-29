@@ -9,6 +9,19 @@
     "geom:bbox":"43.83448,14.52318,43.83448,14.52318",
     "geom:latitude":14.52318,
     "geom:longitude":43.83448,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"3106",
+    "gn:asciiname":"Bayt as Safa",
+    "gn:country_code":"YE",
+    "gn:dem":1209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445710,
+    "gn:latitude":14.52318,
+    "gn:longitude":43.83448,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bayt a\u015f \u015eaf\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445710: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445710"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088867,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt a\u015f \u015eaf\u00e1",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

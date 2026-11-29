@@ -9,6 +9,18 @@
     "geom:bbox":"43.61932,14.63628,43.61932,14.63628",
     "geom:latitude":14.63628,
     "geom:longitude":43.61932,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Jayanah",
+    "gn:country_code":"YE",
+    "gn:dem":1771,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118890,
+    "gn:latitude":14.63628,
+    "gn:longitude":43.61932,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Al Jay\u0101nah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118890: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118890"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086483,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jay\u0101nah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

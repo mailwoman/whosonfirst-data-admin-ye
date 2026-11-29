@@ -9,6 +9,18 @@
     "geom:bbox":"44.18154,14.09326,44.18154,14.09326",
     "geom:latitude":14.09326,
     "geom:longitude":44.18154,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ar Raha as Sufla",
+    "gn:country_code":"YE",
+    "gn:dem":1537,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912174,
+    "gn:latitude":14.09326,
+    "gn:longitude":44.18154,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Ar Ra\u1e29\u0101 as Sufl\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912174"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067032,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Ra\u1e29\u0101 as Sufl\u00e1",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.7499,15.09049,43.7499,15.09049",
     "geom:latitude":15.09049,
     "geom:longitude":43.7499,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Masjid al Akhdar",
+    "gn:country_code":"YE",
+    "gn:dem":1801,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102385,
+    "gn:latitude":15.09049,
+    "gn:longitude":43.7499,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Masjid al Akh\u1e11ar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102385"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085825,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Masjid al Akh\u1e11ar",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

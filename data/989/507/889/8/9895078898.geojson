@@ -9,6 +9,18 @@
     "geom:bbox":"43.68641,15.78361,43.68641,15.78361",
     "geom:latitude":15.78361,
     "geom:longitude":43.68641,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mahanah",
+    "gn:country_code":"YE",
+    "gn:dem":1973,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049858,
+    "gn:latitude":15.78361,
+    "gn:longitude":43.68641,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Ma\u1e29\u0101nah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049858"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078898,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29\u0101nah",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

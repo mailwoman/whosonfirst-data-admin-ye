@@ -9,6 +9,18 @@
     "geom:bbox":"44.40673,14.12579,44.40673,14.12579",
     "geom:latitude":14.12579,
     "geom:longitude":44.40673,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"As Sayl",
+    "gn:country_code":"YE",
+    "gn:dem":2297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901256,
+    "gn:latitude":14.12579,
+    "gn:longitude":44.40673,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"As Sayl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924507 (As Saddah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901256: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901256"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066437,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sayl",
     "wof:parent_id":1091924507,
     "wof:placetype":"locality",

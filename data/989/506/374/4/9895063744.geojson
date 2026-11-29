@@ -9,6 +9,18 @@
     "geom:bbox":"43.92703,14.43494,43.92703,14.43494",
     "geom:latitude":14.43494,
     "geom:longitude":43.92703,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Salaf Zayd",
+    "gn:country_code":"YE",
+    "gn:dem":1860,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884743,
+    "gn:latitude":14.43494,
+    "gn:longitude":43.92703,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Salaf Zayd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884743"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063744,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Salaf Zayd",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

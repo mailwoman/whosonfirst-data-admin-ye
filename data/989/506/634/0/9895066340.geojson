@@ -9,6 +9,18 @@
     "geom:bbox":"44.40429,14.1183,44.40429,14.1183",
     "geom:latitude":14.1183,
     "geom:longitude":44.40429,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt Muhyi ad Din",
+    "gn:country_code":"YE",
+    "gn:dem":2266,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901134,
+    "gn:latitude":14.1183,
+    "gn:longitude":44.40429,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt Mu\u1e29y\u012b ad D\u012bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924507 (As Saddah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901134"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066340,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Mu\u1e29y\u012b ad D\u012bn",
     "wof:parent_id":1091924507,
     "wof:placetype":"locality",

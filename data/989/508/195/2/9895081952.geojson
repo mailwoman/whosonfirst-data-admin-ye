@@ -9,6 +9,18 @@
     "geom:bbox":"44.14342,13.98004,44.14342,13.98004",
     "geom:latitude":13.98004,
     "geom:longitude":44.14342,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Waqir",
+    "gn:country_code":"YE",
+    "gn:dem":2039,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065489,
+    "gn:latitude":13.98004,
+    "gn:longitude":44.14342,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Waq\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924353 (Al Dhihar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065489: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065489"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081952,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Waq\u012br",
     "wof:parent_id":1091924353,
     "wof:placetype":"locality",

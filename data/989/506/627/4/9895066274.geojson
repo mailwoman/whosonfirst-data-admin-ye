@@ -9,6 +9,18 @@
     "geom:bbox":"44.327,14.13726,44.327,14.13726",
     "geom:latitude":14.13726,
     "geom:longitude":44.327,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Jirbat al Bayt",
+    "gn:country_code":"YE",
+    "gn:dem":2823,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11900377,
+    "gn:latitude":14.13726,
+    "gn:longitude":44.327,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Jirbat al Bayt",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924693 (Yarim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11900377: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11900377"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066274,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jirbat al Bayt",
     "wof:parent_id":1091924693,
     "wof:placetype":"locality",

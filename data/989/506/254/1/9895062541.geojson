@@ -9,6 +9,18 @@
     "geom:bbox":"43.84121,14.45937,43.84121,14.45937",
     "geom:latitude":14.45937,
     "geom:longitude":43.84121,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Khalaf",
+    "gn:country_code":"YE",
+    "gn:dem":1124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882133,
+    "gn:latitude":14.45937,
+    "gn:longitude":43.84121,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Khalaf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882133: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882133"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062541,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Khalaf",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

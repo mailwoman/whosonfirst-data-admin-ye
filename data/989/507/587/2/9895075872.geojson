@@ -9,6 +9,18 @@
     "geom:bbox":"43.78974,14.30092,43.78974,14.30092",
     "geom:latitude":14.30092,
     "geom:longitude":43.78974,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Jarbah",
+    "gn:country_code":"YE",
+    "gn:dem":1053,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008164,
+    "gn:latitude":14.30092,
+    "gn:longitude":43.78974,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Jarbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008164"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075872,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jarbah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

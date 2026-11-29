@@ -9,6 +9,18 @@
     "geom:bbox":"43.8087,14.70464,43.8087,14.70464",
     "geom:latitude":14.70464,
     "geom:longitude":43.8087,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Humr",
+    "gn:country_code":"YE",
+    "gn:dem":1897,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052904,
+    "gn:latitude":14.70464,
+    "gn:longitude":43.8087,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al \u1e28umr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052904: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052904"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080694,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28umr",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.12821,13.97462,44.12821,13.97462",
     "geom:latitude":13.97462,
     "geom:longitude":44.12821,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi Qaylah",
+    "gn:country_code":"YE",
+    "gn:dem":2027,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065753,
+    "gn:latitude":13.97462,
+    "gn:longitude":44.12821,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Dh\u012b Qaylah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924353 (Al Dhihar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065753"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082044,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b Qaylah",
     "wof:parent_id":1091924353,
     "wof:placetype":"locality",

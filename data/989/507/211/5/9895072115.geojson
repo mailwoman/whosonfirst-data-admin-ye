@@ -9,6 +9,18 @@
     "geom:bbox":"44.19292,13.25905,44.19292,13.25905",
     "geom:latitude":13.25905,
     "geom:longitude":44.19292,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Maslaqat Hulays",
+    "gn:country_code":"YE",
+    "gn:dem":1185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958849,
+    "gn:latitude":13.25905,
+    "gn:longitude":44.19292,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Maslaqat \u1e28ulays",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926543 (Hayfan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958849: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958849"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072115,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Maslaqat \u1e28ulays",
     "wof:parent_id":1091926543,
     "wof:placetype":"locality",

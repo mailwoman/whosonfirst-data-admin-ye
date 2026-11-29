@@ -9,6 +9,19 @@
     "geom:bbox":"43.55227,14.69737,43.55227,14.69737",
     "geom:latitude":14.69737,
     "geom:longitude":43.55227,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"3102",
+    "gn:asciiname":"Al Qaryah",
+    "gn:country_code":"YE",
+    "gn:dem":1444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447460,
+    "gn:latitude":14.69737,
+    "gn:longitude":43.55227,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Qaryah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447460: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447460"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089471,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qaryah",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

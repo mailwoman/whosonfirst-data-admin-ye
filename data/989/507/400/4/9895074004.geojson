@@ -9,6 +9,18 @@
     "geom:bbox":"43.61917,15.20242,43.61917,15.20242",
     "geom:latitude":15.20242,
     "geom:longitude":43.61917,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Wirk",
+    "gn:country_code":"YE",
+    "gn:dem":1897,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968471,
+    "gn:latitude":15.20242,
+    "gn:longitude":43.61917,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Wirk",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968471: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968471"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074004,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Wirk",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

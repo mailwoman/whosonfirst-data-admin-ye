@@ -9,6 +9,18 @@
     "geom:bbox":"43.97652,14.45613,43.97652,14.45613",
     "geom:latitude":14.45613,
     "geom:longitude":43.97652,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ar Ribat",
+    "gn:country_code":"YE",
+    "gn:dem":1872,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884014,
+    "gn:latitude":14.45613,
+    "gn:longitude":43.97652,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Ar Rib\u0101\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884014: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884014"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063229,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rib\u0101\u0163",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

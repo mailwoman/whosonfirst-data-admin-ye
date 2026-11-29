@@ -9,6 +9,18 @@
     "geom:bbox":"43.7922,14.40416,43.7922,14.40416",
     "geom:latitude":14.40416,
     "geom:longitude":43.7922,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Dari ash Shaybah",
+    "gn:country_code":"YE",
+    "gn:dem":2096,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882383,
+    "gn:latitude":14.40416,
+    "gn:longitude":43.7922,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"D\u0101r\u012b ash Shaybah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882383: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882383"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062726,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r\u012b ash Shaybah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

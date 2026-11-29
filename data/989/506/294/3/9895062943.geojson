@@ -9,6 +9,18 @@
     "geom:bbox":"43.98215,14.47356,43.98215,14.47356",
     "geom:latitude":14.47356,
     "geom:longitude":43.98215,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt Kabbar",
+    "gn:country_code":"YE",
+    "gn:dem":1912,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11883610,
+    "gn:latitude":14.47356,
+    "gn:longitude":43.98215,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Bayt Kabb\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11883610: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11883610"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062943,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Kabb\u0101r",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

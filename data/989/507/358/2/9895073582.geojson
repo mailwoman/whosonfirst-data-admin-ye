@@ -9,6 +9,18 @@
     "geom:bbox":"44.47306,13.22719,44.47306,13.22719",
     "geom:latitude":13.22719,
     "geom:longitude":44.47306,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Qarah",
+    "gn:country_code":"YE",
+    "gn:dem":718,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967495,
+    "gn:latitude":13.22719,
+    "gn:longitude":44.47306,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Q\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967495: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967495"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073582,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Q\u0101rah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

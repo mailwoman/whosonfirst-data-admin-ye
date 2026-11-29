@@ -9,6 +9,18 @@
     "geom:bbox":"44.56227,14.9007,44.56227,14.9007",
     "geom:latitude":14.9007,
     "geom:longitude":44.56227,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"At Talhah",
+    "gn:country_code":"YE",
+    "gn:dem":1918,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872959,
+    "gn:latitude":14.9007,
+    "gn:longitude":44.56227,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"A\u0163 \u0162al\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922199 (Al Hada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872959: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872959"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061179,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u0163 \u0162al\u1e29ah",
     "wof:parent_id":1091922199,
     "wof:placetype":"locality",

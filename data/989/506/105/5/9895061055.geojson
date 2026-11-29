@@ -9,7 +9,20 @@
     "geom:bbox":"43.43109,16.23923,43.43109,16.23923",
     "geom:latitude":16.23923,
     "geom:longitude":43.43109,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1707",
+    "gn:asciiname":"Al Muqabil",
+    "gn:country_code":"YE",
+    "gn:dem":1332,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7656487,
+    "gn:latitude":16.23923,
+    "gn:longitude":43.43109,
+    "gn:modification_date":"2024-07-13",
+    "gn:name":"Al Muq\u0101bil",
     "gn:population":7,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924059 (Kushar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7656487: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7656487"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895061055,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Muq\u0101bil",
     "wof:parent_id":1091924059,
     "wof:placetype":"locality",

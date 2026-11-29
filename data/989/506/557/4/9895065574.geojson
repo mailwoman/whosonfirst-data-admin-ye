@@ -9,6 +9,18 @@
     "geom:bbox":"44.07825,14.49968,44.07825,14.49968",
     "geom:latitude":14.49968,
     "geom:longitude":44.07825,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ash Shiyabah",
+    "gn:country_code":"YE",
+    "gn:dem":2189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898090,
+    "gn:latitude":14.49968,
+    "gn:longitude":44.07825,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Ash Shiy\u0101bah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898090: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898090"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065574,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shiy\u0101bah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

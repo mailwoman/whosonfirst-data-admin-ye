@@ -9,6 +9,18 @@
     "geom:bbox":"44.00715,14.40646,44.00715,14.40646",
     "geom:latitude":14.40646,
     "geom:longitude":44.00715,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Khawabi",
+    "gn:country_code":"YE",
+    "gn:dem":1257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898298,
+    "gn:latitude":14.40646,
+    "gn:longitude":44.00715,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Khaw\u0101b\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898298"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065715,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khaw\u0101b\u012b",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

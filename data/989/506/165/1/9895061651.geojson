@@ -9,6 +9,18 @@
     "geom:bbox":"44.68299,14.0966,44.68299,14.0966",
     "geom:latitude":14.0966,
     "geom:longitude":44.68299,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Al Mibyad",
+    "gn:country_code":"YE",
+    "gn:dem":1895,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879749,
+    "gn:latitude":14.0966,
+    "gn:longitude":44.68299,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Miby\u0101\u1e11",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919725 (Damt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879749"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061651,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Miby\u0101\u1e11",
     "wof:parent_id":1091919725,
     "wof:placetype":"locality",

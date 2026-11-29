@@ -9,6 +9,18 @@
     "geom:bbox":"44.40055,13.25677,44.40055,13.25677",
     "geom:latitude":13.25677,
     "geom:longitude":44.40055,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Muribah",
+    "gn:country_code":"YE",
+    "gn:dem":1032,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967203,
+    "gn:latitude":13.25677,
+    "gn:longitude":44.40055,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Mur\u012bbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967203"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073414,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mur\u012bbah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

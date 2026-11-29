@@ -9,6 +9,18 @@
     "geom:bbox":"43.94635,13.97675,43.94635,13.97675",
     "geom:latitude":13.97675,
     "geom:longitude":43.94635,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Marqab",
+    "gn:country_code":"YE",
+    "gn:dem":1146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098607,
+    "gn:latitude":13.97675,
+    "gn:longitude":43.94635,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Marqab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098607: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098607"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084293,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Marqab",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

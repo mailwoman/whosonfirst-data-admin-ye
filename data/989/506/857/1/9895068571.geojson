@@ -9,6 +9,18 @@
     "geom:bbox":"43.94304,13.82152,43.94304,13.82152",
     "geom:latitude":13.82152,
     "geom:longitude":43.94304,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Madhun",
+    "gn:country_code":"YE",
+    "gn:dem":1698,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918403,
+    "gn:latitude":13.82152,
+    "gn:longitude":43.94304,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Madh\u016bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918403: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918403"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068571,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Madh\u016bn",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

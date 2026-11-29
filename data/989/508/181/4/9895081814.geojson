@@ -9,6 +9,18 @@
     "geom:bbox":"43.65037,14.58511,43.65037,14.58511",
     "geom:latitude":14.58511,
     "geom:longitude":43.65037,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Sayaw",
+    "gn:country_code":"YE",
+    "gn:dem":2356,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064702,
+    "gn:latitude":14.58511,
+    "gn:longitude":43.65037,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"A\u015f \u015eay\u0101w",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064702"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081814,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eay\u0101w",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

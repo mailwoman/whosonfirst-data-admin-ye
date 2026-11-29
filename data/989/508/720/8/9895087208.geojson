@@ -9,6 +9,19 @@
     "geom:bbox":"44.81,15.98553,44.81,15.98553",
     "geom:latitude":15.98553,
     "geom:longitude":44.81,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"2601",
+    "gn:asciiname":"Al Khalaq",
+    "gn:country_code":"YE",
+    "gn:dem":1071,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13424695,
+    "gn:latitude":15.98553,
+    "gn:longitude":44.81,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al Khalaq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925175 (Majzar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13424695: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13424695"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087208,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khalaq",
     "wof:parent_id":1091925175,
     "wof:placetype":"locality",

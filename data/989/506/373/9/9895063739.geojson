@@ -9,6 +9,18 @@
     "geom:bbox":"43.92104,14.43737,43.92104,14.43737",
     "geom:latitude":14.43737,
     "geom:longitude":43.92104,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Jahrah as Safilah",
+    "gn:country_code":"YE",
+    "gn:dem":1727,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884736,
+    "gn:latitude":14.43737,
+    "gn:longitude":43.92104,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Ja\u1e29rah as S\u0101filah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884736: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884736"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063739,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ja\u1e29rah as S\u0101filah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

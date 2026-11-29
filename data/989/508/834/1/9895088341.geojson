@@ -9,6 +9,19 @@
     "geom:bbox":"44.35487,15.27253,44.35487,15.27253",
     "geom:latitude":15.27253,
     "geom:longitude":44.35487,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2305",
+    "gn:asciiname":"Al Hisn",
+    "gn:country_code":"YE",
+    "gn:dem":2383,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13444075,
+    "gn:latitude":15.27253,
+    "gn:longitude":44.35487,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28i\u015fn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925875 (Sanhan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13444075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13444075"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088341,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28i\u015fn",
     "wof:parent_id":1091925875,
     "wof:placetype":"locality",

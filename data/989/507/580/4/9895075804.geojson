@@ -9,6 +9,18 @@
     "geom:bbox":"43.80829,14.27711,43.80829,14.27711",
     "geom:latitude":14.27711,
     "geom:longitude":43.80829,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Az Zahwah",
+    "gn:country_code":"YE",
+    "gn:dem":1220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008075,
+    "gn:latitude":14.27711,
+    "gn:longitude":43.80829,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Az\u0327 Z\u0327ahwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008075"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075804,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327ahwah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

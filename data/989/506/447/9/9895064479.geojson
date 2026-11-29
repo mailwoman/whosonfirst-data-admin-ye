@@ -9,6 +9,18 @@
     "geom:bbox":"43.84777,14.21589,43.84777,14.21589",
     "geom:latitude":14.21589,
     "geom:longitude":43.84777,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt Furayjah",
+    "gn:country_code":"YE",
+    "gn:dem":1064,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895003,
+    "gn:latitude":14.21589,
+    "gn:longitude":43.84777,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt Furayjah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895003: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895003"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064479,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Furayjah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

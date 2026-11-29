@@ -9,6 +9,18 @@
     "geom:bbox":"43.73566,14.71383,43.73566,14.71383",
     "geom:latitude":14.71383,
     "geom:longitude":43.73566,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Salalah",
+    "gn:country_code":"YE",
+    "gn:dem":1467,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063955,
+    "gn:latitude":14.71383,
+    "gn:longitude":43.73566,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Sal\u0101lah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063955: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063955"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081260,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sal\u0101lah",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

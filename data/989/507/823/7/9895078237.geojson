@@ -9,6 +9,18 @@
     "geom:bbox":"43.80688,15.92031,43.80688,15.92031",
     "geom:latitude":15.92031,
     "geom:longitude":43.80688,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bani Ahmad",
+    "gn:country_code":"YE",
+    "gn:dem":1758,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048788,
+    "gn:latitude":15.92031,
+    "gn:longitude":43.80688,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ban\u012b A\u1e29mad",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048788: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048788"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078237,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b A\u1e29mad",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

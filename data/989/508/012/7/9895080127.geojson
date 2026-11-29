@@ -9,6 +9,18 @@
     "geom:bbox":"43.97217,14.53555,43.97217,14.53555",
     "geom:latitude":14.53555,
     "geom:longitude":43.97217,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ath Thawibah",
+    "gn:country_code":"YE",
+    "gn:dem":1907,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052167,
+    "gn:latitude":14.53555,
+    "gn:longitude":43.97217,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ath Thaw\u012bbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052167"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080127,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ath Thaw\u012bbah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

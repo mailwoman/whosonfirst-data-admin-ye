@@ -9,6 +9,18 @@
     "geom:bbox":"43.55295,15.02076,43.55295,15.02076",
     "geom:latitude":15.02076,
     "geom:longitude":43.55295,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Mughniyah",
+    "gn:country_code":"YE",
+    "gn:dem":525,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968034,
+    "gn:latitude":15.02076,
+    "gn:longitude":43.55295,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Mughn\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925849 (Sa'fan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968034"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073762,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mughn\u012byah",
     "wof:parent_id":1091925849,
     "wof:placetype":"locality",

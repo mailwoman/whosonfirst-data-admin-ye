@@ -9,6 +9,18 @@
     "geom:bbox":"43.49976,15.72001,43.49976,15.72001",
     "geom:latitude":15.72001,
     "geom:longitude":43.49976,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Midbab",
+    "gn:country_code":"YE",
+    "gn:dem":927,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029345,
+    "gn:latitude":15.72001,
+    "gn:longitude":43.49976,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Mi\u1e11b\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029345: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029345"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077897,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mi\u1e11b\u0101b",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

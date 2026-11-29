@@ -9,6 +9,18 @@
     "geom:bbox":"44.39186,13.65755,44.39186,13.65755",
     "geom:latitude":13.65755,
     "geom:longitude":44.39186,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Ad Darajah",
+    "gn:country_code":"YE",
+    "gn:dem":1212,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12073285,
+    "gn:latitude":13.65755,
+    "gn:longitude":44.39186,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Ad Darajah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073285: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073285"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083252,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Darajah",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

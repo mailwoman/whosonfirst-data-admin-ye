@@ -9,6 +9,18 @@
     "geom:bbox":"43.57452,14.69974,43.57452,14.69974",
     "geom:latitude":14.69974,
     "geom:longitude":43.57452,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Jadhbah",
+    "gn:country_code":"YE",
+    "gn:dem":1174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118224,
+    "gn:latitude":14.69974,
+    "gn:longitude":43.57452,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Al Jadhbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118224: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118224"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085971,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jadhbah",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

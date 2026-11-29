@@ -9,6 +9,18 @@
     "geom:bbox":"44.00403,13.12665,44.00403,13.12665",
     "geom:latitude":13.12665,
     "geom:longitude":44.00403,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Malih",
+    "gn:country_code":"YE",
+    "gn:dem":888,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099356,
+    "gn:latitude":13.12665,
+    "gn:longitude":44.00403,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al M\u0101li\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099356: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099356"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084817,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al M\u0101li\u1e29",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

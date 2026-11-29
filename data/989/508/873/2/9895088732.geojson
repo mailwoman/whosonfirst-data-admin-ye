@@ -9,6 +9,19 @@
     "geom:bbox":"43.64219,15.59866,43.64219,15.59866",
     "geom:latitude":15.59866,
     "geom:longitude":43.64219,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1727",
+    "gn:asciiname":"Bayt Muhammad Yahya",
+    "gn:country_code":"YE",
+    "gn:dem":2228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445362,
+    "gn:latitude":15.59866,
+    "gn:longitude":43.64219,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bayt Mu\u1e29ammad Ya\u1e29y\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445362: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445362"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088732,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Mu\u1e29ammad Ya\u1e29y\u00e1",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

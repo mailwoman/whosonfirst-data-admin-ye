@@ -9,6 +9,18 @@
     "geom:bbox":"43.85427,15.0486,43.85427,15.0486",
     "geom:latitude":15.0486,
     "geom:longitude":43.85427,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Lukam",
+    "gn:country_code":"YE",
+    "gn:dem":1522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102018,
+    "gn:latitude":15.0486,
+    "gn:longitude":43.85427,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Luk\u0101m",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102018"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085580,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Luk\u0101m",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

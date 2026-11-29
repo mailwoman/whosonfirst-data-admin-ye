@@ -9,6 +9,18 @@
     "geom:bbox":"44.22742,13.84358,44.22742,13.84358",
     "geom:latitude":13.84358,
     "geom:longitude":44.22742,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Jarabi",
+    "gn:country_code":"YE",
+    "gn:dem":2169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066254,
+    "gn:latitude":13.84358,
+    "gn:longitude":44.22742,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Jar\u0101b\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066254: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066254"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082250,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jar\u0101b\u012b",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"44.5016,13.76293,44.5016,13.76293",
     "geom:latitude":13.76293,
     "geom:longitude":44.5016,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"3009",
+    "gn:asciiname":"Al Akamah",
+    "gn:country_code":"YE",
+    "gn:dem":2297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446728,
+    "gn:latitude":13.76293,
+    "gn:longitude":44.5016,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Akamah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446728: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446728"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089186,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Akamah",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

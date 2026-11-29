@@ -9,6 +9,18 @@
     "geom:bbox":"44.00095,13.90247,44.00095,13.90247",
     "geom:latitude":13.90247,
     "geom:longitude":44.00095,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Manzil al Hajar",
+    "gn:country_code":"YE",
+    "gn:dem":1521,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005763,
+    "gn:latitude":13.90247,
+    "gn:longitude":44.00095,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Manzil al \u1e28ajar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005763: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005763"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075038,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Manzil al \u1e28ajar",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

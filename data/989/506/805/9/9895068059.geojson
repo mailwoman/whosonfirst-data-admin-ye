@@ -9,6 +9,18 @@
     "geom:bbox":"43.70918,13.85421,43.70918,13.85421",
     "geom:latitude":13.85421,
     "geom:longitude":43.70918,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hawd al Jamal",
+    "gn:country_code":"YE",
+    "gn:dem":604,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917036,
+    "gn:latitude":13.85421,
+    "gn:longitude":43.70918,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"\u1e28awd al Jamal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917036: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917036"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068059,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awd al Jamal",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

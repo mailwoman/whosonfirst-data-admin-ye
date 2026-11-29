@@ -9,6 +9,19 @@
     "geom:bbox":"44.25182,15.55709,44.25182,15.55709",
     "geom:latitude":15.55709,
     "geom:longitude":44.25182,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"1310",
+    "gn:asciiname":"Bayt Salih",
+    "gn:country_code":"YE",
+    "gn:dem":2135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13424344,
+    "gn:latitude":15.55709,
+    "gn:longitude":44.25182,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Bayt \u015e\u0101li\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921523 (Bani Al Harith), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13424344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13424344"
         }
     ],
     "mz:is_current":1,
@@ -63,7 +81,7 @@
         }
     ],
     "wof:id":9895087204,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u015e\u0101li\u1e29",
     "wof:parent_id":1091921523,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.11164,13.45522,44.11164,13.45522",
     "geom:latitude":13.45522,
     "geom:longitude":44.11164,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Ghandalah",
+    "gn:country_code":"YE",
+    "gn:dem":1508,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955460,
+    "gn:latitude":13.45522,
+    "gn:longitude":44.11164,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Ghandalah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955460: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955460"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071045,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghandalah",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

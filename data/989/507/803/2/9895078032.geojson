@@ -9,6 +9,18 @@
     "geom:bbox":"43.41326,16.00649,43.41326,16.00649",
     "geom:latitude":16.00649,
     "geom:longitude":43.41326,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt al Hayd",
+    "gn:country_code":"YE",
+    "gn:dem":659,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12032393,
+    "gn:latitude":16.00649,
+    "gn:longitude":43.41326,
+    "gn:modification_date":"2019-03-09",
+    "gn:name":"Bayt al \u1e28ayd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923413 (Aflah Al Yaman), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12032393: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12032393"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078032,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al \u1e28ayd",
     "wof:parent_id":1091923413,
     "wof:placetype":"locality",

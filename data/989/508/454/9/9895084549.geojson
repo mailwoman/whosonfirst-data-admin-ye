@@ -9,6 +9,18 @@
     "geom:bbox":"44.03742,13.2291,44.03742,13.2291",
     "geom:latitude":13.2291,
     "geom:longitude":44.03742,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dar al Qudsi",
+    "gn:country_code":"YE",
+    "gn:dem":1359,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098984,
+    "gn:latitude":13.2291,
+    "gn:longitude":44.03742,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"D\u0101r al Quds\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098984: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098984"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084549,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r al Quds\u012b",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

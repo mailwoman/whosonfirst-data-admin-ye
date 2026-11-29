@@ -9,6 +9,18 @@
     "geom:bbox":"43.60784,15.00623,43.60784,15.00623",
     "geom:latitude":15.00623,
     "geom:longitude":43.60784,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Az Zahrah",
+    "gn:country_code":"YE",
+    "gn:dem":637,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968233,
+    "gn:latitude":15.00623,
+    "gn:longitude":43.60784,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Az\u0327 Z\u0327ahrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925849 (Sa'fan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968233"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073835,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327ahrah",
     "wof:parent_id":1091925849,
     "wof:placetype":"locality",

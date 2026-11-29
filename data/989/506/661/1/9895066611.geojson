@@ -9,6 +9,18 @@
     "geom:bbox":"44.44506,14.0659,44.44506,14.0659",
     "geom:latitude":14.0659,
     "geom:longitude":44.44506,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Qarn",
+    "gn:country_code":"YE",
+    "gn:dem":2917,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901512,
+    "gn:latitude":14.0659,
+    "gn:longitude":44.44506,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Qarn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924467 (An Nadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066611,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qarn",
     "wof:parent_id":1091924467,
     "wof:placetype":"locality",

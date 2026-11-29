@@ -9,6 +9,19 @@
     "geom:bbox":"43.81513,13.53785,43.81513,13.53785",
     "geom:latitude":13.53785,
     "geom:longitude":43.81513,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1505",
+    "gn:asciiname":"Al Maydam",
+    "gn:country_code":"YE",
+    "gn:dem":814,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443073,
+    "gn:latitude":13.53785,
+    "gn:longitude":43.81513,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Mayd\u0101m",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443073: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443073"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mayd\u0101m",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

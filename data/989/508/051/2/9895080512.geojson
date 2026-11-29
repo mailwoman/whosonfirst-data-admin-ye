@@ -9,6 +9,18 @@
     "geom:bbox":"43.88289,14.61348,43.88289,14.61348",
     "geom:latitude":14.61348,
     "geom:longitude":43.88289,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Rukbat Dawud",
+    "gn:country_code":"YE",
+    "gn:dem":1738,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052658,
+    "gn:latitude":14.61348,
+    "gn:longitude":43.88289,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Rukbat D\u0101w\u016bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052658: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052658"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080512,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Rukbat D\u0101w\u016bd",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

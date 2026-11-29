@@ -9,6 +9,18 @@
     "geom:bbox":"43.94475,13.89491,43.94475,13.89491",
     "geom:latitude":13.89491,
     "geom:longitude":43.94475,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hibr",
+    "gn:country_code":"YE",
+    "gn:dem":1680,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098298,
+    "gn:latitude":13.89491,
+    "gn:longitude":43.94475,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28ibr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098298"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084096,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ibr",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

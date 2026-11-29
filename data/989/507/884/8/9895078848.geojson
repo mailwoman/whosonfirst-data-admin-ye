@@ -9,6 +9,18 @@
     "geom:bbox":"43.6987,15.81491,43.6987,15.81491",
     "geom:latitude":15.81491,
     "geom:longitude":43.6987,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt at Tamm",
+    "gn:country_code":"YE",
+    "gn:dem":1229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049785,
+    "gn:latitude":15.81491,
+    "gn:longitude":43.6987,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt at T\u0101mm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049785: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049785"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078848,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt at T\u0101mm",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

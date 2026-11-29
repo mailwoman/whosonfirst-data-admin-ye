@@ -9,6 +9,19 @@
     "geom:bbox":"45.40203,14.72185,45.40203,14.72185",
     "geom:latitude":14.72185,
     "geom:longitude":45.40203,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"2611",
+    "gn:asciiname":"As Saylah",
+    "gn:country_code":"YE",
+    "gn:dem":1996,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13411699,
+    "gn:latitude":14.72185,
+    "gn:longitude":45.40203,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"As Saylah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925025 (Al Abdiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13411699: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13411699"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087167,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Saylah",
     "wof:parent_id":1091925025,
     "wof:placetype":"locality",

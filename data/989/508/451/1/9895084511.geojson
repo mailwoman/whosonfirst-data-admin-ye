@@ -9,6 +9,18 @@
     "geom:bbox":"44.04046,13.18624,44.04046,13.18624",
     "geom:latitude":13.18624,
     "geom:longitude":44.04046,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dhilbah",
+    "gn:country_code":"YE",
+    "gn:dem":1376,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098929,
+    "gn:latitude":13.18624,
+    "gn:longitude":44.04046,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Dh\u012blbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098929"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084511,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012blbah",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

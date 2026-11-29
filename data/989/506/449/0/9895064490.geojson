@@ -9,6 +9,18 @@
     "geom:bbox":"43.85692,14.22565,43.85692,14.22565",
     "geom:latitude":14.22565,
     "geom:longitude":43.85692,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt al Jabal",
+    "gn:country_code":"YE",
+    "gn:dem":1396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895019,
+    "gn:latitude":14.22565,
+    "gn:longitude":43.85692,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt al Jabal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895019: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895019"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064490,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Jabal",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

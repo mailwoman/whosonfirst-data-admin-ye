@@ -9,6 +9,18 @@
     "geom:bbox":"43.79365,15.98358,43.79365,15.98358",
     "geom:latitude":15.98358,
     "geom:longitude":43.79365,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Baghwan",
+    "gn:country_code":"YE",
+    "gn:dem":1493,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048807,
+    "gn:latitude":15.98358,
+    "gn:longitude":43.79365,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Baghw\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048807: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048807"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078253,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Baghw\u0101n",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.65611,15.55114,43.65611,15.55114",
     "geom:latitude":15.55114,
     "geom:longitude":43.65611,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bayt Farhan",
+    "gn:country_code":"YE",
+    "gn:dem":1369,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050845,
+    "gn:latitude":15.55114,
+    "gn:longitude":43.65611,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Far\u1e29\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922059 (Maswar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050845: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050845"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079517,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Far\u1e29\u0101n",
     "wof:parent_id":1091922059,
     "wof:placetype":"locality",

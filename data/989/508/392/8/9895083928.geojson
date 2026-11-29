@@ -9,6 +9,18 @@
     "geom:bbox":"43.91172,13.88732,43.91172,13.88732",
     "geom:latitude":13.88732,
     "geom:longitude":43.91172,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Damajilah",
+    "gn:country_code":"YE",
+    "gn:dem":1785,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098033,
+    "gn:latitude":13.88732,
+    "gn:longitude":43.91172,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Dam\u0101jilah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098033: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098033"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083928,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dam\u0101jilah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

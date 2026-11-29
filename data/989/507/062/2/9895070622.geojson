@@ -9,6 +9,18 @@
     "geom:bbox":"43.7332,13.71965,43.7332,13.71965",
     "geom:latitude":13.71965,
     "geom:longitude":43.7332,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Nuqsan",
+    "gn:country_code":"YE",
+    "gn:dem":1370,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954366,
+    "gn:latitude":13.71965,
+    "gn:longitude":43.7332,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Nuq\u015f\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954366"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070622,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Nuq\u015f\u0101n",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

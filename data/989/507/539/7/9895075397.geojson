@@ -9,6 +9,18 @@
     "geom:bbox":"44.12029,13.91462,44.12029,13.91462",
     "geom:latitude":13.91462,
     "geom:longitude":44.12029,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt ad Dawashin",
+    "gn:country_code":"YE",
+    "gn:dem":2475,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006334,
+    "gn:latitude":13.91462,
+    "gn:longitude":44.12029,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Bayt ad Daw\u0101shin",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924651 (Jiblah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006334"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075397,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt ad Daw\u0101shin",
     "wof:parent_id":1091924651,
     "wof:placetype":"locality",

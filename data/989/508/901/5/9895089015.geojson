@@ -9,6 +9,19 @@
     "geom:bbox":"44.36133,13.78623,44.36133,13.78623",
     "geom:latitude":13.78623,
     "geom:longitude":44.36133,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1114",
+    "gn:asciiname":"Al Ghayl al Asdad",
+    "gn:country_code":"YE",
+    "gn:dem":1633,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446286,
+    "gn:latitude":13.78623,
+    "gn:longitude":44.36133,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Ghayl al Asd\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446286"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089015,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghayl al Asd\u0101d",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

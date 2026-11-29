@@ -9,6 +9,18 @@
     "geom:bbox":"44.01786,13.8056,44.01786,13.8056",
     "geom:latitude":13.8056,
     "geom:longitude":44.01786,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Mujzif",
+    "gn:country_code":"YE",
+    "gn:dem":2242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138072,
+    "gn:latitude":13.8056,
+    "gn:longitude":44.01786,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Al Mujzif",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138072: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138072"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086711,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mujzif",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

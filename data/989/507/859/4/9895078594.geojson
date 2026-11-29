@@ -9,6 +9,18 @@
     "geom:bbox":"43.6458,15.5707,43.6458,15.5707",
     "geom:latitude":15.5707,
     "geom:longitude":43.6458,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Dahish",
+    "gn:country_code":"YE",
+    "gn:dem":1716,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049345,
+    "gn:latitude":15.5707,
+    "gn:longitude":43.6458,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt D\u0101\u1e29ish",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049345: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049345"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078594,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt D\u0101\u1e29ish",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

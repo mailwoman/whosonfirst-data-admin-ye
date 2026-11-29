@@ -9,6 +9,18 @@
     "geom:bbox":"44.25855,13.16284,44.25855,13.16284",
     "geom:latitude":13.16284,
     "geom:longitude":44.25855,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Ar Rahah",
+    "gn:country_code":"YE",
+    "gn:dem":751,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967682,
+    "gn:latitude":13.16284,
+    "gn:longitude":44.25855,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ar R\u0101\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967682: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967682"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073715,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar R\u0101\u1e29ah",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

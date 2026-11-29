@@ -9,6 +9,18 @@
     "geom:bbox":"43.64565,14.57432,43.64565,14.57432",
     "geom:latitude":14.57432,
     "geom:longitude":43.64565,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Juhrah",
+    "gn:country_code":"YE",
+    "gn:dem":2584,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064495,
+    "gn:latitude":14.57432,
+    "gn:longitude":43.64565,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Ju\u1e29rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064495: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064495"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081660,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ju\u1e29rah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

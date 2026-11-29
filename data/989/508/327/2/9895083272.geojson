@@ -9,6 +9,18 @@
     "geom:bbox":"44.41161,13.73593,44.41161,13.73593",
     "geom:latitude":13.73593,
     "geom:longitude":44.41161,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Jarrat Maran",
+    "gn:country_code":"YE",
+    "gn:dem":1494,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12073313,
+    "gn:latitude":13.73593,
+    "gn:longitude":44.41161,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Jarrat Mar\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073313: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073313"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083272,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jarrat Mar\u0101n",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

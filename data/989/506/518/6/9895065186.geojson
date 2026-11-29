@@ -9,6 +9,18 @@
     "geom:bbox":"43.75258,14.00859,43.75258,14.00859",
     "geom:latitude":14.00859,
     "geom:longitude":43.75258,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dar ash Shajarah",
+    "gn:country_code":"YE",
+    "gn:dem":661,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11896816,
+    "gn:latitude":14.00859,
+    "gn:longitude":43.75258,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"D\u0101r ash Shajarah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896816: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896816"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065186,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r ash Shajarah",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.74764,14.49562,43.74764,14.49562",
     "geom:latitude":14.49562,
     "geom:longitude":43.74764,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Wadi Dawud",
+    "gn:country_code":"YE",
+    "gn:dem":1149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880502,
+    "gn:latitude":14.49562,
+    "gn:longitude":43.74764,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"W\u0101d\u012b D\u0101w\u016bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880502: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880502"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062073,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b D\u0101w\u016bd",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

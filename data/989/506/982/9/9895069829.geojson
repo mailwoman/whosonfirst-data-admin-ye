@@ -9,6 +9,18 @@
     "geom:bbox":"43.76778,13.52773,43.76778,13.52773",
     "geom:latitude":13.52773,
     "geom:longitude":43.76778,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Shatt ash Shami",
+    "gn:country_code":"YE",
+    "gn:dem":710,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11948707,
+    "gn:latitude":13.52773,
+    "gn:longitude":43.76778,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Sha\u0163\u0163 ash Sh\u0101m\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11948707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11948707"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069829,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sha\u0163\u0163 ash Sh\u0101m\u012b",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

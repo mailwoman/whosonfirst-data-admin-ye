@@ -9,6 +9,18 @@
     "geom:bbox":"43.33378,15.82088,43.33378,15.82088",
     "geom:latitude":15.82088,
     "geom:longitude":43.33378,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Ghamrah",
+    "gn:country_code":"YE",
+    "gn:dem":907,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029393,
+    "gn:latitude":15.82088,
+    "gn:longitude":43.33378,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Ghamrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029393: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029393"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077931,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghamrah",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

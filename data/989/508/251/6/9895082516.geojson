@@ -9,6 +9,18 @@
     "geom:bbox":"44.30437,13.94462,44.30437,13.94462",
     "geom:latitude":13.94462,
     "geom:longitude":44.30437,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Naqil Abu Zayd",
+    "gn:country_code":"YE",
+    "gn:dem":2157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066886,
+    "gn:latitude":13.94462,
+    "gn:longitude":44.30437,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Naq\u012bl Ab\u016b Zayd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066886: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066886"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082516,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Naq\u012bl Ab\u016b Zayd",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

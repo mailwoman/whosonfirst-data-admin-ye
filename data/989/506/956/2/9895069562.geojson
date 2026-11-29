@@ -9,6 +9,18 @@
     "geom:bbox":"43.85821,13.65599,43.85821,13.65599",
     "geom:latitude":13.65599,
     "geom:longitude":43.85821,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Hudn",
+    "gn:country_code":"YE",
+    "gn:dem":884,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11948305,
+    "gn:latitude":13.65599,
+    "gn:longitude":43.85821,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Al \u1e28u\u1e11n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11948305: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11948305"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069562,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28u\u1e11n",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

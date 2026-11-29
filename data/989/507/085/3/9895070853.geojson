@@ -9,6 +9,18 @@
     "geom:bbox":"44.01801,13.40931,44.01801,13.40931",
     "geom:latitude":13.40931,
     "geom:longitude":44.01801,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ad Dabbah",
+    "gn:country_code":"YE",
+    "gn:dem":1463,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955160,
+    "gn:latitude":13.40931,
+    "gn:longitude":44.01801,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"A\u1e11 \u1e10abbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926297 (Al Ma'afer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955160"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070853,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10abbah",
     "wof:parent_id":1091926297,
     "wof:placetype":"locality",

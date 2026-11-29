@@ -9,6 +9,18 @@
     "geom:bbox":"43.83483,13.76544,43.83483,13.76544",
     "geom:latitude":13.76544,
     "geom:longitude":43.83483,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Hawl Hawd",
+    "gn:country_code":"YE",
+    "gn:dem":1386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946434,
+    "gn:latitude":13.76544,
+    "gn:longitude":43.83483,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"\u1e28awl \u1e28awd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926675 (Shara'b Ar Rawnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946434"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069171,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awl \u1e28awd",
     "wof:parent_id":1091926675,
     "wof:placetype":"locality",

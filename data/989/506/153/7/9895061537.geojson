@@ -9,6 +9,18 @@
     "geom:bbox":"44.51419,14.03711,44.51419,14.03711",
     "geom:latitude":14.03711,
     "geom:longitude":44.51419,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Hijrah",
+    "gn:country_code":"YE",
+    "gn:dem":2425,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879577,
+    "gn:latitude":14.03711,
+    "gn:longitude":44.51419,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Hijrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924467 (An Nadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879577"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061537,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Hijrah",
     "wof:parent_id":1091924467,
     "wof:placetype":"locality",

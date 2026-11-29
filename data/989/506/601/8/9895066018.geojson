@@ -9,6 +9,18 @@
     "geom:bbox":"44.33638,14.06807,44.33638,14.06807",
     "geom:latitude":14.06807,
     "geom:longitude":44.33638,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt at Tawjali",
+    "gn:country_code":"YE",
+    "gn:dem":3010,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11899976,
+    "gn:latitude":14.06807,
+    "gn:longitude":44.33638,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt at Tawjal\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924511 (Ash Sha'ir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11899976: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11899976"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066018,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt at Tawjal\u012b",
     "wof:parent_id":1091924511,
     "wof:placetype":"locality",

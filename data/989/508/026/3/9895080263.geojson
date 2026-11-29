@@ -9,6 +9,18 @@
     "geom:bbox":"43.84304,14.74159,43.84304,14.74159",
     "geom:latitude":14.74159,
     "geom:longitude":43.84304,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Sabil",
+    "gn:country_code":"YE",
+    "gn:dem":1036,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052356,
+    "gn:latitude":14.74159,
+    "gn:longitude":43.84304,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"As Sab\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052356: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052356"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080263,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sab\u012bl",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

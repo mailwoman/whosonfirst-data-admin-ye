@@ -9,6 +9,19 @@
     "geom:bbox":"43.95964,15.10809,43.95964,15.10809",
     "geom:latitude":15.10809,
     "geom:longitude":43.95964,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2309",
+    "gn:asciiname":"Al Hisn",
+    "gn:country_code":"YE",
+    "gn:dem":2359,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447335,
+    "gn:latitude":15.10809,
+    "gn:longitude":43.95964,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28i\u015fn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447335: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447335"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089439,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28i\u015fn",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

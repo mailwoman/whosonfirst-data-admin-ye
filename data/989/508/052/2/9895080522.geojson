@@ -9,6 +9,18 @@
     "geom:bbox":"43.87707,14.6154,43.87707,14.6154",
     "geom:latitude":14.6154,
     "geom:longitude":43.87707,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Mishraqi",
+    "gn:country_code":"YE",
+    "gn:dem":1740,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052669,
+    "gn:latitude":14.6154,
+    "gn:longitude":43.87707,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mishr\u0101q\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052669: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052669"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080522,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mishr\u0101q\u012b",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

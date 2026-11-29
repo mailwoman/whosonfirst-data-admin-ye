@@ -9,6 +9,18 @@
     "geom:bbox":"43.67799,14.55485,43.67799,14.55485",
     "geom:latitude":14.55485,
     "geom:longitude":43.67799,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Suruf",
+    "gn:country_code":"YE",
+    "gn:dem":1684,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064152,
+    "gn:latitude":14.55485,
+    "gn:longitude":43.67799,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"A\u015f \u015eur\u016bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064152"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081402,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eur\u016bf",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.90798,15.23776,43.90798,15.23776",
     "geom:latitude":15.23776,
     "geom:longitude":43.90798,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt Manqash",
+    "gn:country_code":"YE",
+    "gn:dem":1836,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102439,
+    "gn:latitude":15.23776,
+    "gn:longitude":43.90798,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt Manqash",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102439: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102439"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085861,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Manqash",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

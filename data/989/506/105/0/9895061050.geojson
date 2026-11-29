@@ -9,6 +9,19 @@
     "geom:bbox":"45.02244,14.35659,45.02244,14.35659",
     "geom:latitude":14.35659,
     "geom:longitude":45.02244,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"1419",
+    "gn:asciiname":"Ash Sharyah",
+    "gn:country_code":"YE",
+    "gn:dem":2010,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":70759,
+    "gn:latitude":14.35659,
+    "gn:longitude":45.02244,
+    "gn:modification_date":"2012-01-16",
+    "gn:name":"Ash Sharyah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919203 (Ash Sharyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 70759: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/70759"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061050,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharyah",
     "wof:parent_id":1091919203,
     "wof:placetype":"locality",

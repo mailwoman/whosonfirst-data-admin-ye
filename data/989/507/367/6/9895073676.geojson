@@ -9,6 +9,18 @@
     "geom:bbox":"44.25214,13.20549,44.25214,13.20549",
     "geom:latitude":13.20549,
     "geom:longitude":44.25214,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"An Nabkh",
+    "gn:country_code":"YE",
+    "gn:dem":1160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967633,
+    "gn:latitude":13.20549,
+    "gn:longitude":44.25214,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"An Nabkh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967633: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967633"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073676,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Nabkh",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

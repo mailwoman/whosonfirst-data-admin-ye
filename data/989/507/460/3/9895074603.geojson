@@ -9,6 +9,18 @@
     "geom:bbox":"43.63646,14.99455,43.63646,14.99455",
     "geom:latitude":14.99455,
     "geom:longitude":43.63646,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Mahjaf",
+    "gn:country_code":"YE",
+    "gn:dem":704,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004605,
+    "gn:latitude":14.99455,
+    "gn:longitude":43.63646,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Mahjaf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919927 (Al Hajjaylah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004605: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004605"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074603,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mahjaf",
     "wof:parent_id":1091919927,
     "wof:placetype":"locality",

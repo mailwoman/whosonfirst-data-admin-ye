@@ -9,6 +9,18 @@
     "geom:bbox":"43.57766,14.97469,43.57766,14.97469",
     "geom:latitude":14.97469,
     "geom:longitude":43.57766,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Ad Dabr",
+    "gn:country_code":"YE",
+    "gn:dem":562,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004577,
+    "gn:latitude":14.97469,
+    "gn:longitude":43.57766,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"A\u1e11 \u1e10abr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919927 (Al Hajjaylah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004577"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074585,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10abr",
     "wof:parent_id":1091919927,
     "wof:placetype":"locality",

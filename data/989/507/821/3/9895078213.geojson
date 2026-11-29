@@ -9,6 +9,18 @@
     "geom:bbox":"43.63225,15.96577,43.63225,15.96577",
     "geom:latitude":15.96577,
     "geom:longitude":43.63225,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Kawlat Abu Khayrah",
+    "gn:country_code":"YE",
+    "gn:dem":918,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048750,
+    "gn:latitude":15.96577,
+    "gn:longitude":43.63225,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Kawlat Ab\u016b Khayrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048750: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048750"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078213,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kawlat Ab\u016b Khayrah",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

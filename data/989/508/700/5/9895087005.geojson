@@ -9,6 +9,19 @@
     "geom:bbox":"44.37678,14.33072,44.37678,14.33072",
     "geom:latitude":14.33072,
     "geom:longitude":44.37678,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1102",
+    "gn:asciiname":"Bani Sari",
+    "gn:country_code":"YE",
+    "gn:dem":2675,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406520,
+    "gn:latitude":14.33072,
+    "gn:longitude":44.37678,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Ban\u012b S\u0101r\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924693 (Yarim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406520"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087005,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b S\u0101r\u012b",
     "wof:parent_id":1091924693,
     "wof:placetype":"locality",

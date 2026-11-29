@@ -9,6 +9,18 @@
     "geom:bbox":"43.71225,13.85566,43.71225,13.85566",
     "geom:latitude":13.85566,
     "geom:longitude":43.71225,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qaryat Muttahar",
+    "gn:country_code":"YE",
+    "gn:dem":608,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11916867,
+    "gn:latitude":13.85566,
+    "gn:longitude":43.71225,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Qaryat Mu\u0163\u0163ahar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11916867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11916867"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067954,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qaryat Mu\u0163\u0163ahar",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

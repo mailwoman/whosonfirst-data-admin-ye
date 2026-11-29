@@ -9,6 +9,18 @@
     "geom:bbox":"44.32522,13.87256,44.32522,13.87256",
     "geom:latitude":13.87256,
     "geom:longitude":44.32522,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Jarshab",
+    "gn:country_code":"YE",
+    "gn:dem":1586,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066743,
+    "gn:latitude":13.87256,
+    "gn:longitude":44.32522,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Jarshab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066743"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082417,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jarshab",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

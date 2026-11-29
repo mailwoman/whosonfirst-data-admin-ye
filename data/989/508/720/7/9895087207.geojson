@@ -9,6 +9,19 @@
     "geom:bbox":"44.41922,15.65434,44.41922,15.65434",
     "geom:latitude":15.65434,
     "geom:longitude":44.41922,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2303",
+    "gn:asciiname":"Al Ghayl",
+    "gn:country_code":"YE",
+    "gn:dem":1991,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13424433,
+    "gn:latitude":15.65434,
+    "gn:longitude":44.41922,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al Ghayl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925829 (Nihm), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13424433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13424433"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087207,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghayl",
     "wof:parent_id":1091925829,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.01012,14.0227,44.01012,14.0227",
     "geom:latitude":14.0227,
     "geom:longitude":44.01012,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Shari al Qaryah",
+    "gn:country_code":"YE",
+    "gn:dem":1994,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11914280,
+    "gn:latitude":14.0227,
+    "gn:longitude":44.01012,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Shar\u012b al Qaryah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11914280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11914280"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067322,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Shar\u012b al Qaryah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

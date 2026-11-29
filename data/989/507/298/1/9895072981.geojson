@@ -9,6 +9,18 @@
     "geom:bbox":"44.29046,13.35187,44.29046,13.35187",
     "geom:latitude":13.35187,
     "geom:longitude":44.29046,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dar as Suq",
+    "gn:country_code":"YE",
+    "gn:dem":1138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966413,
+    "gn:latitude":13.35187,
+    "gn:longitude":44.29046,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"D\u0101r as S\u016bq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966413: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966413"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072981,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r as S\u016bq",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

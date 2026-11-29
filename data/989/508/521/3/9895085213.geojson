@@ -9,6 +9,18 @@
     "geom:bbox":"44.1852,14.58986,44.1852,14.58986",
     "geom:latitude":14.58986,
     "geom:longitude":44.1852,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Sarm",
+    "gn:country_code":"YE",
+    "gn:dem":2340,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099912,
+    "gn:latitude":14.58986,
+    "gn:longitude":44.1852,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"A\u015f \u015earm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922249 (Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099912: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099912"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085213,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015earm",
     "wof:parent_id":1091922249,
     "wof:placetype":"locality",

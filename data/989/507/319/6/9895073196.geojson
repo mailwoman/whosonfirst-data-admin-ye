@@ -9,6 +9,18 @@
     "geom:bbox":"44.35359,13.36904,44.35359,13.36904",
     "geom:latitude":13.36904,
     "geom:longitude":44.35359,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Ar Rawqisah",
+    "gn:country_code":"YE",
+    "gn:dem":1009,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966746,
+    "gn:latitude":13.36904,
+    "gn:longitude":44.35359,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ar Rawq\u012b\u015fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966746: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966746"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073196,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rawq\u012b\u015fah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

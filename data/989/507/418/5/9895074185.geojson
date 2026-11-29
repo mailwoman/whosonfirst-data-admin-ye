@@ -9,6 +9,18 @@
     "geom:bbox":"44.45934,14.74452,44.45934,14.74452",
     "geom:latitude":14.74452,
     "geom:longitude":44.45934,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ghawl al Majih",
+    "gn:country_code":"YE",
+    "gn:dem":2340,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970270,
+    "gn:latitude":14.74452,
+    "gn:longitude":44.45934,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ghawl al Maj\u012b\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922199 (Al Hada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970270: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970270"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074185,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghawl al Maj\u012b\u1e29",
     "wof:parent_id":1091922199,
     "wof:placetype":"locality",

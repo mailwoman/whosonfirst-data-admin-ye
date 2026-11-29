@@ -9,6 +9,18 @@
     "geom:bbox":"43.87702,14.37641,43.87702,14.37641",
     "geom:latitude":14.37641,
     "geom:longitude":43.87702,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Dhi Qard",
+    "gn:country_code":"YE",
+    "gn:dem":1570,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884926,
+    "gn:latitude":14.37641,
+    "gn:longitude":43.87702,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Dh\u012b Qar\u1e11",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884926: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884926"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063868,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b Qar\u1e11",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

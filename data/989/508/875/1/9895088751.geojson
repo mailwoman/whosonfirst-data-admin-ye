@@ -9,6 +9,19 @@
     "geom:bbox":"43.6,15.74127,43.6,15.74127",
     "geom:latitude":15.74127,
     "geom:longitude":43.6,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1720",
+    "gn:asciiname":"Al Juruf",
+    "gn:country_code":"YE",
+    "gn:dem":1316,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445404,
+    "gn:latitude":15.74127,
+    "gn:longitude":43.6,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Jur\u016bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445404: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445404"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088751,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jur\u016bf",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

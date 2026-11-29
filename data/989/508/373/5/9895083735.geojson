@@ -9,6 +9,18 @@
     "geom:bbox":"44.86816,13.98361,44.86816,13.98361",
     "geom:latitude":13.98361,
     "geom:longitude":44.86816,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Khudaylah",
+    "gn:country_code":"YE",
+    "gn:dem":2073,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097723,
+    "gn:latitude":13.98361,
+    "gn:longitude":44.86816,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Khudaylah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919781 (Juban), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097723: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097723"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083735,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Khudaylah",
     "wof:parent_id":1091919781,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.94623,14.51694,43.94623,14.51694",
     "geom:latitude":14.51694,
     "geom:longitude":43.94623,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Salm",
+    "gn:country_code":"YE",
+    "gn:dem":2138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052121,
+    "gn:latitude":14.51694,
+    "gn:longitude":43.94623,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"As Salm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052121: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052121"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080092,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Salm",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

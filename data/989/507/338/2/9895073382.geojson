@@ -9,6 +9,18 @@
     "geom:bbox":"44.43977,13.2642,44.43977,13.2642",
     "geom:latitude":13.2642,
     "geom:longitude":44.43977,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Najd Hammadi",
+    "gn:country_code":"YE",
+    "gn:dem":1526,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967161,
+    "gn:latitude":13.2642,
+    "gn:longitude":44.43977,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Najd \u1e28amm\u0101d\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967161: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967161"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073382,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Najd \u1e28amm\u0101d\u012b",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

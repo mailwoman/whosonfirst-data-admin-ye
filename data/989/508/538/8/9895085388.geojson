@@ -9,6 +9,18 @@
     "geom:bbox":"44.0602,14.51489,44.0602,14.51489",
     "geom:latitude":14.51489,
     "geom:longitude":44.0602,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Natit",
+    "gn:country_code":"YE",
+    "gn:dem":2526,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100183,
+    "gn:latitude":14.51489,
+    "gn:longitude":44.0602,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Na\u0163\u012bt",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100183: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100183"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085388,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Na\u0163\u012bt",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

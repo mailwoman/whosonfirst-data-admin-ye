@@ -9,6 +9,18 @@
     "geom:bbox":"44.11724,13.48294,44.11724,13.48294",
     "geom:latitude":13.48294,
     "geom:longitude":44.11724,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Akamat Hasan",
+    "gn:country_code":"YE",
+    "gn:dem":1473,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955469,
+    "gn:latitude":13.48294,
+    "gn:longitude":44.11724,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Akamat \u1e28asan",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955469: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955469"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071053,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat \u1e28asan",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

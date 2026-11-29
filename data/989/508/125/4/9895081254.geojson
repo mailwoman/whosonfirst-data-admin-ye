@@ -9,6 +9,18 @@
     "geom:bbox":"43.69911,14.74133,43.69911,14.74133",
     "geom:latitude":14.74133,
     "geom:longitude":43.69911,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Hadrun",
+    "gn:country_code":"YE",
+    "gn:dem":1373,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063948,
+    "gn:latitude":14.74133,
+    "gn:longitude":43.69911,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u1e28a\u1e11r\u016bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063948: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063948"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081254,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28a\u1e11r\u016bn",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

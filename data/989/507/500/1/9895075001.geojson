@@ -9,6 +9,18 @@
     "geom:bbox":"43.66369,14.93899,43.66369,14.93899",
     "geom:latitude":14.93899,
     "geom:longitude":43.66369,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Tammah",
+    "gn:country_code":"YE",
+    "gn:dem":739,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005157,
+    "gn:latitude":14.93899,
+    "gn:longitude":43.66369,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"\u0162amm\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005157: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005157"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075001,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0162amm\u0101\u1e29",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

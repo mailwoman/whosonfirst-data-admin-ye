@@ -9,6 +9,18 @@
     "geom:bbox":"43.9713,13.79344,43.9713,13.79344",
     "geom:latitude":13.79344,
     "geom:longitude":43.9713,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayn ad Duyur",
+    "gn:country_code":"YE",
+    "gn:dem":1610,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918460,
+    "gn:latitude":13.79344,
+    "gn:longitude":43.9713,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Bayn ad Duy\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918460: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918460"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068615,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayn ad Duy\u016br",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

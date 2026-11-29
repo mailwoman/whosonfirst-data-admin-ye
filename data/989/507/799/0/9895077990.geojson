@@ -9,6 +9,18 @@
     "geom:bbox":"43.18633,15.67623,43.18633,15.67623",
     "geom:latitude":15.67623,
     "geom:longitude":43.18633,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"At Tawash",
+    "gn:country_code":"YE",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029483,
+    "gn:latitude":15.67623,
+    "gn:longitude":43.18633,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"A\u0163 \u0162aw\u0101sh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920353 (Az Zuhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029483: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029483"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077990,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u0163 \u0162aw\u0101sh",
     "wof:parent_id":1091920353,
     "wof:placetype":"locality",

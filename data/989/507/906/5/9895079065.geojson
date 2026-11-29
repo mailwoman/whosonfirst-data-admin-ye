@@ -9,6 +9,18 @@
     "geom:bbox":"43.55683,15.73868,43.55683,15.73868",
     "geom:latitude":15.73868,
     "geom:longitude":43.55683,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Manadir",
+    "gn:country_code":"YE",
+    "gn:dem":1872,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050120,
+    "gn:latitude":15.73868,
+    "gn:longitude":43.55683,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Man\u0101dir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050120: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050120"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079065,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Man\u0101dir",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

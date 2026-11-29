@@ -9,6 +9,18 @@
     "geom:bbox":"43.97808,15.15804,43.97808,15.15804",
     "geom:latitude":15.15804,
     "geom:longitude":43.97808,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt ar Radmi",
+    "gn:country_code":"YE",
+    "gn:dem":2526,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102277,
+    "gn:latitude":15.15804,
+    "gn:longitude":43.97808,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt ar Radm\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925787 (Bani Matar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102277: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102277"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085754,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt ar Radm\u012b",
     "wof:parent_id":1091925787,
     "wof:placetype":"locality",

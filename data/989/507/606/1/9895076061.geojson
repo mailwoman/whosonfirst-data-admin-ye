@@ -9,6 +9,18 @@
     "geom:bbox":"43.81027,14.31857,43.81027,14.31857",
     "geom:latitude":14.31857,
     "geom:longitude":43.81027,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Di Wahn",
+    "gn:country_code":"YE",
+    "gn:dem":1523,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008431,
+    "gn:latitude":14.31857,
+    "gn:longitude":43.81027,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"D\u012b Wa\u1e29n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008431"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076061,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u012b Wa\u1e29n",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

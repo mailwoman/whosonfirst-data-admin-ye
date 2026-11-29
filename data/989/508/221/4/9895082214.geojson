@@ -9,6 +9,18 @@
     "geom:bbox":"44.2071,13.83981,44.2071,13.83981",
     "geom:latitude":13.83981,
     "geom:longitude":44.2071,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Madmul",
+    "gn:country_code":"YE",
+    "gn:dem":2068,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066207,
+    "gn:latitude":13.83981,
+    "gn:longitude":44.2071,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Madm\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066207: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066207"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082214,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Madm\u016bl",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

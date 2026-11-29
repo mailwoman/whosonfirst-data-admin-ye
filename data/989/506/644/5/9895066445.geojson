@@ -9,6 +9,18 @@
     "geom:bbox":"44.42107,14.12628,44.42107,14.12628",
     "geom:latitude":14.12628,
     "geom:longitude":44.42107,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt al Hasharah",
+    "gn:country_code":"YE",
+    "gn:dem":2257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901269,
+    "gn:latitude":14.12628,
+    "gn:longitude":44.42107,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt al \u1e28asharah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924507 (As Saddah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901269: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901269"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066445,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al \u1e28asharah",
     "wof:parent_id":1091924507,
     "wof:placetype":"locality",

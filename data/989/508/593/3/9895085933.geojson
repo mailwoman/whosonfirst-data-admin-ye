@@ -9,6 +9,18 @@
     "geom:bbox":"44.00912,14.80467,44.00912,14.80467",
     "geom:latitude":14.80467,
     "geom:longitude":44.00912,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt al Jirn",
+    "gn:country_code":"YE",
+    "gn:dem":1771,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12106432,
+    "gn:latitude":14.80467,
+    "gn:longitude":44.00912,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Bayt al Jirn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12106432: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12106432"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085933,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Jirn",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

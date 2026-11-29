@@ -9,6 +9,18 @@
     "geom:bbox":"44.29525,14.01751,44.29525,14.01751",
     "geom:latitude":14.01751,
     "geom:longitude":44.29525,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ruwayn",
+    "gn:country_code":"YE",
+    "gn:dem":2330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11900304,
+    "gn:latitude":14.01751,
+    "gn:longitude":44.29525,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Ruwayn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924513 (Ba'dan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11900304: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11900304"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066225,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ruwayn",
     "wof:parent_id":1091924513,
     "wof:placetype":"locality",

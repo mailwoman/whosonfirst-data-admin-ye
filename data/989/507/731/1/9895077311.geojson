@@ -9,6 +9,18 @@
     "geom:bbox":"43.3645,15.96359,43.3645,15.96359",
     "geom:latitude":15.96359,
     "geom:longitude":43.3645,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bani Qinmah",
+    "gn:country_code":"YE",
+    "gn:dem":429,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028508,
+    "gn:latitude":15.96359,
+    "gn:longitude":43.3645,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ban\u012b Qinmah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923953 (Khayran Al Muharraq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028508: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028508"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077311,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b Qinmah",
     "wof:parent_id":1091923953,
     "wof:placetype":"locality",

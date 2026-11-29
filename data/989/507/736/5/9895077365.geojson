@@ -9,6 +9,18 @@
     "geom:bbox":"43.18182,15.91334,43.18182,15.91334",
     "geom:latitude":15.91334,
     "geom:longitude":43.18182,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Habil Bin Jaradah",
+    "gn:country_code":"YE",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028587,
+    "gn:latitude":15.91334,
+    "gn:longitude":43.18182,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"\u1e28ab\u012bl Bin Jarad\u0101h",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923385 (Abs), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028587"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077365,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ab\u012bl Bin Jarad\u0101h",
     "wof:parent_id":1091923385,
     "wof:placetype":"locality",

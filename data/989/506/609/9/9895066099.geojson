@@ -9,6 +9,18 @@
     "geom:bbox":"44.25507,14.09154,44.25507,14.09154",
     "geom:latitude":14.09154,
     "geom:longitude":44.25507,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt Suwaylih",
+    "gn:country_code":"YE",
+    "gn:dem":2260,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11900094,
+    "gn:latitude":14.09154,
+    "gn:longitude":44.25507,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt \u015euwayli\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11900094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11900094"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066099,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u015euwayli\u1e29",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

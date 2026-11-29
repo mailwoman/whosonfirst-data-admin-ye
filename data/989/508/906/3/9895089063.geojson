@@ -9,6 +9,19 @@
     "geom:bbox":"44.47458,13.8719,44.47458,13.8719",
     "geom:latitude":13.8719,
     "geom:longitude":44.47458,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"3003",
+    "gn:asciiname":"Al Habil",
+    "gn:country_code":"YE",
+    "gn:dem":1405,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446400,
+    "gn:latitude":13.8719,
+    "gn:longitude":44.47458,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28ab\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446400"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089063,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ab\u012bl",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

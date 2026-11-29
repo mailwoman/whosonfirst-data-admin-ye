@@ -9,6 +9,18 @@
     "geom:bbox":"43.81247,15.32036,43.81247,15.32036",
     "geom:latitude":15.32036,
     "geom:longitude":43.81247,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Ghabri",
+    "gn:country_code":"YE",
+    "gn:dem":1609,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102512,
+    "gn:latitude":15.32036,
+    "gn:longitude":43.81247,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Ghabr\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085911,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghabr\u012b",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

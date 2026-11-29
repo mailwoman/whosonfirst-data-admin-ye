@@ -9,6 +9,18 @@
     "geom:bbox":"43.64124,15.81914,43.64124,15.81914",
     "geom:latitude":15.81914,
     "geom:longitude":43.64124,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"An Nadamah",
+    "gn:country_code":"YE",
+    "gn:dem":1149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048570,
+    "gn:latitude":15.81914,
+    "gn:longitude":43.64124,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"An Nad\u0101mah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048570: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048570"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078086,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Nad\u0101mah",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

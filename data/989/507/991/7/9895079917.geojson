@@ -9,6 +9,18 @@
     "geom:bbox":"43.97131,14.65541,43.97131,14.65541",
     "geom:latitude":14.65541,
     "geom:longitude":43.97131,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt al Hamis",
+    "gn:country_code":"YE",
+    "gn:dem":1475,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051874,
+    "gn:latitude":14.65541,
+    "gn:longitude":43.97131,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt al Ham\u012bs",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051874: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051874"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079917,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Ham\u012bs",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

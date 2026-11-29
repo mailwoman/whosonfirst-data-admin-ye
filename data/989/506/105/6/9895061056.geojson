@@ -9,7 +9,20 @@
     "geom:bbox":"43.45507,16.24466,43.45507,16.24466",
     "geom:latitude":16.24466,
     "geom:longitude":43.45507,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1707",
+    "gn:asciiname":"Al Qaryah",
+    "gn:country_code":"YE",
+    "gn:dem":1524,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7656525,
+    "gn:latitude":16.24466,
+    "gn:longitude":43.45507,
+    "gn:modification_date":"2016-06-22",
+    "gn:name":"Al Qaryah",
     "gn:population":17,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924059 (Kushar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7656525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7656525"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895061056,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qaryah",
     "wof:parent_id":1091924059,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.2494,14.75021,44.2494,14.75021",
     "geom:latitude":14.75021,
     "geom:longitude":44.2494,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ad Darbi",
+    "gn:country_code":"YE",
+    "gn:dem":2172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099512,
+    "gn:latitude":14.75021,
+    "gn:longitude":44.2494,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Ad Darb\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084917,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Darb\u012b",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

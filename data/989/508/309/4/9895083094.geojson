@@ -9,6 +9,18 @@
     "geom:bbox":"44.37213,13.73746,44.37213,13.73746",
     "geom:latitude":13.73746,
     "geom:longitude":44.37213,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Aqhaf",
+    "gn:country_code":"YE",
+    "gn:dem":1700,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12073051,
+    "gn:latitude":13.73746,
+    "gn:longitude":44.37213,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Aq\u1e29af",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073051: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073051"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083094,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Aq\u1e29af",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

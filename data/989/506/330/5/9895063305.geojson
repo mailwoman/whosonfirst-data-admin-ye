@@ -9,6 +9,18 @@
     "geom:bbox":"43.93816,14.46673,43.93816,14.46673",
     "geom:latitude":14.46673,
     "geom:longitude":43.93816,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ar Rahah",
+    "gn:country_code":"YE",
+    "gn:dem":2220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884119,
+    "gn:latitude":14.46673,
+    "gn:longitude":43.93816,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Ar R\u0101\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884119: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884119"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063305,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar R\u0101\u1e29ah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

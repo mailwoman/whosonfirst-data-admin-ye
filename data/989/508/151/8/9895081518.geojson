@@ -9,6 +9,18 @@
     "geom:bbox":"43.63302,14.53358,43.63302,14.53358",
     "geom:latitude":14.53358,
     "geom:longitude":43.63302,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Kamur",
+    "gn:country_code":"YE",
+    "gn:dem":1468,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064306,
+    "gn:latitude":14.53358,
+    "gn:longitude":43.63302,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Kam\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064306"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081518,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kam\u016br",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

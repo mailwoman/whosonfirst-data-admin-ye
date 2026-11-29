@@ -9,6 +9,18 @@
     "geom:bbox":"43.71512,14.26388,43.71512,14.26388",
     "geom:latitude":14.26388,
     "geom:longitude":43.71512,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Dar Hatim",
+    "gn:country_code":"YE",
+    "gn:dem":944,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880427,
+    "gn:latitude":14.26388,
+    "gn:longitude":43.71512,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"D\u0101r \u1e28\u0101tim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880427"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062024,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r \u1e28\u0101tim",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

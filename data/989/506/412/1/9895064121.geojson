@@ -9,6 +9,18 @@
     "geom:bbox":"43.92354,14.34193,43.92354,14.34193",
     "geom:latitude":14.34193,
     "geom:longitude":43.92354,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"As Salalah",
+    "gn:country_code":"YE",
+    "gn:dem":1444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894314,
+    "gn:latitude":14.34193,
+    "gn:longitude":43.92354,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"A\u015f \u015ealalah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894314: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894314"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064121,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015ealalah",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

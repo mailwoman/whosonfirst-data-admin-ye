@@ -9,6 +9,18 @@
     "geom:bbox":"43.25837,15.91102,43.25837,15.91102",
     "geom:latitude":15.91102,
     "geom:longitude":43.25837,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ad Darbah",
+    "gn:country_code":"YE",
+    "gn:dem":306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029134,
+    "gn:latitude":15.91102,
+    "gn:longitude":43.25837,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"A\u1e11 \u1e10arbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029134"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077751,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10arbah",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

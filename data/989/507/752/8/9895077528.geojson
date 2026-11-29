@@ -9,6 +9,18 @@
     "geom:bbox":"43.33204,15.87344,43.33204,15.87344",
     "geom:latitude":15.87344,
     "geom:longitude":43.33204,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Jirab",
+    "gn:country_code":"YE",
+    "gn:dem":528,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028813,
+    "gn:latitude":15.87344,
+    "gn:longitude":43.33204,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Jirab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028813"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077528,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jirab",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.60039,14.60793,43.60039,14.60793",
     "geom:latitude":14.60793,
     "geom:longitude":43.60039,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Raqbah",
+    "gn:country_code":"YE",
+    "gn:dem":1027,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118886,
+    "gn:latitude":14.60793,
+    "gn:longitude":43.60039,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Raqbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118886: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118886"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086480,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Raqbah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

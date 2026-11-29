@@ -9,6 +9,18 @@
     "geom:bbox":"43.74545,13.60793,43.74545,13.60793",
     "geom:latitude":13.60793,
     "geom:longitude":43.74545,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Tawr adh Dhib",
+    "gn:country_code":"YE",
+    "gn:dem":686,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11953990,
+    "gn:latitude":13.60793,
+    "gn:longitude":43.74545,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"\u0162awr adh Dh\u012bb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11953990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11953990"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070335,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0162awr adh Dh\u012bb",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

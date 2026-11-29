@@ -9,6 +9,18 @@
     "geom:bbox":"43.6973,14.68537,43.6973,14.68537",
     "geom:latitude":14.68537,
     "geom:longitude":43.6973,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Salfa",
+    "gn:country_code":"YE",
+    "gn:dem":1963,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063880,
+    "gn:latitude":14.68537,
+    "gn:longitude":43.6973,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"As Salf\u0101",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063880"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081197,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Salf\u0101",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

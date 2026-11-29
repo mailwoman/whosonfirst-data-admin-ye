@@ -9,6 +9,18 @@
     "geom:bbox":"43.66585,14.57328,43.66585,14.57328",
     "geom:latitude":14.57328,
     "geom:longitude":43.66585,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Mihraq",
+    "gn:country_code":"YE",
+    "gn:dem":1888,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064184,
+    "gn:latitude":14.57328,
+    "gn:longitude":43.66585,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Mi\u1e29r\u0101q",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064184"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081421,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mi\u1e29r\u0101q",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.20553,13.87258,44.20553,13.87258",
     "geom:latitude":13.87258,
     "geom:longitude":44.20553,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qifat al Akamah",
+    "gn:country_code":"YE",
+    "gn:dem":2181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066412,
+    "gn:latitude":13.87258,
+    "gn:longitude":44.20553,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Qifat al Akamah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066412"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082339,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qifat al Akamah",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

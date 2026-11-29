@@ -9,6 +9,18 @@
     "geom:bbox":"44.62705,14.31209,44.62705,14.31209",
     "geom:latitude":14.31209,
     "geom:longitude":44.62705,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Al Lakmah",
+    "gn:country_code":"YE",
+    "gn:dem":2450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879204,
+    "gn:latitude":14.31209,
+    "gn:longitude":44.62705,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Lakmah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919533 (Sabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879204"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061329,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Lakmah",
     "wof:parent_id":1091919533,
     "wof:placetype":"locality",

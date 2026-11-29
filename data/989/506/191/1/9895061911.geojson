@@ -9,6 +9,18 @@
     "geom:bbox":"43.7148,14.31006,43.7148,14.31006",
     "geom:latitude":14.31006,
     "geom:longitude":43.7148,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Dhi Jabalah",
+    "gn:country_code":"YE",
+    "gn:dem":1119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880270,
+    "gn:latitude":14.31006,
+    "gn:longitude":43.7148,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Dh\u012b Jabalah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880270: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880270"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061911,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b Jabalah",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

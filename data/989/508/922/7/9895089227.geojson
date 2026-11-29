@@ -9,6 +9,19 @@
     "geom:bbox":"43.88221,13.90905,43.88221,13.90905",
     "geom:latitude":13.90905,
     "geom:longitude":43.88221,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1111",
+    "gn:asciiname":"Dar an Naqil",
+    "gn:country_code":"YE",
+    "gn:dem":1336,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446803,
+    "gn:latitude":13.90905,
+    "gn:longitude":43.88221,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"D\u0101r an Naq\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446803"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089227,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r an Naq\u012bl",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

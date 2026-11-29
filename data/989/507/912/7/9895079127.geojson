@@ -9,6 +9,18 @@
     "geom:bbox":"43.56359,15.626,43.56359,15.626",
     "geom:latitude":15.626,
     "geom:longitude":43.56359,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mighrab Jabal al Wahit",
+    "gn:country_code":"YE",
+    "gn:dem":1569,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050208,
+    "gn:latitude":15.626,
+    "gn:longitude":43.56359,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Mighr\u0101b Jabal al W\u0101\u1e29i\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050208"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079127,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mighr\u0101b Jabal al W\u0101\u1e29i\u0163",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

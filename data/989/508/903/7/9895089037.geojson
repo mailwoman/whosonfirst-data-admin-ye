@@ -9,6 +9,19 @@
     "geom:bbox":"44.37392,13.97693,44.37392,13.97693",
     "geom:latitude":13.97693,
     "geom:longitude":44.37392,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1113",
+    "gn:asciiname":"Al Fajahi",
+    "gn:country_code":"YE",
+    "gn:dem":2168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446320,
+    "gn:latitude":13.97693,
+    "gn:longitude":44.37392,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Faj\u0101\u1e29\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924513 (Ba'dan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446320: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446320"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089037,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Faj\u0101\u1e29\u012b",
     "wof:parent_id":1091924513,
     "wof:placetype":"locality",

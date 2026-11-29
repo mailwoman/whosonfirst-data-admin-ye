@@ -9,6 +9,19 @@
     "geom:bbox":"45.37269,15.52133,45.37269,15.52133",
     "geom:latitude":15.52133,
     "geom:longitude":45.37269,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"2613",
+    "gn:asciiname":"Al Hani",
+    "gn:country_code":"YE",
+    "gn:dem":1077,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13410507,
+    "gn:latitude":15.52133,
+    "gn:longitude":45.37269,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al \u1e28\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925199 (Marib), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13410507: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13410507"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087122,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28\u0101n\u012b",
     "wof:parent_id":1091925199,
     "wof:placetype":"locality",

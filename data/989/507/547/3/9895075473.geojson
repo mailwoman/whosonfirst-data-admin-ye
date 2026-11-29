@@ -9,6 +9,18 @@
     "geom:bbox":"44.03611,13.90297,44.03611,13.90297",
     "geom:latitude":13.90297,
     "geom:longitude":44.03611,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ar Rishah",
+    "gn:country_code":"YE",
+    "gn:dem":1474,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006444,
+    "gn:latitude":13.90297,
+    "gn:longitude":44.03611,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ar R\u012bshah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924651 (Jiblah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006444"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075473,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar R\u012bshah",
     "wof:parent_id":1091924651,
     "wof:placetype":"locality",

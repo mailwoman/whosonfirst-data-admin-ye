@@ -9,6 +9,18 @@
     "geom:bbox":"43.81002,14.16916,43.81002,14.16916",
     "geom:latitude":14.16916,
     "geom:longitude":43.81002,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Mikshar",
+    "gn:country_code":"YE",
+    "gn:dem":741,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894691,
+    "gn:latitude":14.16916,
+    "gn:longitude":43.81002,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Mikshar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894691: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894691"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064267,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mikshar",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

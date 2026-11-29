@@ -9,6 +9,18 @@
     "geom:bbox":"44.04114,14.54083,44.04114,14.54083",
     "geom:latitude":14.54083,
     "geom:longitude":44.04114,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Harabah",
+    "gn:country_code":"YE",
+    "gn:dem":1838,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100166,
+    "gn:latitude":14.54083,
+    "gn:longitude":44.04114,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al \u1e28ar\u0101bah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100166"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085376,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ar\u0101bah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

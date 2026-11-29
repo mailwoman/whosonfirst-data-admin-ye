@@ -9,6 +9,18 @@
     "geom:bbox":"43.69699,15.63855,43.69699,15.63855",
     "geom:latitude":15.63855,
     "geom:longitude":43.69699,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bayt Majalli",
+    "gn:country_code":"YE",
+    "gn:dem":2121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050758,
+    "gn:latitude":15.63855,
+    "gn:longitude":43.69699,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Majall\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922059 (Maswar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050758: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050758"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079465,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Majall\u012b",
     "wof:parent_id":1091922059,
     "wof:placetype":"locality",

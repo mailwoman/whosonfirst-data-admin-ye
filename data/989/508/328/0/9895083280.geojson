@@ -9,6 +9,18 @@
     "geom:bbox":"44.44235,13.72084,44.44235,13.72084",
     "geom:latitude":13.72084,
     "geom:longitude":44.44235,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Ash Shaykh Salih",
+    "gn:country_code":"YE",
+    "gn:dem":1488,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12073325,
+    "gn:latitude":13.72084,
+    "gn:longitude":44.44235,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Ash Shaykh \u015e\u0101li\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073325: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073325"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083280,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shaykh \u015e\u0101li\u1e29",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

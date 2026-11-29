@@ -9,6 +9,19 @@
     "geom:bbox":"44.7375,13.94233,44.7375,13.94233",
     "geom:latitude":13.94233,
     "geom:longitude":44.7375,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"3003",
+    "gn:asciiname":"Ad Dar",
+    "gn:country_code":"YE",
+    "gn:dem":2129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446734,
+    "gn:latitude":13.94233,
+    "gn:longitude":44.7375,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ad D\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446734: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446734"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089189,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad D\u0101r",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

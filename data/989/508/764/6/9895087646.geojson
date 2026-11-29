@@ -9,6 +9,19 @@
     "geom:bbox":"44.05727,14.13621,44.05727,14.13621",
     "geom:latitude":14.13621,
     "geom:longitude":44.05727,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1109",
+    "gn:asciiname":"Ash Shatt",
+    "gn:country_code":"YE",
+    "gn:dem":1536,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442577,
+    "gn:latitude":14.13621,
+    "gn:longitude":44.05727,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ash Sha\u0163\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442577"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087646,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sha\u0163\u0163",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

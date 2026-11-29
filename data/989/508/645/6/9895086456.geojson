@@ -9,6 +9,18 @@
     "geom:bbox":"43.62281,14.56177,43.62281,14.56177",
     "geom:latitude":14.56177,
     "geom:longitude":43.62281,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Wadi Hazr",
+    "gn:country_code":"YE",
+    "gn:dem":2059,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118856,
+    "gn:latitude":14.56177,
+    "gn:longitude":43.62281,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"W\u0101d\u012b \u1e28azr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118856: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118856"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086456,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b \u1e28azr",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

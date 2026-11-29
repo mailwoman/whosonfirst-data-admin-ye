@@ -9,6 +9,18 @@
     "geom:bbox":"44.35287,13.98127,44.35287,13.98127",
     "geom:latitude":13.98127,
     "geom:longitude":44.35287,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Jidharah",
+    "gn:country_code":"YE",
+    "gn:dem":2085,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12067119,
+    "gn:latitude":13.98127,
+    "gn:longitude":44.35287,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Jidh\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924513 (Ba'dan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12067119: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12067119"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082643,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jidh\u0101rah",
     "wof:parent_id":1091924513,
     "wof:placetype":"locality",

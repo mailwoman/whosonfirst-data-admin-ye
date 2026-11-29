@@ -9,6 +9,18 @@
     "geom:bbox":"43.64695,14.53525,43.64695,14.53525",
     "geom:latitude":14.53525,
     "geom:longitude":43.64695,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Taham",
+    "gn:country_code":"YE",
+    "gn:dem":1836,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064522,
+    "gn:latitude":14.53525,
+    "gn:longitude":43.64695,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u0162ah\u0101m",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064522: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064522"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081681,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0162ah\u0101m",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

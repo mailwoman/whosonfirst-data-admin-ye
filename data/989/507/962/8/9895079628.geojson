@@ -9,6 +9,18 @@
     "geom:bbox":"43.96532,14.76412,43.96532,14.76412",
     "geom:latitude":14.76412,
     "geom:longitude":43.96532,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Wadi al Jalb",
+    "gn:country_code":"YE",
+    "gn:dem":2246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051349,
+    "gn:latitude":14.76412,
+    "gn:longitude":43.96532,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"W\u0101d\u012b al Jalb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051349: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051349"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079628,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b al Jalb",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

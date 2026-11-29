@@ -9,6 +9,18 @@
     "geom:bbox":"44.45111,13.71175,44.45111,13.71175",
     "geom:latitude":13.71175,
     "geom:longitude":44.45111,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"As Satir",
+    "gn:country_code":"YE",
+    "gn:dem":1568,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12073220,
+    "gn:latitude":13.71175,
+    "gn:longitude":44.45111,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"A\u015f \u015e\u0101\u0163ir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073220: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073220"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083211,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015e\u0101\u0163ir",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.64975,15.27168,43.64975,15.27168",
     "geom:latitude":15.27168,
     "geom:longitude":43.64975,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Raydat al Hafi",
+    "gn:country_code":"YE",
+    "gn:dem":766,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968542,
+    "gn:latitude":15.27168,
+    "gn:longitude":43.64975,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Raydat al \u1e28af\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968542: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968542"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074055,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Raydat al \u1e28af\u012b",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

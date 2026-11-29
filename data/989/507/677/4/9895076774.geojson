@@ -9,6 +9,18 @@
     "geom:bbox":"43.43928,15.58561,43.43928,15.58561",
     "geom:latitude":15.58561,
     "geom:longitude":43.43928,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ad Dawh",
+    "gn:country_code":"YE",
+    "gn:dem":448,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027692,
+    "gn:latitude":15.58561,
+    "gn:longitude":43.43928,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ad Daw\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027692"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076774,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Daw\u1e29",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.11714,13.99576,44.11714,13.99576",
     "geom:latitude":13.99576,
     "geom:longitude":44.11714,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qism al Qatin",
+    "gn:country_code":"YE",
+    "gn:dem":2478,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005800,
+    "gn:latitude":13.99576,
+    "gn:longitude":44.11714,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Qism al Qa\u0163\u012bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924621 (Ibb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005800: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005800"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075059,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qism al Qa\u0163\u012bn",
     "wof:parent_id":1091924621,
     "wof:placetype":"locality",

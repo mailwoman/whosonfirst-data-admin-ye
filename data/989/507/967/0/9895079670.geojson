@@ -9,6 +9,18 @@
     "geom:bbox":"43.9773,14.82516,43.9773,14.82516",
     "geom:latitude":14.82516,
     "geom:longitude":43.9773,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Hisn Kud Ajar",
+    "gn:country_code":"YE",
+    "gn:dem":1522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051416,
+    "gn:latitude":14.82516,
+    "gn:longitude":43.9773,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al \u1e28i\u015fn K\u016bd Aj\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051416: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051416"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079670,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28i\u015fn K\u016bd Aj\u0101r",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

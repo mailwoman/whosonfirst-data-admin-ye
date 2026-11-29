@@ -9,6 +9,18 @@
     "geom:bbox":"43.9962,14.34241,43.9962,14.34241",
     "geom:latitude":14.34241,
     "geom:longitude":43.9962,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Kawlat as Sadr",
+    "gn:country_code":"YE",
+    "gn:dem":1242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894057,
+    "gn:latitude":14.34241,
+    "gn:longitude":43.9962,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Kawlat a\u015f \u015eadr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894057: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894057"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063959,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kawlat a\u015f \u015eadr",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

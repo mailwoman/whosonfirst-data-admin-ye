@@ -9,6 +9,18 @@
     "geom:bbox":"44.72871,14.2414,44.72871,14.2414",
     "geom:latitude":14.2414,
     "geom:longitude":44.72871,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Dar al Wadi",
+    "gn:country_code":"YE",
+    "gn:dem":2473,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879622,
+    "gn:latitude":14.2414,
+    "gn:longitude":44.72871,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"D\u0101r al W\u0101d\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919109 (Ar Ryashyyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879622: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879622"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061570,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r al W\u0101d\u012b",
     "wof:parent_id":1091919109,
     "wof:placetype":"locality",

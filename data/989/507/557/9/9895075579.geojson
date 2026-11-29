@@ -9,6 +9,18 @@
     "geom:bbox":"44.02356,13.88221,44.02356,13.88221",
     "geom:latitude":13.88221,
     "geom:longitude":44.02356,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Makamid",
+    "gn:country_code":"YE",
+    "gn:dem":1543,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006616,
+    "gn:latitude":13.88221,
+    "gn:longitude":44.02356,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Mak\u0101mid",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006616: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006616"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075579,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mak\u0101mid",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.69831,14.91865,43.69831,14.91865",
     "geom:latitude":14.91865,
     "geom:longitude":43.69831,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"An Najd",
+    "gn:country_code":"YE",
+    "gn:dem":805,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005130,
+    "gn:latitude":14.91865,
+    "gn:longitude":43.69831,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"An Najd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005130"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074985,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Najd",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

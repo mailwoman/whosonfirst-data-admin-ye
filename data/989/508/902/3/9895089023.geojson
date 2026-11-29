@@ -9,6 +9,19 @@
     "geom:bbox":"44.31307,13.80062,44.31307,13.80062",
     "geom:latitude":13.80062,
     "geom:longitude":44.31307,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1114",
+    "gn:asciiname":"Al Jurayfah",
+    "gn:country_code":"YE",
+    "gn:dem":1643,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446298,
+    "gn:latitude":13.80062,
+    "gn:longitude":44.31307,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Jurayfah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446298"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089023,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jurayfah",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

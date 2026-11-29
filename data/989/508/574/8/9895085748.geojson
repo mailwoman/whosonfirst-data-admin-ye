@@ -9,6 +9,18 @@
     "geom:bbox":"43.79655,15.19406,43.79655,15.19406",
     "geom:latitude":15.19406,
     "geom:longitude":43.79655,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Shatt al Basal",
+    "gn:country_code":"YE",
+    "gn:dem":1132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102262,
+    "gn:latitude":15.19406,
+    "gn:longitude":43.79655,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Sha\u0163\u0163 al Ba\u015fal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102262: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102262"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085748,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sha\u0163\u0163 al Ba\u015fal",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

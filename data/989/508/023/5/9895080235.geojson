@@ -9,6 +9,18 @@
     "geom:bbox":"43.86394,14.69195,43.86394,14.69195",
     "geom:latitude":14.69195,
     "geom:longitude":43.86394,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Kharnat Bani al Amir",
+    "gn:country_code":"YE",
+    "gn:dem":1660,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052319,
+    "gn:latitude":14.69195,
+    "gn:longitude":43.86394,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Kharnat Ban\u012b al Am\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052319"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080235,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kharnat Ban\u012b al Am\u012br",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

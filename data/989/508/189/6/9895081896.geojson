@@ -9,6 +9,18 @@
     "geom:bbox":"44.18035,13.9962,44.18035,13.9962",
     "geom:latitude":13.9962,
     "geom:longitude":44.18035,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi Qayfan",
+    "gn:country_code":"YE",
+    "gn:dem":1694,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065396,
+    "gn:latitude":13.9962,
+    "gn:longitude":44.18035,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Dh\u012b Qayf\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924353 (Al Dhihar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065396: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065396"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081896,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b Qayf\u0101n",
     "wof:parent_id":1091924353,
     "wof:placetype":"locality",

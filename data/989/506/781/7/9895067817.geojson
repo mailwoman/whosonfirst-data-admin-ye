@@ -9,6 +9,18 @@
     "geom:bbox":"43.44185,13.80981,43.44185,13.80981",
     "geom:latitude":13.80981,
     "geom:longitude":43.44185,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Mukaymil",
+    "gn:country_code":"YE",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11915767,
+    "gn:latitude":13.80981,
+    "gn:longitude":43.44185,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Mukaymil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920013 (Al Khawkhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915767: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915767"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067817,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mukaymil",
     "wof:parent_id":1091920013,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.68002,14.90777,43.68002,14.90777",
     "geom:latitude":14.90777,
     "geom:longitude":43.68002,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Luwayhah",
+    "gn:country_code":"YE",
+    "gn:dem":701,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005139,
+    "gn:latitude":14.90777,
+    "gn:longitude":43.68002,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Luway\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074988,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Luway\u1e29ah",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

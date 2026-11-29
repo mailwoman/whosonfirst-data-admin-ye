@@ -9,6 +9,18 @@
     "geom:bbox":"43.95528,14.63004,43.95528,14.63004",
     "geom:latitude":14.63004,
     "geom:longitude":43.95528,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Bahtah",
+    "gn:country_code":"YE",
+    "gn:dem":1242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051875,
+    "gn:latitude":14.63004,
+    "gn:longitude":43.95528,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Ba\u1e29tah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051875"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079918,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ba\u1e29tah",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

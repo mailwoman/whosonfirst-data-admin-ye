@@ -9,6 +9,18 @@
     "geom:bbox":"43.8992,14.4011,43.8992,14.4011",
     "geom:latitude":14.4011,
     "geom:longitude":43.8992,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt al Haqib",
+    "gn:country_code":"YE",
+    "gn:dem":1751,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11885026,
+    "gn:latitude":14.4011,
+    "gn:longitude":43.8992,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Bayt al \u1e28aq\u012bb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11885026: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11885026"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063944,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al \u1e28aq\u012bb",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

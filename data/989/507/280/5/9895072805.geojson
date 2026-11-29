@@ -9,6 +9,18 @@
     "geom:bbox":"44.31206,13.2533,44.31206,13.2533",
     "geom:latitude":13.2533,
     "geom:longitude":44.31206,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ar Rajani",
+    "gn:country_code":"YE",
+    "gn:dem":1201,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966181,
+    "gn:latitude":13.2533,
+    "gn:longitude":44.31206,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ar Raj\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926543 (Hayfan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966181: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966181"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072805,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Raj\u0101n\u012b",
     "wof:parent_id":1091926543,
     "wof:placetype":"locality",

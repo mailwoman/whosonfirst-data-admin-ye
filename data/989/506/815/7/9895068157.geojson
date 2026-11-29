@@ -9,6 +9,18 @@
     "geom:bbox":"43.50456,13.84704,43.50456,13.84704",
     "geom:latitude":13.84704,
     "geom:longitude":43.50456,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Minjarah",
+    "gn:country_code":"YE",
+    "gn:dem":577,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917162,
+    "gn:latitude":13.84704,
+    "gn:longitude":43.50456,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Minj\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917162: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917162"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068157,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Minj\u0101rah",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.4743,15.55145,43.4743,15.55145",
     "geom:latitude":15.55145,
     "geom:longitude":43.4743,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mughrid",
+    "gn:country_code":"YE",
+    "gn:dem":536,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027499,
+    "gn:latitude":15.55145,
+    "gn:longitude":43.4743,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Mughri\u1e11",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923703 (Ash Shaghadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027499"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076643,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mughri\u1e11",
     "wof:parent_id":1091923703,
     "wof:placetype":"locality",

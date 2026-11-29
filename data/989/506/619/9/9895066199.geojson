@@ -9,6 +9,18 @@
     "geom:bbox":"44.2629,14.05998,44.2629,14.05998",
     "geom:latitude":14.05998,
     "geom:longitude":44.2629,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi al Awjah",
+    "gn:country_code":"YE",
+    "gn:dem":2820,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11900261,
+    "gn:latitude":14.05998,
+    "gn:longitude":44.2629,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Dh\u012b al Awj\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924513 (Ba'dan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11900261: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11900261"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066199,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b al Awj\u0101\u1e29",
     "wof:parent_id":1091924513,
     "wof:placetype":"locality",

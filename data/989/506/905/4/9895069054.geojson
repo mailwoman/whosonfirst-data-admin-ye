@@ -9,6 +9,18 @@
     "geom:bbox":"43.8703,13.85137,43.8703,13.85137",
     "geom:latitude":13.85137,
     "geom:longitude":43.8703,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Karbiyah",
+    "gn:country_code":"YE",
+    "gn:dem":1520,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946258,
+    "gn:latitude":13.85137,
+    "gn:longitude":43.8703,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Al Karb\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946258: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946258"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069054,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Karb\u012byah",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

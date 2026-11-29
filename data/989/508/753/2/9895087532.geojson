@@ -9,6 +9,19 @@
     "geom:bbox":"44.00293,14.45237,44.00293,14.45237",
     "geom:latitude":14.45237,
     "geom:longitude":44.00293,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2005",
+    "gn:asciiname":"Al Majil",
+    "gn:country_code":"YE",
+    "gn:dem":1822,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442393,
+    "gn:latitude":14.45237,
+    "gn:longitude":44.00293,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al M\u0101jil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442393: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442393"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087532,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al M\u0101jil",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

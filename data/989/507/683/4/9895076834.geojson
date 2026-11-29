@@ -9,6 +9,18 @@
     "geom:bbox":"43.40864,15.65363,43.40864,15.65363",
     "geom:latitude":15.65363,
     "geom:longitude":43.40864,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mahdurah",
+    "gn:country_code":"YE",
+    "gn:dem":382,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027786,
+    "gn:latitude":15.65363,
+    "gn:longitude":43.40864,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Ma\u1e29d\u016brah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027786: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027786"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076834,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29d\u016brah",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

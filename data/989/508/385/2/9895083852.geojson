@@ -9,6 +9,18 @@
     "geom:bbox":"44.53725,13.98939,44.53725,13.98939",
     "geom:latitude":13.98939,
     "geom:longitude":44.53725,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Hadar",
+    "gn:country_code":"YE",
+    "gn:dem":2567,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097909,
+    "gn:latitude":13.98939,
+    "gn:longitude":44.53725,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28a\u1e11\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097909: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097909"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083852,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28a\u1e11\u0101r",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

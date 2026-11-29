@@ -9,6 +9,18 @@
     "geom:bbox":"43.43217,15.57201,43.43217,15.57201",
     "geom:latitude":15.57201,
     "geom:longitude":43.43217,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Qasimah",
+    "gn:country_code":"YE",
+    "gn:dem":441,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027824,
+    "gn:latitude":15.57201,
+    "gn:longitude":43.43217,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Qas\u012bmah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027824"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076864,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qas\u012bmah",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

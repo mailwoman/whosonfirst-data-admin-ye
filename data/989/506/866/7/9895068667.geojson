@@ -9,6 +9,18 @@
     "geom:bbox":"43.96635,13.82468,43.96635,13.82468",
     "geom:latitude":13.82468,
     "geom:longitude":43.96635,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Mindah",
+    "gn:country_code":"YE",
+    "gn:dem":2268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918545,
+    "gn:latitude":13.82468,
+    "gn:longitude":43.96635,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Min\u1e11\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918545: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918545"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068667,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Min\u1e11\u0101\u1e29",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

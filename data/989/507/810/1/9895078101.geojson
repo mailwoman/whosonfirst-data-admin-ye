@@ -9,6 +9,18 @@
     "geom:bbox":"43.57527,15.96603,43.57527,15.96603",
     "geom:latitude":15.96603,
     "geom:longitude":43.57527,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"An Nasrah",
+    "gn:country_code":"YE",
+    "gn:dem":825,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048598,
+    "gn:latitude":15.96603,
+    "gn:longitude":43.57527,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"An Na\u015frah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923483 (Al Jamimah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048598: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048598"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078101,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Na\u015frah",
     "wof:parent_id":1091923483,
     "wof:placetype":"locality",

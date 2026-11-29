@@ -9,6 +9,18 @@
     "geom:bbox":"44.42507,13.25539,44.42507,13.25539",
     "geom:latitude":13.25539,
     "geom:longitude":44.42507,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Ar Rayah",
+    "gn:country_code":"YE",
+    "gn:dem":1389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967180,
+    "gn:latitude":13.25539,
+    "gn:longitude":44.42507,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ar R\u0101yah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967180: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967180"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073396,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar R\u0101yah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

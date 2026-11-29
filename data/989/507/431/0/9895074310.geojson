@@ -9,6 +9,18 @@
     "geom:bbox":"44.27662,14.7036,44.27662,14.7036",
     "geom:latitude":14.7036,
     "geom:longitude":44.27662,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ar Razwah",
+    "gn:country_code":"YE",
+    "gn:dem":2175,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970523,
+    "gn:latitude":14.7036,
+    "gn:longitude":44.27662,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ar Razwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970523: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970523"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074310,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Razwah",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

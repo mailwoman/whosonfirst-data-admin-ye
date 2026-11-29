@@ -9,6 +9,18 @@
     "geom:bbox":"43.59833,15.78847,43.59833,15.78847",
     "geom:latitude":15.78847,
     "geom:longitude":43.59833,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mukhalif",
+    "gn:country_code":"YE",
+    "gn:dem":1343,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050037,
+    "gn:latitude":15.78847,
+    "gn:longitude":43.59833,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mukh\u0101lif",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050037"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079015,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mukh\u0101lif",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.87636,13.80449,43.87636,13.80449",
     "geom:latitude":13.80449,
     "geom:longitude":43.87636,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Qawazi",
+    "gn:country_code":"YE",
+    "gn:dem":1091,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918913,
+    "gn:latitude":13.80449,
+    "gn:longitude":43.87636,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Qaw\u0101z\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926691 (Shara'b As Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918913: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918913"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qaw\u0101z\u012b",
     "wof:parent_id":1091926691,
     "wof:placetype":"locality",

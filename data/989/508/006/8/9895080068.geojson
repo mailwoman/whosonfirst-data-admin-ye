@@ -9,6 +9,18 @@
     "geom:bbox":"43.90364,14.54633,43.90364,14.54633",
     "geom:latitude":14.54633,
     "geom:longitude":43.90364,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Miqfar",
+    "gn:country_code":"YE",
+    "gn:dem":1094,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052088,
+    "gn:latitude":14.54633,
+    "gn:longitude":43.90364,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Miqf\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052088: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052088"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080068,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Miqf\u0101r",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.28493,15.94782,43.28493,15.94782",
     "geom:latitude":15.94782,
     "geom:longitude":43.28493,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mafjurah",
+    "gn:country_code":"YE",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029130,
+    "gn:latitude":15.94782,
+    "gn:longitude":43.28493,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Mafj\u016brah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029130"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077747,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mafj\u016brah",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

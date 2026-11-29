@@ -9,6 +9,18 @@
     "geom:bbox":"44.0529,14.50341,44.0529,14.50341",
     "geom:latitude":14.50341,
     "geom:longitude":44.0529,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Salb Quban",
+    "gn:country_code":"YE",
+    "gn:dem":2118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100145,
+    "gn:latitude":14.50341,
+    "gn:longitude":44.0529,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u015ealb Q\u016bb\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100145: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100145"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085363,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u015ealb Q\u016bb\u0101n",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

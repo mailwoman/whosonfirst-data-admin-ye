@@ -9,6 +9,18 @@
     "geom:bbox":"43.8584,14.01913,43.8584,14.01913",
     "geom:latitude":14.01913,
     "geom:longitude":43.8584,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Qashab",
+    "gn:country_code":"YE",
+    "gn:dem":1017,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11896042,
+    "gn:latitude":14.01913,
+    "gn:longitude":43.8584,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Qashab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896042"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064702,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qashab",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

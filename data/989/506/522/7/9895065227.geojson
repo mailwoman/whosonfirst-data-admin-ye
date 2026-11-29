@@ -9,6 +9,18 @@
     "geom:bbox":"43.71083,14.05373,43.71083,14.05373",
     "geom:latitude":14.05373,
     "geom:longitude":43.71083,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Dhumanah",
+    "gn:country_code":"YE",
+    "gn:dem":564,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897037,
+    "gn:latitude":14.05373,
+    "gn:longitude":43.71083,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Dhum\u0101nah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920441 (Jabal Ra's), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897037"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065227,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dhum\u0101nah",
     "wof:parent_id":1091920441,
     "wof:placetype":"locality",

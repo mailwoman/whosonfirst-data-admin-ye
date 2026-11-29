@@ -9,6 +9,18 @@
     "geom:bbox":"43.49945,15.70048,43.49945,15.70048",
     "geom:latitude":15.70048,
     "geom:longitude":43.49945,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ghallat Khidr",
+    "gn:country_code":"YE",
+    "gn:dem":660,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029350,
+    "gn:latitude":15.70048,
+    "gn:longitude":43.49945,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ghallat Khi\u1e11r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029350: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029350"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077901,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghallat Khi\u1e11r",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

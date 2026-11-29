@@ -9,6 +9,18 @@
     "geom:bbox":"44.78744,14.27304,44.78744,14.27304",
     "geom:latitude":14.27304,
     "geom:longitude":44.78744,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Al Jarf",
+    "gn:country_code":"YE",
+    "gn:dem":2634,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879125,
+    "gn:latitude":14.27304,
+    "gn:longitude":44.78744,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Jarf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919109 (Ar Ryashyyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879125: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879125"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061306,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jarf",
     "wof:parent_id":1091919109,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.43848,15.93953,43.43848,15.93953",
     "geom:latitude":15.93953,
     "geom:longitude":43.43848,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mahajin Jabal al Muhayshi",
+    "gn:country_code":"YE",
+    "gn:dem":1488,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028079,
+    "gn:latitude":15.93953,
+    "gn:longitude":43.43848,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ma\u1e29\u0101jin Jabal al Mu\u1e29aysh\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028079"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077025,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29\u0101jin Jabal al Mu\u1e29aysh\u012b",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

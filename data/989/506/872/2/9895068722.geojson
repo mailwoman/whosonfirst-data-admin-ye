@@ -9,6 +9,18 @@
     "geom:bbox":"43.91462,13.8043,43.91462,13.8043",
     "geom:latitude":13.8043,
     "geom:longitude":43.91462,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Wuhayz",
+    "gn:country_code":"YE",
+    "gn:dem":1467,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918620,
+    "gn:latitude":13.8043,
+    "gn:longitude":43.91462,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Wu\u1e29ayz",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918620: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918620"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068722,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Wu\u1e29ayz",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

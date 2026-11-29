@@ -9,6 +9,18 @@
     "geom:bbox":"43.41357,15.95288,43.41357,15.95288",
     "geom:latitude":15.95288,
     "geom:longitude":43.41357,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Maqbul",
+    "gn:country_code":"YE",
+    "gn:dem":1199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027384,
+    "gn:latitude":15.95288,
+    "gn:longitude":43.41357,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Maqb\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923413 (Aflah Al Yaman), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076561,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maqb\u016bl",
     "wof:parent_id":1091923413,
     "wof:placetype":"locality",

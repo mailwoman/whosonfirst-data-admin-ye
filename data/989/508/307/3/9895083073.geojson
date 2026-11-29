@@ -9,6 +9,18 @@
     "geom:bbox":"44.3415,13.7034,44.3415,13.7034",
     "geom:latitude":13.7034,
     "geom:longitude":44.3415,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Akamiyah",
+    "gn:country_code":"YE",
+    "gn:dem":1647,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12073021,
+    "gn:latitude":13.7034,
+    "gn:longitude":44.3415,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Al Akam\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073021: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073021"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083073,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Akam\u012byah",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.98738,14.65301,43.98738,14.65301",
     "geom:latitude":14.65301,
     "geom:longitude":43.98738,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Majil",
+    "gn:country_code":"YE",
+    "gn:dem":1745,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051859,
+    "gn:latitude":14.65301,
+    "gn:longitude":43.98738,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al M\u0101jil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051859"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079905,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al M\u0101jil",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

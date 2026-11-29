@@ -9,6 +9,19 @@
     "geom:bbox":"44.04897,13.51563,44.04897,13.51563",
     "geom:latitude":13.51563,
     "geom:longitude":44.04897,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1511",
+    "gn:asciiname":"Al Harf",
+    "gn:country_code":"YE",
+    "gn:dem":2856,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446571,
+    "gn:latitude":13.51563,
+    "gn:longitude":44.04897,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28arf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446571: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446571"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089105,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28arf",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

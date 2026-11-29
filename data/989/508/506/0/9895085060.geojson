@@ -9,6 +9,18 @@
     "geom:bbox":"44.08957,14.55975,44.08957,14.55975",
     "geom:latitude":14.55975,
     "geom:longitude":44.08957,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hisn al Hayah",
+    "gn:country_code":"YE",
+    "gn:dem":1608,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099694,
+    "gn:latitude":14.55975,
+    "gn:longitude":44.08957,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28i\u015fn al \u1e28ay\u0101h",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922231 (Al Manar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099694"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085060,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28i\u015fn al \u1e28ay\u0101h",
     "wof:parent_id":1091922231,
     "wof:placetype":"locality",

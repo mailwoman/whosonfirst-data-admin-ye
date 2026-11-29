@@ -9,6 +9,18 @@
     "geom:bbox":"43.52293,14.8154,43.52293,14.8154",
     "geom:latitude":14.8154,
     "geom:longitude":43.52293,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Gharbi",
+    "gn:country_code":"YE",
+    "gn:dem":1387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004746,
+    "gn:latitude":14.8154,
+    "gn:longitude":43.52293,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Gharb\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004746: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004746"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074709,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Gharb\u012b",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

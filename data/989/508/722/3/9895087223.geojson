@@ -9,6 +9,19 @@
     "geom:bbox":"43.56839,15.55935,43.56839,15.55935",
     "geom:latitude":15.55935,
     "geom:longitude":43.56839,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1727",
+    "gn:asciiname":"Ash Sharqi",
+    "gn:country_code":"YE",
+    "gn:dem":1144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425876,
+    "gn:latitude":15.55935,
+    "gn:longitude":43.56839,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ash Sharq\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425876: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425876"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087223,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharq\u012b",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

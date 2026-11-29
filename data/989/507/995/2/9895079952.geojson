@@ -9,6 +9,18 @@
     "geom:bbox":"43.94369,14.68988,43.94369,14.68988",
     "geom:latitude":14.68988,
     "geom:longitude":43.94369,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Tall Mihrab",
+    "gn:country_code":"YE",
+    "gn:dem":1808,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051923,
+    "gn:latitude":14.68988,
+    "gn:longitude":43.94369,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Tall Mi\u1e29r\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051923"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079952,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Tall Mi\u1e29r\u0101b",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

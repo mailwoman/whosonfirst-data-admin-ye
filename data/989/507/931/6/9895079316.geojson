@@ -9,6 +9,18 @@
     "geom:bbox":"43.90879,15.96821,43.90879,15.96821",
     "geom:latitude":15.96821,
     "geom:longitude":43.90879,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Az Zafaq",
+    "gn:country_code":"YE",
+    "gn:dem":2493,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050495,
+    "gn:latitude":15.96821,
+    "gn:longitude":43.90879,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Az Zafaq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921993 (Khamir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050495: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050495"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079316,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az Zafaq",
     "wof:parent_id":1091921993,
     "wof:placetype":"locality",

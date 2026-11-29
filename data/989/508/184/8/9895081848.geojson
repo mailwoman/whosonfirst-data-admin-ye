@@ -9,6 +9,18 @@
     "geom:bbox":"43.65542,14.58076,43.65542,14.58076",
     "geom:latitude":14.58076,
     "geom:longitude":43.65542,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Masruqah",
+    "gn:country_code":"YE",
+    "gn:dem":2289,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064747,
+    "gn:latitude":14.58076,
+    "gn:longitude":43.65542,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Masr\u016bqah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064747"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081848,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Masr\u016bqah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

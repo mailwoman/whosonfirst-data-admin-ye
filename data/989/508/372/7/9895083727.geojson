@@ -9,6 +9,18 @@
     "geom:bbox":"44.51966,13.6169,44.51966,13.6169",
     "geom:latitude":13.6169,
     "geom:longitude":44.51966,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Dar as Sulb",
+    "gn:country_code":"YE",
+    "gn:dem":888,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097711,
+    "gn:latitude":13.6169,
+    "gn:longitude":44.51966,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"D\u0101r a\u015f \u015eulb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919625 (Al Azariq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097711"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083727,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r a\u015f \u015eulb",
     "wof:parent_id":1091919625,
     "wof:placetype":"locality",

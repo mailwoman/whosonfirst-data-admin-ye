@@ -9,6 +9,18 @@
     "geom:bbox":"43.7786,13.64081,43.7786,13.64081",
     "geom:latitude":13.64081,
     "geom:longitude":43.7786,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ash Shamsarah",
+    "gn:country_code":"YE",
+    "gn:dem":756,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11948438,
+    "gn:latitude":13.64081,
+    "gn:longitude":43.7786,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Ash Shamsarah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926675 (Shara'b Ar Rawnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11948438: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11948438"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069652,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shamsarah",
     "wof:parent_id":1091926675,
     "wof:placetype":"locality",

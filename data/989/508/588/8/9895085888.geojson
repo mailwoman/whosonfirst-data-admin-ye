@@ -9,6 +9,18 @@
     "geom:bbox":"43.83543,15.24745,43.83543,15.24745",
     "geom:latitude":15.24745,
     "geom:longitude":43.83543,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Hasin az Zafir",
+    "gn:country_code":"YE",
+    "gn:dem":1416,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102478,
+    "gn:latitude":15.24745,
+    "gn:longitude":43.83543,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al \u1e28a\u015f\u012bn az\u0327 Z\u0327af\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102478: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102478"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085888,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28a\u015f\u012bn az\u0327 Z\u0327af\u012br",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

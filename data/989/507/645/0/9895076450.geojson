@@ -9,6 +9,18 @@
     "geom:bbox":"43.44048,15.97754,43.44048,15.97754",
     "geom:latitude":15.97754,
     "geom:longitude":43.44048,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mighrab",
+    "gn:country_code":"YE",
+    "gn:dem":1160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027221,
+    "gn:latitude":15.97754,
+    "gn:longitude":43.44048,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Mighr\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027221: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027221"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076450,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mighr\u0101b",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

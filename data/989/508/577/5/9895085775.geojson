@@ -9,6 +9,18 @@
     "geom:bbox":"43.81603,15.24536,43.81603,15.24536",
     "geom:latitude":15.24536,
     "geom:longitude":43.81603,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Ghawib",
+    "gn:country_code":"YE",
+    "gn:dem":1515,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102314,
+    "gn:latitude":15.24536,
+    "gn:longitude":43.81603,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Gh\u0101wib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102314: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102314"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085775,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Gh\u0101wib",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

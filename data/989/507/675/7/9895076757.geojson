@@ -9,6 +9,18 @@
     "geom:bbox":"43.41075,15.83624,43.41075,15.83624",
     "geom:latitude":15.83624,
     "geom:longitude":43.41075,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"As Simar",
+    "gn:country_code":"YE",
+    "gn:dem":1472,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027670,
+    "gn:latitude":15.83624,
+    "gn:longitude":43.41075,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"A\u015f \u015eim\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923719 (Ash Shahil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027670: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027670"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076757,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eim\u0101r",
     "wof:parent_id":1091923719,
     "wof:placetype":"locality",

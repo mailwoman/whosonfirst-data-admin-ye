@@ -9,6 +9,18 @@
     "geom:bbox":"44.17043,13.42499,44.17043,13.42499",
     "geom:latitude":13.42499,
     "geom:longitude":44.17043,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Jubayl an Nisani",
+    "gn:country_code":"YE",
+    "gn:dem":1242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956648,
+    "gn:latitude":13.42499,
+    "gn:longitude":44.17043,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Jubayl an N\u012bs\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956648: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956648"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071456,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jubayl an N\u012bs\u0101n\u012b",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

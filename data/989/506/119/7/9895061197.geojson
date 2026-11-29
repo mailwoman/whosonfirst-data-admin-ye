@@ -9,6 +9,18 @@
     "geom:bbox":"44.59244,14.52031,44.59244,14.52031",
     "geom:latitude":14.52031,
     "geom:longitude":44.59244,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Az Zawiyah",
+    "gn:country_code":"YE",
+    "gn:dem":2504,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872987,
+    "gn:latitude":14.52031,
+    "gn:longitude":44.59244,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Az Z\u0101wiyah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922437 (Mayfa'at Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872987"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061197,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az Z\u0101wiyah",
     "wof:parent_id":1091922437,
     "wof:placetype":"locality",

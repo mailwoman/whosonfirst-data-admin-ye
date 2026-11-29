@@ -9,6 +9,18 @@
     "geom:bbox":"44.42006,15.38165,44.42006,15.38165",
     "geom:latitude":15.38165,
     "geom:longitude":44.42006,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Mashankhul",
+    "gn:country_code":"YE",
+    "gn:dem":2551,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971403,
+    "gn:latitude":15.38165,
+    "gn:longitude":44.42006,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Mashankh\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925719 (Attyal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971403: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971403"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074518,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mashankh\u016bl",
     "wof:parent_id":1091925719,
     "wof:placetype":"locality",

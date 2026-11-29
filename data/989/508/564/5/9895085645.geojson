@@ -9,6 +9,18 @@
     "geom:bbox":"43.90021,15.20435,43.90021,15.20435",
     "geom:latitude":15.20435,
     "geom:longitude":43.90021,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Marqab",
+    "gn:country_code":"YE",
+    "gn:dem":2139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102111,
+    "gn:latitude":15.20435,
+    "gn:longitude":43.90021,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Marqab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102111"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085645,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Marqab",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

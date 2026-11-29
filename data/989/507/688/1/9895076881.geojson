@@ -9,6 +9,18 @@
     "geom:bbox":"43.469,15.69464,43.469,15.69464",
     "geom:latitude":15.69464,
     "geom:longitude":43.469,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Baqm",
+    "gn:country_code":"YE",
+    "gn:dem":675,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027848,
+    "gn:latitude":15.69464,
+    "gn:longitude":43.469,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Baqm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027848: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027848"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076881,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Baqm",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

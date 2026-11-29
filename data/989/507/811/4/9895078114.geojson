@@ -9,6 +9,18 @@
     "geom:bbox":"43.55544,15.60736,43.55544,15.60736",
     "geom:latitude":15.60736,
     "geom:longitude":43.55544,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt at Talufah",
+    "gn:country_code":"YE",
+    "gn:dem":1050,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048617,
+    "gn:latitude":15.60736,
+    "gn:longitude":43.55544,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt at T\u0101l\u016bfah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923703 (Ash Shaghadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048617: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048617"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078114,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt at T\u0101l\u016bfah",
     "wof:parent_id":1091923703,
     "wof:placetype":"locality",

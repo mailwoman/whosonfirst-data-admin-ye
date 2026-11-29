@@ -9,6 +9,18 @@
     "geom:bbox":"43.76118,15.05041,43.76118,15.05041",
     "geom:latitude":15.05041,
     "geom:longitude":43.76118,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Jahar",
+    "gn:country_code":"YE",
+    "gn:dem":2184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102336,
+    "gn:latitude":15.05041,
+    "gn:longitude":43.76118,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Ja\u1e29\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102336"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085789,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ja\u1e29\u0101r",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"44.26762,13.20019,44.26762,13.20019",
     "geom:latitude":13.20019,
     "geom:longitude":44.26762,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"2512",
+    "gn:asciiname":"Ar Rahwah",
+    "gn:country_code":"YE",
+    "gn:dem":1024,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443838,
+    "gn:latitude":13.20019,
+    "gn:longitude":44.26762,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ar Rahwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443838"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088310,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rahwah",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

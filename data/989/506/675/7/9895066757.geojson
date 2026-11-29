@@ -9,6 +9,18 @@
     "geom:bbox":"44.09207,14.16096,44.09207,14.16096",
     "geom:latitude":14.16096,
     "geom:longitude":44.09207,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Qaryah as Sufla",
+    "gn:country_code":"YE",
+    "gn:dem":1784,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911576,
+    "gn:latitude":14.16096,
+    "gn:longitude":44.09207,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Qaryah as Sufl\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911576: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911576"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066757,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qaryah as Sufl\u00e1",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

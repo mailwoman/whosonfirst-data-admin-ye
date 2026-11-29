@@ -9,6 +9,18 @@
     "geom:bbox":"44.02545,14.04293,44.02545,14.04293",
     "geom:latitude":14.04293,
     "geom:longitude":44.02545,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Masus",
+    "gn:country_code":"YE",
+    "gn:dem":1811,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11914934,
+    "gn:latitude":14.04293,
+    "gn:longitude":44.02545,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al M\u0101s\u016bs",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11914934: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11914934"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067750,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al M\u0101s\u016bs",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

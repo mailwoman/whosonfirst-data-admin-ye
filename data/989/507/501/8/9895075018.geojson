@@ -9,6 +9,18 @@
     "geom:bbox":"43.65924,14.98986,43.65924,14.98986",
     "geom:latitude":14.98986,
     "geom:longitude":43.65924,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Masbab",
+    "gn:country_code":"YE",
+    "gn:dem":1133,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005186,
+    "gn:latitude":14.98986,
+    "gn:longitude":43.65924,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Masbab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005186: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005186"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075018,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Masbab",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

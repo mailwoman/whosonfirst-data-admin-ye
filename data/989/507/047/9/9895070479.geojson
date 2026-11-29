@@ -9,6 +9,18 @@
     "geom:bbox":"43.58955,13.72018,43.58955,13.72018",
     "geom:latitude":13.72018,
     "geom:longitude":43.58955,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Magharib",
+    "gn:country_code":"YE",
+    "gn:dem":917,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954176,
+    "gn:latitude":13.72018,
+    "gn:longitude":43.58955,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Magh\u0101rib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954176: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954176"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070479,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Magh\u0101rib",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"43.04908,15.36803,43.04908,15.36803",
     "geom:latitude":15.36803,
     "geom:longitude":43.04908,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1807",
+    "gn:asciiname":"Mahdali",
+    "gn:country_code":"YE",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13430760,
+    "gn:latitude":15.36803,
+    "gn:longitude":43.04908,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Mahdal\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920319 (Az Zaydiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13430760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13430760"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087271,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mahdal\u012b",
     "wof:parent_id":1091920319,
     "wof:placetype":"locality",

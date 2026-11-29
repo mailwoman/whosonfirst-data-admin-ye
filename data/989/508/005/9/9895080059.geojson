@@ -9,6 +9,18 @@
     "geom:bbox":"43.92431,14.52028,43.92431,14.52028",
     "geom:latitude":14.52028,
     "geom:longitude":43.92431,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Buyut Hassan",
+    "gn:country_code":"YE",
+    "gn:dem":1518,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052077,
+    "gn:latitude":14.52028,
+    "gn:longitude":43.92431,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Buy\u016bt \u1e28ass\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052077: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052077"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080059,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Buy\u016bt \u1e28ass\u0101n",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

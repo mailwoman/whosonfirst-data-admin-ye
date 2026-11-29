@@ -9,6 +9,18 @@
     "geom:bbox":"43.65797,14.99084,43.65797,14.99084",
     "geom:latitude":14.99084,
     "geom:longitude":43.65797,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Madhab",
+    "gn:country_code":"YE",
+    "gn:dem":1106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005190,
+    "gn:latitude":14.99084,
+    "gn:longitude":43.65797,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Madh\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005190: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005190"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075020,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Madh\u0101b",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

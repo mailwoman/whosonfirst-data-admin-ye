@@ -9,6 +9,18 @@
     "geom:bbox":"43.36281,15.8092,43.36281,15.8092",
     "geom:latitude":15.8092,
     "geom:longitude":43.36281,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mashribah",
+    "gn:country_code":"YE",
+    "gn:dem":625,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028722,
+    "gn:latitude":15.8092,
+    "gn:longitude":43.36281,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Mashr\u012bbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028722: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028722"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077459,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mashr\u012bbah",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

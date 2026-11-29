@@ -9,6 +9,18 @@
     "geom:bbox":"43.40539,13.93289,43.40539,13.93289",
     "geom:latitude":13.93289,
     "geom:longitude":43.40539,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Bayt Qurush",
+    "gn:country_code":"YE",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11915834,
+    "gn:latitude":13.93289,
+    "gn:longitude":43.40539,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Bayt Qur\u016bsh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920423 (Hays), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915834: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915834"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067834,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Qur\u016bsh",
     "wof:parent_id":1091920423,
     "wof:placetype":"locality",

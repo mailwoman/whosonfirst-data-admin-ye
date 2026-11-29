@@ -9,6 +9,18 @@
     "geom:bbox":"44.22336,14.7614,44.22336,14.7614",
     "geom:latitude":14.7614,
     "geom:longitude":44.22336,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Samat",
+    "gn:country_code":"YE",
+    "gn:dem":2183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099514,
+    "gn:latitude":14.7614,
+    "gn:longitude":44.22336,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"A\u015f \u015eam\u0101\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099514: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099514"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eam\u0101\u0163",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.20564,14.07235,44.20564,14.07235",
     "geom:latitude":14.07235,
     "geom:longitude":44.20564,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt al Mizaff",
+    "gn:country_code":"YE",
+    "gn:dem":1750,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912135,
+    "gn:latitude":14.07235,
+    "gn:longitude":44.20564,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Bayt al Mizaff",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912135"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067009,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Mizaff",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

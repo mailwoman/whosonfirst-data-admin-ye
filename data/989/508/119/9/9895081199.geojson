@@ -9,6 +9,18 @@
     "geom:bbox":"43.69956,14.68348,43.69956,14.68348",
     "geom:latitude":14.68348,
     "geom:longitude":43.69956,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Salh Batish",
+    "gn:country_code":"YE",
+    "gn:dem":1958,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063882,
+    "gn:latitude":14.68348,
+    "gn:longitude":43.69956,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u015eal\u1e29 B\u0101\u0163ish",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063882: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063882"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081199,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u015eal\u1e29 B\u0101\u0163ish",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

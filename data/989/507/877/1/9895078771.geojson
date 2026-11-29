@@ -9,6 +9,18 @@
     "geom:bbox":"43.63134,15.74461,43.63134,15.74461",
     "geom:latitude":15.74461,
     "geom:longitude":43.63134,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Fayizah",
+    "gn:country_code":"YE",
+    "gn:dem":938,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049666,
+    "gn:latitude":15.74461,
+    "gn:longitude":43.63134,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"F\u0101yizah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924267 (Sharas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049666"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078771,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"F\u0101yizah",
     "wof:parent_id":1091924267,
     "wof:placetype":"locality",

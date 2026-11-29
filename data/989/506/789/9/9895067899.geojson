@@ -9,6 +9,18 @@
     "geom:bbox":"43.70436,13.97733,43.70436,13.97733",
     "geom:latitude":13.97733,
     "geom:longitude":43.70436,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Miqhayah",
+    "gn:country_code":"YE",
+    "gn:dem":599,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11916798,
+    "gn:latitude":13.97733,
+    "gn:longitude":43.70436,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Miqh\u0101yah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920441 (Jabal Ra's), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11916798: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11916798"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067899,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Miqh\u0101yah",
     "wof:parent_id":1091920441,
     "wof:placetype":"locality",

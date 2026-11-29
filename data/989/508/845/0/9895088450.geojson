@@ -9,6 +9,19 @@
     "geom:bbox":"43.77551,14.25412,43.77551,14.25412",
     "geom:latitude":14.25412,
     "geom:longitude":43.77551,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2006",
+    "gn:asciiname":"Al Habil",
+    "gn:country_code":"YE",
+    "gn:dem":893,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13444300,
+    "gn:latitude":14.25412,
+    "gn:longitude":43.77551,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28ab\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13444300: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13444300"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088450,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ab\u012bl",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

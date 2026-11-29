@@ -9,6 +9,19 @@
     "geom:bbox":"43.76868,13.67851,43.76868,13.67851",
     "geom:latitude":13.67851,
     "geom:longitude":43.76868,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1504",
+    "gn:asciiname":"Al Burayh",
+    "gn:country_code":"YE",
+    "gn:dem":1065,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443058,
+    "gn:latitude":13.67851,
+    "gn:longitude":43.76868,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Buray\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926675 (Shara'b Ar Rawnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087900,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Buray\u1e29",
     "wof:parent_id":1091926675,
     "wof:placetype":"locality",

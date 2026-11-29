@@ -9,6 +9,18 @@
     "geom:bbox":"43.50987,15.60386,43.50987,15.60386",
     "geom:latitude":15.60386,
     "geom:longitude":43.50987,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt as Sultan",
+    "gn:country_code":"YE",
+    "gn:dem":1129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048660,
+    "gn:latitude":15.60386,
+    "gn:longitude":43.50987,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt as Sul\u0163\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923703 (Ash Shaghadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048660: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048660"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078151,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt as Sul\u0163\u0101n",
     "wof:parent_id":1091923703,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.97908,14.31935,43.97908,14.31935",
     "geom:latitude":14.31935,
     "geom:longitude":43.97908,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Najd al Hammal",
+    "gn:country_code":"YE",
+    "gn:dem":1181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894121,
+    "gn:latitude":14.31935,
+    "gn:longitude":43.97908,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Najd al \u1e28amm\u0101l",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894121: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894121"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064002,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Najd al \u1e28amm\u0101l",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

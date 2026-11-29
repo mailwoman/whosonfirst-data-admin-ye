@@ -9,6 +9,18 @@
     "geom:bbox":"43.41917,15.78199,43.41917,15.78199",
     "geom:latitude":15.78199,
     "geom:longitude":43.41917,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Shati ad Daymah",
+    "gn:country_code":"YE",
+    "gn:dem":508,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028992,
+    "gn:latitude":15.78199,
+    "gn:longitude":43.41917,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Sh\u0101\u0163\u012b ad Daymah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028992: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028992"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077649,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sh\u0101\u0163\u012b ad Daymah",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

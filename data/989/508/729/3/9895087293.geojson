@@ -9,6 +9,19 @@
     "geom:bbox":"43.27647,14.51824,43.27647,14.51824",
     "geom:latitude":14.51824,
     "geom:longitude":43.27647,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1817",
+    "gn:asciiname":"Ath Thawabit",
+    "gn:country_code":"YE",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13431113,
+    "gn:latitude":14.51824,
+    "gn:longitude":43.27647,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ath Thaw\u0101bit",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421202517 (Bayt Al Faqiah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13431113: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13431113"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087293,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ath Thaw\u0101bit",
     "wof:parent_id":421202517,
     "wof:placetype":"locality",

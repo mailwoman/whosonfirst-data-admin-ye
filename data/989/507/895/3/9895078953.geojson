@@ -9,6 +9,18 @@
     "geom:bbox":"43.56826,15.75528,43.56826,15.75528",
     "geom:latitude":15.75528,
     "geom:longitude":43.56826,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Rutayyan",
+    "gn:country_code":"YE",
+    "gn:dem":1468,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049937,
+    "gn:latitude":15.75528,
+    "gn:longitude":43.56826,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ru\u0163ayy\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049937"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078953,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ru\u0163ayy\u0101n",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

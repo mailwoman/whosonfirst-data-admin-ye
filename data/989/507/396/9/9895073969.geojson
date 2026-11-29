@@ -9,6 +9,18 @@
     "geom:bbox":"43.7476,15.08978,43.7476,15.08978",
     "geom:latitude":15.08978,
     "geom:longitude":43.7476,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Qadum",
+    "gn:country_code":"YE",
+    "gn:dem":1832,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968423,
+    "gn:latitude":15.08978,
+    "gn:longitude":43.7476,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Qad\u016bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968423"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073969,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qad\u016bm",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

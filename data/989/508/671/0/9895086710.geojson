@@ -9,6 +9,18 @@
     "geom:bbox":"44.02243,13.80412,44.02243,13.80412",
     "geom:latitude":13.80412,
     "geom:longitude":44.02243,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Musalla",
+    "gn:country_code":"YE",
+    "gn:dem":2215,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138071,
+    "gn:latitude":13.80412,
+    "gn:longitude":44.02243,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Al Mu\u015fall\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138071"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086710,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mu\u015fall\u00e1",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

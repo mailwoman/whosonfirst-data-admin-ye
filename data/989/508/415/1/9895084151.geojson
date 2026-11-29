@@ -9,6 +9,18 @@
     "geom:bbox":"43.93872,13.88481,43.93872,13.88481",
     "geom:latitude":13.88481,
     "geom:longitude":43.93872,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Barhat",
+    "gn:country_code":"YE",
+    "gn:dem":2022,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098387,
+    "gn:latitude":13.88481,
+    "gn:longitude":43.93872,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bar\u1e29\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098387"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084151,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bar\u1e29\u0101t",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

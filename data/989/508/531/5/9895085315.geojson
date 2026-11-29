@@ -9,6 +9,18 @@
     "geom:bbox":"44.00788,14.62942,44.00788,14.62942",
     "geom:latitude":14.62942,
     "geom:longitude":44.00788,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Kamim",
+    "gn:country_code":"YE",
+    "gn:dem":1371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100068,
+    "gn:latitude":14.62942,
+    "gn:longitude":44.00788,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Kam\u012bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100068: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100068"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085315,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kam\u012bm",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

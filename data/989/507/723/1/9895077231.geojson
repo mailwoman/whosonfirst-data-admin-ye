@@ -9,6 +9,18 @@
     "geom:bbox":"43.34633,15.68681,43.34633,15.68681",
     "geom:latitude":15.68681,
     "geom:longitude":43.34633,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Hawaz",
+    "gn:country_code":"YE",
+    "gn:dem":406,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028376,
+    "gn:latitude":15.68681,
+    "gn:longitude":43.34633,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al \u1e28aw\u0101z",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028376: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028376"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077231,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28aw\u0101z",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.66524,15.70396,43.66524,15.70396",
     "geom:latitude":15.70396,
     "geom:longitude":43.66524,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ar Ratib",
+    "gn:country_code":"YE",
+    "gn:dem":1082,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049744,
+    "gn:latitude":15.70396,
+    "gn:longitude":43.66524,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ar R\u0101tib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924267 (Sharas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049744"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078822,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar R\u0101tib",
     "wof:parent_id":1091924267,
     "wof:placetype":"locality",

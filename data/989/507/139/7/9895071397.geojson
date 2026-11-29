@@ -9,6 +9,18 @@
     "geom:bbox":"44.23535,13.41415,44.23535,13.41415",
     "geom:latitude":13.41415,
     "geom:longitude":44.23535,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Qararah",
+    "gn:country_code":"YE",
+    "gn:dem":1097,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956540,
+    "gn:latitude":13.41415,
+    "gn:longitude":44.23535,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Qar\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956540: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956540"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071397,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qar\u0101rah",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

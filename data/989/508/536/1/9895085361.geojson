@@ -9,6 +9,18 @@
     "geom:bbox":"44.05256,14.50302,44.05256,14.50302",
     "geom:latitude":14.50302,
     "geom:longitude":44.05256,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Maqtan",
+    "gn:country_code":"YE",
+    "gn:dem":2118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100143,
+    "gn:latitude":14.50302,
+    "gn:longitude":44.05256,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Maq\u0163an",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100143"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085361,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maq\u0163an",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.64785,15.72574,43.64785,15.72574",
     "geom:latitude":15.72574,
     "geom:longitude":43.64785,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Miftah",
+    "gn:country_code":"YE",
+    "gn:dem":1024,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049705,
+    "gn:latitude":15.72574,
+    "gn:longitude":43.64785,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Mift\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924267 (Sharas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049705: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049705"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078796,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Mift\u0101\u1e29",
     "wof:parent_id":1091924267,
     "wof:placetype":"locality",

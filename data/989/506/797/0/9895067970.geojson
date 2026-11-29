@@ -9,6 +9,18 @@
     "geom:bbox":"43.73285,13.90518,43.73285,13.90518",
     "geom:latitude":13.90518,
     "geom:longitude":43.73285,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Suq al Hajaf",
+    "gn:country_code":"YE",
+    "gn:dem":728,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11916891,
+    "gn:latitude":13.90518,
+    "gn:longitude":43.73285,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"S\u016bq al \u1e28ajaf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11916891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11916891"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067970,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"S\u016bq al \u1e28ajaf",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

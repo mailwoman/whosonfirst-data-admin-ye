@@ -9,6 +9,18 @@
     "geom:bbox":"43.8669,14.22764,43.8669,14.22764",
     "geom:latitude":14.22764,
     "geom:longitude":43.8669,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Maghrur",
+    "gn:country_code":"YE",
+    "gn:dem":1714,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895022,
+    "gn:latitude":14.22764,
+    "gn:longitude":43.8669,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Maghr\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895022"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064493,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maghr\u016br",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

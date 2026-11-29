@@ -9,6 +9,18 @@
     "geom:bbox":"43.9817,13.58538,43.9817,13.58538",
     "geom:latitude":13.58538,
     "geom:longitude":43.9817,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Tariq al Hudaydah",
+    "gn:country_code":"YE",
+    "gn:dem":1214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949197,
+    "gn:latitude":13.58538,
+    "gn:longitude":43.9817,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"\u0162ar\u012bq al \u1e28udaydah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926357 (Al Mudhaffar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949197: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949197"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069929,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0162ar\u012bq al \u1e28udaydah",
     "wof:parent_id":1091926357,
     "wof:placetype":"locality",

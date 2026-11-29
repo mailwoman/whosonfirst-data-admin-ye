@@ -9,6 +9,18 @@
     "geom:bbox":"44.46082,13.62573,44.46082,13.62573",
     "geom:latitude":13.62573,
     "geom:longitude":44.46082,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Adamat",
+    "gn:country_code":"YE",
+    "gn:dem":1099,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12072945,
+    "gn:latitude":13.62573,
+    "gn:longitude":44.46082,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Adam\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12072945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12072945"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083029,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Adam\u0101t",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

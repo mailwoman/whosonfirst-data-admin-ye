@@ -9,6 +9,18 @@
     "geom:bbox":"43.83302,14.7073,43.83302,14.7073",
     "geom:latitude":14.7073,
     "geom:longitude":43.83302,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Magharib Burum",
+    "gn:country_code":"YE",
+    "gn:dem":1973,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052639,
+    "gn:latitude":14.7073,
+    "gn:longitude":43.83302,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Magh\u0101rib Bur\u016bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052639: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052639"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080495,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Magh\u0101rib Bur\u016bm",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

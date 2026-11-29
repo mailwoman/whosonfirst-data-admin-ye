@@ -9,6 +9,18 @@
     "geom:bbox":"44.03616,13.81285,44.03616,13.81285",
     "geom:latitude":13.81285,
     "geom:longitude":44.03616,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Wasr",
+    "gn:country_code":"YE",
+    "gn:dem":1889,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138296,
+    "gn:latitude":13.81285,
+    "gn:longitude":44.03616,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Al Wa\u015fr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138296"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086862,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Wa\u015fr",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

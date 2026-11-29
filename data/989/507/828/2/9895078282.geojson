@@ -9,6 +9,18 @@
     "geom:bbox":"43.72506,15.89342,43.72506,15.89342",
     "geom:latitude":15.89342,
     "geom:longitude":43.72506,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Shatt ath Thughur",
+    "gn:country_code":"YE",
+    "gn:dem":1067,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048843,
+    "gn:latitude":15.89342,
+    "gn:longitude":43.72506,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Sha\u0163\u0163 ath Thugh\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048843: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048843"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078282,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sha\u0163\u0163 ath Thugh\u016br",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

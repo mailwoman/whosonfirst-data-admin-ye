@@ -9,6 +9,18 @@
     "geom:bbox":"44.42757,15.35698,44.42757,15.35698",
     "geom:latitude":15.35698,
     "geom:longitude":44.42757,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt Hamdan",
+    "gn:country_code":"YE",
+    "gn:dem":2562,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971138,
+    "gn:latitude":15.35698,
+    "gn:longitude":44.42757,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Bayt Hamd\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925875 (Sanhan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971138"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074342,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Hamd\u0101n",
     "wof:parent_id":1091925875,
     "wof:placetype":"locality",

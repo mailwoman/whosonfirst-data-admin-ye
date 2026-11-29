@@ -9,6 +9,18 @@
     "geom:bbox":"43.88017,14.48922,43.88017,14.48922",
     "geom:latitude":14.48922,
     "geom:longitude":43.88017,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hafrash",
+    "gn:country_code":"YE",
+    "gn:dem":1599,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884454,
+    "gn:latitude":14.48922,
+    "gn:longitude":43.88017,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"\u1e28afrash",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884454: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884454"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063534,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28afrash",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.11247,13.29164,44.11247,13.29164",
     "geom:latitude":13.29164,
     "geom:longitude":44.11247,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dahnas",
+    "gn:country_code":"YE",
+    "gn:dem":1750,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11965094,
+    "gn:latitude":13.29164,
+    "gn:longitude":44.11247,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Da\u1e29na\u015f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926325 (Al Mawasit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11965094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11965094"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072506,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Da\u1e29na\u015f",
     "wof:parent_id":1091926325,
     "wof:placetype":"locality",

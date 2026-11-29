@@ -9,6 +9,18 @@
     "geom:bbox":"44.59748,13.89195,44.59748,13.89195",
     "geom:latitude":13.89195,
     "geom:longitude":44.59748,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Al Khabt",
+    "gn:country_code":"YE",
+    "gn:dem":1335,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097734,
+    "gn:latitude":13.89195,
+    "gn:longitude":44.59748,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Khabt",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097734: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097734"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083742,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khabt",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

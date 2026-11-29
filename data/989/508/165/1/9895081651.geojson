@@ -9,6 +9,18 @@
     "geom:bbox":"43.63807,14.58954,43.63807,14.58954",
     "geom:latitude":14.58954,
     "geom:longitude":43.63807,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Surah",
+    "gn:country_code":"YE",
+    "gn:dem":2501,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064482,
+    "gn:latitude":14.58954,
+    "gn:longitude":43.63807,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"As S\u016brah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064482: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064482"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081651,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As S\u016brah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

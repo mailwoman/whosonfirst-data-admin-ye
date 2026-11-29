@@ -9,6 +9,18 @@
     "geom:bbox":"44.05784,14.39398,44.05784,14.39398",
     "geom:latitude":14.39398,
     "geom:longitude":44.05784,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Hazmi",
+    "gn:country_code":"YE",
+    "gn:dem":1230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898028,
+    "gn:latitude":14.39398,
+    "gn:longitude":44.05784,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Hazm\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898028"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065528,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Hazm\u012b",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

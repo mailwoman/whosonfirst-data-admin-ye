@@ -9,6 +9,18 @@
     "geom:bbox":"43.9225,13.75789,43.9225,13.75789",
     "geom:latitude":13.75789,
     "geom:longitude":43.9225,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"At Tayham",
+    "gn:country_code":"YE",
+    "gn:dem":1344,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918820,
+    "gn:latitude":13.75789,
+    "gn:longitude":43.9225,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"A\u0163 \u0162ayham",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926691 (Shara'b As Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918820"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068849,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u0163 \u0162ayham",
     "wof:parent_id":1091926691,
     "wof:placetype":"locality",

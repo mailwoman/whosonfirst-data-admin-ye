@@ -9,6 +9,18 @@
     "geom:bbox":"44.12586,13.55077,44.12586,13.55077",
     "geom:latitude":13.55077,
     "geom:longitude":44.12586,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Maknutah",
+    "gn:country_code":"YE",
+    "gn:dem":1300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097592,
+    "gn:latitude":13.55077,
+    "gn:longitude":44.12586,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Makn\u016btah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097592: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097592"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083641,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Makn\u016btah",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

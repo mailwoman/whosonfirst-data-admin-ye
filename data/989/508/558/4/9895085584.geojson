@@ -9,6 +9,18 @@
     "geom:bbox":"43.94645,15.02267,43.94645,15.02267",
     "geom:latitude":15.02267,
     "geom:longitude":43.94645,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Fatahi",
+    "gn:country_code":"YE",
+    "gn:dem":1369,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102023,
+    "gn:latitude":15.02267,
+    "gn:longitude":43.94645,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Fat\u0101\u1e29\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102023: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102023"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085584,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Fat\u0101\u1e29\u012b",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

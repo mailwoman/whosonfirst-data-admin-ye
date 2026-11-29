@@ -9,6 +9,19 @@
     "geom:bbox":"44.11868,13.25561,44.11868,13.25561",
     "geom:latitude":13.25561,
     "geom:longitude":44.11868,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1515",
+    "gn:asciiname":"Al Mahall",
+    "gn:country_code":"YE",
+    "gn:dem":1445,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443498,
+    "gn:latitude":13.25561,
+    "gn:longitude":44.11868,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Ma\u1e29all",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926325 (Al Mawasit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443498: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443498"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088118,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29all",
     "wof:parent_id":1091926325,
     "wof:placetype":"locality",

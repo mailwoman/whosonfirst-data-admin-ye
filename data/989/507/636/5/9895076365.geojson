@@ -9,6 +9,18 @@
     "geom:bbox":"44.24463,14.16563,44.24463,14.16563",
     "geom:latitude":14.16563,
     "geom:longitude":44.24463,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Farjadi",
+    "gn:country_code":"YE",
+    "gn:dem":2251,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12014636,
+    "gn:latitude":14.16563,
+    "gn:longitude":44.24463,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Farjad\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924693 (Yarim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12014636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12014636"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076365,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Farjad\u012b",
     "wof:parent_id":1091924693,
     "wof:placetype":"locality",

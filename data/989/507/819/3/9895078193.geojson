@@ -9,6 +9,18 @@
     "geom:bbox":"43.60342,15.92152,43.60342,15.92152",
     "geom:latitude":15.92152,
     "geom:longitude":43.60342,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Jawwah",
+    "gn:country_code":"YE",
+    "gn:dem":735,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048722,
+    "gn:latitude":15.92152,
+    "gn:longitude":43.60342,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Jawwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048722: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048722"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078193,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jawwah",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

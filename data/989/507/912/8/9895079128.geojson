@@ -9,6 +9,18 @@
     "geom:bbox":"43.56338,15.62292,43.56338,15.62292",
     "geom:latitude":15.62292,
     "geom:longitude":43.56338,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Sharqi al Wajar",
+    "gn:country_code":"YE",
+    "gn:dem":1509,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050209,
+    "gn:latitude":15.62292,
+    "gn:longitude":43.56338,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Sharq\u012b al Waj\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050209: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050209"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079128,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sharq\u012b al Waj\u0101r",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

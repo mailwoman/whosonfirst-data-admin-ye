@@ -9,6 +9,18 @@
     "geom:bbox":"44.0406,13.88527,44.0406,13.88527",
     "geom:latitude":13.88527,
     "geom:longitude":44.0406,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qarn",
+    "gn:country_code":"YE",
+    "gn:dem":2069,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006591,
+    "gn:latitude":13.88527,
+    "gn:longitude":44.0406,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Qarn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006591"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075560,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qarn",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

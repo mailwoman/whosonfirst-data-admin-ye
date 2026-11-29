@@ -9,6 +9,18 @@
     "geom:bbox":"43.69424,15.6656,43.69424,15.6656",
     "geom:latitude":15.6656,
     "geom:longitude":43.69424,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Qawimi",
+    "gn:country_code":"YE",
+    "gn:dem":1425,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049792,
+    "gn:latitude":15.6656,
+    "gn:longitude":43.69424,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Q\u0101wim\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049792: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049792"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078851,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Q\u0101wim\u012b",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

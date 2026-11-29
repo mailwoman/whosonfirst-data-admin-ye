@@ -9,6 +9,18 @@
     "geom:bbox":"43.30752,15.87479,43.30752,15.87479",
     "geom:latitude":15.87479,
     "geom:longitude":43.30752,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Wadi al Hulays",
+    "gn:country_code":"YE",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028907,
+    "gn:latitude":15.87479,
+    "gn:longitude":43.30752,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"W\u0101d\u012b al \u1e28ulays",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028907"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077590,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b al \u1e28ulays",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.18687,13.80446,44.18687,13.80446",
     "geom:latitude":13.80446,
     "geom:longitude":44.18687,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ar Riqab",
+    "gn:country_code":"YE",
+    "gn:dem":1792,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066107,
+    "gn:latitude":13.80446,
+    "gn:longitude":44.18687,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Ar Riq\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066107: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066107"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082146,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Riq\u0101b",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

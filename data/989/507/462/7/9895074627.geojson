@@ -9,6 +9,18 @@
     "geom:bbox":"43.50325,14.89587,43.50325,14.89587",
     "geom:latitude":14.89587,
     "geom:longitude":43.50325,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Qawz at Tawil",
+    "gn:country_code":"YE",
+    "gn:dem":1903,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004633,
+    "gn:latitude":14.89587,
+    "gn:longitude":43.50325,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Qawz a\u0163 \u0162aw\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920387 (Bura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004633: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004633"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074627,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qawz a\u0163 \u0162aw\u012bl",
     "wof:parent_id":1091920387,
     "wof:placetype":"locality",

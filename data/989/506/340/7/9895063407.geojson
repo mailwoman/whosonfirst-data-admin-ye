@@ -9,6 +9,18 @@
     "geom:bbox":"43.87851,14.43334,43.87851,14.43334",
     "geom:latitude":14.43334,
     "geom:longitude":43.87851,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Munukh as Safil",
+    "gn:country_code":"YE",
+    "gn:dem":2337,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884277,
+    "gn:latitude":14.43334,
+    "gn:longitude":43.87851,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Mun\u016bkh as S\u0101fil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884277: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884277"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063407,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mun\u016bkh as S\u0101fil",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

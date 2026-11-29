@@ -9,6 +9,19 @@
     "geom:bbox":"44.37114,13.77216,44.37114,13.77216",
     "geom:latitude":13.77216,
     "geom:longitude":44.37114,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1114",
+    "gn:asciiname":"Al Ghayl",
+    "gn:country_code":"YE",
+    "gn:dem":1584,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446336,
+    "gn:latitude":13.77216,
+    "gn:longitude":44.37114,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Ghayl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446336"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089046,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghayl",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

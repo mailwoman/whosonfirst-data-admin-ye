@@ -9,6 +9,18 @@
     "geom:bbox":"43.74667,14.69696,43.74667,14.69696",
     "geom:latitude":14.69696,
     "geom:longitude":43.74667,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Kadid",
+    "gn:country_code":"YE",
+    "gn:dem":1618,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064109,
+    "gn:latitude":14.69696,
+    "gn:longitude":43.74667,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Kad\u012bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064109"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081368,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kad\u012bd",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

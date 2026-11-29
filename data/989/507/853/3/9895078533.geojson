@@ -9,6 +9,18 @@
     "geom:bbox":"43.69657,15.84299,43.69657,15.84299",
     "geom:latitude":15.84299,
     "geom:longitude":43.69657,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Hazim",
+    "gn:country_code":"YE",
+    "gn:dem":1098,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049241,
+    "gn:latitude":15.84299,
+    "gn:longitude":43.69657,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al \u1e28\u0101zim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049241: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049241"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078533,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28\u0101zim",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

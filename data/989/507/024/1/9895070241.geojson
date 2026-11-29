@@ -9,6 +9,18 @@
     "geom:bbox":"43.99568,13.52,43.99568,13.52",
     "geom:latitude":13.52,
     "geom:longitude":43.99568,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"As Sarhat",
+    "gn:country_code":"YE",
+    "gn:dem":2017,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949666,
+    "gn:latitude":13.52,
+    "gn:longitude":43.99568,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"A\u015f \u015ear\u1e29\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926589 (Mashra'a Wa Hadnan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949666"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070241,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015ear\u1e29\u0101t",
     "wof:parent_id":1091926589,
     "wof:placetype":"locality",

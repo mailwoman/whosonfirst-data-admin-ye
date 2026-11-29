@@ -9,6 +9,18 @@
     "geom:bbox":"44.2785,13.16471,44.2785,13.16471",
     "geom:latitude":13.16471,
     "geom:longitude":44.2785,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Bawaya",
+    "gn:country_code":"YE",
+    "gn:dem":690,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967673,
+    "gn:latitude":13.16471,
+    "gn:longitude":44.2785,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Baw\u0101y\u0101",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967673"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073707,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Baw\u0101y\u0101",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

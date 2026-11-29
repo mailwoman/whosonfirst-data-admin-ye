@@ -9,6 +9,18 @@
     "geom:bbox":"44.74782,14.57902,44.74782,14.57902",
     "geom:latitude":14.57902,
     "geom:longitude":44.74782,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Al Hisn",
+    "gn:country_code":"YE",
+    "gn:dem":2329,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872838,
+    "gn:latitude":14.57902,
+    "gn:longitude":44.74782,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Al \u1e28i\u015fn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919559 (Wald Rabi'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872838"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061104,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28i\u015fn",
     "wof:parent_id":1091919559,
     "wof:placetype":"locality",

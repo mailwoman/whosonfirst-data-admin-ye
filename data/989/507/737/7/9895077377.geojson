@@ -9,6 +9,18 @@
     "geom:bbox":"43.34538,15.95776,43.34538,15.95776",
     "geom:latitude":15.95776,
     "geom:longitude":43.34538,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Dayr al Ashram",
+    "gn:country_code":"YE",
+    "gn:dem":378,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028603,
+    "gn:latitude":15.95776,
+    "gn:longitude":43.34538,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Dayr al Ashram",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923953 (Khayran Al Muharraq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028603: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028603"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077377,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dayr al Ashram",
     "wof:parent_id":1091923953,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.47653,15.72218,43.47653,15.72218",
     "geom:latitude":15.72218,
     "geom:longitude":43.47653,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Qaniyah",
+    "gn:country_code":"YE",
+    "gn:dem":1043,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029457,
+    "gn:latitude":15.72218,
+    "gn:longitude":43.47653,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Q\u0101niyah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924297 (Wadhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029457: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029457"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077970,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Q\u0101niyah",
     "wof:parent_id":1091924297,
     "wof:placetype":"locality",

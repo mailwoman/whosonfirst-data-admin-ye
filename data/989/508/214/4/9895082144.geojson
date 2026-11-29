@@ -9,6 +9,18 @@
     "geom:bbox":"44.19794,13.79409,44.19794,13.79409",
     "geom:latitude":13.79409,
     "geom:longitude":44.19794,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Ghubayb",
+    "gn:country_code":"YE",
+    "gn:dem":1733,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066105,
+    "gn:latitude":13.79409,
+    "gn:longitude":44.19794,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Ghubayb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066105: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066105"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082144,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghubayb",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

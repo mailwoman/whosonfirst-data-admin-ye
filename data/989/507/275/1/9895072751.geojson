@@ -9,6 +9,18 @@
     "geom:bbox":"44.32969,13.26334,44.32969,13.26334",
     "geom:latitude":13.26334,
     "geom:longitude":44.32969,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dar an Najd",
+    "gn:country_code":"YE",
+    "gn:dem":1007,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966105,
+    "gn:latitude":13.26334,
+    "gn:longitude":44.32969,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"D\u0101r an Najd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926543 (Hayfan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966105: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966105"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072751,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r an Najd",
     "wof:parent_id":1091926543,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.69208,14.60056,43.69208,14.60056",
     "geom:latitude":14.60056,
     "geom:longitude":43.69208,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Makhruf",
+    "gn:country_code":"YE",
+    "gn:dem":1865,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063730,
+    "gn:latitude":14.60056,
+    "gn:longitude":43.69208,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Makhr\u016bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063730"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081083,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Makhr\u016bf",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

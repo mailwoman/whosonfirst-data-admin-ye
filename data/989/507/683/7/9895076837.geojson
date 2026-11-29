@@ -9,6 +9,18 @@
     "geom:bbox":"43.42801,15.57008,43.42801,15.57008",
     "geom:latitude":15.57008,
     "geom:longitude":43.42801,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bashir",
+    "gn:country_code":"YE",
+    "gn:dem":446,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027790,
+    "gn:latitude":15.57008,
+    "gn:longitude":43.42801,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Bash\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027790: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027790"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076837,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bash\u012br",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

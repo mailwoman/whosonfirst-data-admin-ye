@@ -9,6 +9,18 @@
     "geom:bbox":"43.55336,14.64744,43.55336,14.64744",
     "geom:latitude":14.64744,
     "geom:longitude":43.55336,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Wadi ad Dar",
+    "gn:country_code":"YE",
+    "gn:dem":1067,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118750,
+    "gn:latitude":14.64744,
+    "gn:longitude":43.55336,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"W\u0101d\u012b ad D\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118750: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118750"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086378,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b ad D\u0101r",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.55236,15.63223,43.55236,15.63223",
     "geom:latitude":15.63223,
     "geom:longitude":43.55236,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Hammud Sharrah",
+    "gn:country_code":"YE",
+    "gn:dem":1522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050163,
+    "gn:latitude":15.63223,
+    "gn:longitude":43.55236,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt \u1e28amm\u016bd Sharr\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050163"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079097,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u1e28amm\u016bd Sharr\u0101\u1e29",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

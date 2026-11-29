@@ -9,6 +9,18 @@
     "geom:bbox":"43.91498,15.22049,43.91498,15.22049",
     "geom:latitude":15.22049,
     "geom:longitude":43.91498,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt ad Daghshi",
+    "gn:country_code":"YE",
+    "gn:dem":2134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102431,
+    "gn:latitude":15.22049,
+    "gn:longitude":43.91498,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt ad Daghsh\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102431"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085857,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt ad Daghsh\u012b",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

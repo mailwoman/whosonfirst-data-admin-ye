@@ -9,6 +9,18 @@
     "geom:bbox":"44.11045,13.62441,44.11045,13.62441",
     "geom:latitude":13.62441,
     "geom:longitude":44.11045,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Suq Hamid",
+    "gn:country_code":"YE",
+    "gn:dem":1387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12074589,
+    "gn:latitude":13.62441,
+    "gn:longitude":44.11045,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"S\u016bq \u1e28am\u012bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12074589: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12074589"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083315,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"S\u016bq \u1e28am\u012bd",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

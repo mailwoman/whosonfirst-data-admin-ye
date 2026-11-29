@@ -9,6 +9,18 @@
     "geom:bbox":"44.29062,13.28032,44.29062,13.28032",
     "geom:latitude":13.28032,
     "geom:longitude":44.29062,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Zabi al Arshad",
+    "gn:country_code":"YE",
+    "gn:dem":1528,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966152,
+    "gn:latitude":13.28032,
+    "gn:longitude":44.29062,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Z\u0327ab\u012b al Arsh\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926543 (Hayfan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966152"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072783,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ab\u012b al Arsh\u0101d",
     "wof:parent_id":1091926543,
     "wof:placetype":"locality",

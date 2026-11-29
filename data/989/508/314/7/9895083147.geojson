@@ -9,6 +9,18 @@
     "geom:bbox":"44.48619,13.56649,44.48619,13.56649",
     "geom:latitude":13.56649,
     "geom:longitude":44.48619,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Rahwat Jaddah",
+    "gn:country_code":"YE",
+    "gn:dem":1157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12073132,
+    "gn:latitude":13.56649,
+    "gn:longitude":44.48619,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Rahwat J\u0101ddah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073132: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073132"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083147,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Rahwat J\u0101ddah",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

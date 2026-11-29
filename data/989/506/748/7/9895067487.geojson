@@ -9,6 +9,18 @@
     "geom:bbox":"44.07832,14.07729,44.07832,14.07729",
     "geom:latitude":14.07729,
     "geom:longitude":44.07832,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Jamal ad Din",
+    "gn:country_code":"YE",
+    "gn:dem":2038,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11914532,
+    "gn:latitude":14.07729,
+    "gn:longitude":44.07832,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Jam\u0101l ad D\u012bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11914532: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11914532"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067487,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jam\u0101l ad D\u012bn",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

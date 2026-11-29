@@ -9,6 +9,18 @@
     "geom:bbox":"44.28002,14.88133,44.28002,14.88133",
     "geom:latitude":14.88133,
     "geom:longitude":44.28002,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"An Nasiriyah",
+    "gn:country_code":"YE",
+    "gn:dem":2371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970513,
+    "gn:latitude":14.88133,
+    "gn:longitude":44.28002,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"An N\u0101\u015fir\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922371 (Jahran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970513: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970513"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074305,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An N\u0101\u015fir\u012byah",
     "wof:parent_id":1091922371,
     "wof:placetype":"locality",

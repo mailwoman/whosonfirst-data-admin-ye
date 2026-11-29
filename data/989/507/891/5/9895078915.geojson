@@ -9,6 +9,18 @@
     "geom:bbox":"43.74832,15.73631,43.74832,15.73631",
     "geom:latitude":15.73631,
     "geom:longitude":43.74832,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Mubarak",
+    "gn:country_code":"YE",
+    "gn:dem":1876,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049882,
+    "gn:latitude":15.73631,
+    "gn:longitude":43.74832,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Mub\u0101rak",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049882: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049882"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078915,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Mub\u0101rak",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

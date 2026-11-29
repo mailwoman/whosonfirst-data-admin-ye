@@ -9,6 +9,18 @@
     "geom:bbox":"43.64507,14.65339,43.64507,14.65339",
     "geom:latitude":14.65339,
     "geom:longitude":43.64507,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Wadi Dhiyab",
+    "gn:country_code":"YE",
+    "gn:dem":2425,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063510,
+    "gn:latitude":14.65339,
+    "gn:longitude":43.64507,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"W\u0101d\u012b Dh\u012by\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063510: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063510"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b Dh\u012by\u0101b",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

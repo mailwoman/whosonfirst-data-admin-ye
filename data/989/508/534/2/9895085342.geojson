@@ -9,6 +9,18 @@
     "geom:bbox":"44.14234,14.78225,44.14234,14.78225",
     "geom:latitude":14.78225,
     "geom:longitude":44.14234,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Sawad",
+    "gn:country_code":"YE",
+    "gn:dem":2132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100113,
+    "gn:latitude":14.78225,
+    "gn:longitude":44.14234,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"As Saw\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100113: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100113"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085342,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Saw\u0101d",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

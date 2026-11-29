@@ -9,6 +9,18 @@
     "geom:bbox":"43.77331,14.50767,43.77331,14.50767",
     "geom:latitude":14.50767,
     "geom:longitude":43.77331,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Masdi",
+    "gn:country_code":"YE",
+    "gn:dem":1287,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12053140,
+    "gn:latitude":14.50767,
+    "gn:longitude":43.77331,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ma\u015fd\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12053140: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12053140"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080866,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u015fd\u012b",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

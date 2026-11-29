@@ -9,6 +9,18 @@
     "geom:bbox":"44.62846,13.84465,44.62846,13.84465",
     "geom:latitude":13.84465,
     "geom:longitude":44.62846,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Lakamat al Banisi",
+    "gn:country_code":"YE",
+    "gn:dem":1263,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097994,
+    "gn:latitude":13.84465,
+    "gn:longitude":44.62846,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Lakamat al B\u0101nis\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097994: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097994"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083904,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Lakamat al B\u0101nis\u012b",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

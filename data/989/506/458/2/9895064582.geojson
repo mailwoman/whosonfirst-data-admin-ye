@@ -9,6 +9,18 @@
     "geom:bbox":"43.88009,14.02627,43.88009,14.02627",
     "geom:latitude":14.02627,
     "geom:longitude":43.88009,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Az Zuhur",
+    "gn:country_code":"YE",
+    "gn:dem":969,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895838,
+    "gn:latitude":14.02627,
+    "gn:longitude":43.88009,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Az\u0327 Z\u0327uh\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895838"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064582,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327uh\u016br",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

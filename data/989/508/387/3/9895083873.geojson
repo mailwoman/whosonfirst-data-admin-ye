@@ -9,6 +9,18 @@
     "geom:bbox":"44.62605,13.86731,44.62605,13.86731",
     "geom:latitude":13.86731,
     "geom:longitude":44.62605,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Habil al Kalb",
+    "gn:country_code":"YE",
+    "gn:dem":1301,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097944,
+    "gn:latitude":13.86731,
+    "gn:longitude":44.62605,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28ab\u012bl al Kalb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097944"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083873,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ab\u012bl al Kalb",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

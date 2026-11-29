@@ -9,6 +9,18 @@
     "geom:bbox":"43.85897,14.29264,43.85897,14.29264",
     "geom:latitude":14.29264,
     "geom:longitude":43.85897,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Hanjar",
+    "gn:country_code":"YE",
+    "gn:dem":1314,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008317,
+    "gn:latitude":14.29264,
+    "gn:longitude":43.85897,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al \u1e28anj\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008317: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008317"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075983,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28anj\u0101r",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

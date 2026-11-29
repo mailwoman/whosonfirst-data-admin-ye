@@ -9,6 +9,18 @@
     "geom:bbox":"43.53883,13.94663,43.53883,13.94663",
     "geom:latitude":13.94663,
     "geom:longitude":43.53883,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Halaba",
+    "gn:country_code":"YE",
+    "gn:dem":251,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917204,
+    "gn:latitude":13.94663,
+    "gn:longitude":43.53883,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Hal\u0101b\u0101",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920423 (Hays), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917204"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068184,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Hal\u0101b\u0101",
     "wof:parent_id":1091920423,
     "wof:placetype":"locality",

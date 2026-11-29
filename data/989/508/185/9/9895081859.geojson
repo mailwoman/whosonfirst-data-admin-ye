@@ -9,6 +9,18 @@
     "geom:bbox":"43.68039,14.58132,43.68039,14.58132",
     "geom:latitude":14.58132,
     "geom:longitude":43.68039,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Sharfalah",
+    "gn:country_code":"YE",
+    "gn:dem":1737,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064765,
+    "gn:latitude":14.58132,
+    "gn:longitude":43.68039,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Sharfalah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064765: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064765"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081859,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sharfalah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

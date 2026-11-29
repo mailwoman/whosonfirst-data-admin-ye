@@ -9,6 +9,18 @@
     "geom:bbox":"44.45497,14.51913,44.45497,14.51913",
     "geom:latitude":14.51913,
     "geom:longitude":44.45497,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Jarf as Sisah",
+    "gn:country_code":"YE",
+    "gn:dem":2448,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970556,
+    "gn:latitude":14.51913,
+    "gn:longitude":44.45497,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Jarf a\u015f \u015e\u012b\u015fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922249 (Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970556: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970556"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074331,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jarf a\u015f \u015e\u012b\u015fah",
     "wof:parent_id":1091922249,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.79675,14.28006,43.79675,14.28006",
     "geom:latitude":14.28006,
     "geom:longitude":43.79675,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Marhaz",
+    "gn:country_code":"YE",
+    "gn:dem":1140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008063,
+    "gn:latitude":14.28006,
+    "gn:longitude":43.79675,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Mar\u1e29az",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008063: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008063"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075795,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mar\u1e29az",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

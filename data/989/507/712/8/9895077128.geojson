@@ -9,6 +9,18 @@
     "geom:bbox":"43.26037,15.63685,43.26037,15.63685",
     "geom:latitude":15.63685,
     "geom:longitude":43.26037,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Hitafah",
+    "gn:country_code":"YE",
+    "gn:dem":207,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028223,
+    "gn:latitude":15.63685,
+    "gn:longitude":43.26037,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Hit\u0101fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028223: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028223"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077128,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Hit\u0101fah",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

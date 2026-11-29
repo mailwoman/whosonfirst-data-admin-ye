@@ -9,6 +9,18 @@
     "geom:bbox":"43.59291,15.77165,43.59291,15.77165",
     "geom:latitude":15.77165,
     "geom:longitude":43.59291,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Wahan",
+    "gn:country_code":"YE",
+    "gn:dem":1630,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049995,
+    "gn:latitude":15.77165,
+    "gn:longitude":43.59291,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Wah\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049995: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049995"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078990,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Wah\u0101n",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

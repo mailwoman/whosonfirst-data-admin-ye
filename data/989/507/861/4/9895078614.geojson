@@ -9,6 +9,18 @@
     "geom:bbox":"43.58601,15.60642,43.58601,15.60642",
     "geom:latitude":15.60642,
     "geom:longitude":43.58601,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Jabal Battah",
+    "gn:country_code":"YE",
+    "gn:dem":1641,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049380,
+    "gn:latitude":15.60642,
+    "gn:longitude":43.58601,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Jabal Ba\u0163\u0163\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049380: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049380"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078614,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jabal Ba\u0163\u0163\u0101\u1e29",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

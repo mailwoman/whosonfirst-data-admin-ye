@@ -9,6 +9,18 @@
     "geom:bbox":"44.30682,14.0982,44.30682,14.0982",
     "geom:latitude":14.0982,
     "geom:longitude":44.30682,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ad Dalani as Sufli",
+    "gn:country_code":"YE",
+    "gn:dem":2807,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11899951,
+    "gn:latitude":14.0982,
+    "gn:longitude":44.30682,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Ad Dal\u0101n\u012b as Sufl\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924507 (As Saddah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11899951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11899951"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066002,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Dal\u0101n\u012b as Sufl\u012b",
     "wof:parent_id":1091924507,
     "wof:placetype":"locality",

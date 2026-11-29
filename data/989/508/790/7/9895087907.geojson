@@ -9,6 +9,19 @@
     "geom:bbox":"43.76707,13.74814,43.76707,13.74814",
     "geom:latitude":13.74814,
     "geom:longitude":43.76707,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1504",
+    "gn:asciiname":"Ar Rukayb",
+    "gn:country_code":"YE",
+    "gn:dem":1124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443066,
+    "gn:latitude":13.74814,
+    "gn:longitude":43.76707,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ar Rukayb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926675 (Shara'b Ar Rawnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443066: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443066"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087907,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rukayb",
     "wof:parent_id":1091926675,
     "wof:placetype":"locality",

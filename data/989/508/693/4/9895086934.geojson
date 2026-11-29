@@ -9,6 +9,18 @@
     "geom:bbox":"44.00562,13.83214,44.00562,13.83214",
     "geom:latitude":13.83214,
     "geom:longitude":44.00562,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Jabal Miyah",
+    "gn:country_code":"YE",
+    "gn:dem":2068,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138401,
+    "gn:latitude":13.83214,
+    "gn:longitude":44.00562,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Jabal Miy\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138401"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086934,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jabal Miy\u0101\u1e29",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.66664,15.76892,43.66664,15.76892",
     "geom:latitude":15.76892,
     "geom:longitude":43.66664,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Milfat",
+    "gn:country_code":"YE",
+    "gn:dem":1553,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049846,
+    "gn:latitude":15.76892,
+    "gn:longitude":43.66664,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Milf\u0101\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049846"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078890,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Milf\u0101\u0163",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

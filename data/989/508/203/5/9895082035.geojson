@@ -9,6 +9,18 @@
     "geom:bbox":"44.14373,13.95517,44.14373,13.95517",
     "geom:latitude":13.95517,
     "geom:longitude":44.14373,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qishr",
+    "gn:country_code":"YE",
+    "gn:dem":2178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065740,
+    "gn:latitude":13.95517,
+    "gn:longitude":44.14373,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Qishr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924353 (Al Dhihar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065740: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065740"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082035,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qishr",
     "wof:parent_id":1091924353,
     "wof:placetype":"locality",

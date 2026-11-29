@@ -9,6 +9,19 @@
     "geom:bbox":"43.81566,14.38154,43.81566,14.38154",
     "geom:latitude":14.38154,
     "geom:longitude":43.81566,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2006",
+    "gn:asciiname":"As Salal",
+    "gn:country_code":"YE",
+    "gn:dem":1443,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442116,
+    "gn:latitude":14.38154,
+    "gn:longitude":43.81566,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"As Salal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442116: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442116"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087358,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Salal",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

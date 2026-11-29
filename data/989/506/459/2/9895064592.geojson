@@ -9,6 +9,18 @@
     "geom:bbox":"43.90116,14.05558,43.90116,14.05558",
     "geom:latitude":14.05558,
     "geom:longitude":43.90116,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"As Sansalah",
+    "gn:country_code":"YE",
+    "gn:dem":1509,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895854,
+    "gn:latitude":14.05558,
+    "gn:longitude":43.90116,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"A\u015f \u015ean\u015falah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895854: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895854"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064592,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015ean\u015falah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

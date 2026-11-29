@@ -9,6 +9,18 @@
     "geom:bbox":"43.72496,13.73513,43.72496,13.73513",
     "geom:latitude":13.73513,
     "geom:longitude":43.72496,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Jabal ash Shaykh",
+    "gn:country_code":"YE",
+    "gn:dem":1502,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954345,
+    "gn:latitude":13.73513,
+    "gn:longitude":43.72496,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Jabal ash Shaykh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954345: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954345"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070606,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jabal ash Shaykh",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

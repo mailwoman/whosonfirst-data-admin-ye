@@ -9,6 +9,18 @@
     "geom:bbox":"44.00699,14.40594,44.00699,14.40594",
     "geom:latitude":14.40594,
     "geom:longitude":44.00699,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Kawlat Hashim",
+    "gn:country_code":"YE",
+    "gn:dem":1268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898280,
+    "gn:latitude":14.40594,
+    "gn:longitude":44.00699,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Kawlat H\u0101shim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898280"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065703,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kawlat H\u0101shim",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

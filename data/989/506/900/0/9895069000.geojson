@@ -9,6 +9,18 @@
     "geom:bbox":"43.91008,13.83952,43.91008,13.83952",
     "geom:latitude":13.83952,
     "geom:longitude":43.91008,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Shakht",
+    "gn:country_code":"YE",
+    "gn:dem":1845,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919043,
+    "gn:latitude":13.83952,
+    "gn:longitude":43.91008,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Shakh\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926691 (Shara'b As Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919043: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919043"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069000,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Shakh\u0163",
     "wof:parent_id":1091926691,
     "wof:placetype":"locality",

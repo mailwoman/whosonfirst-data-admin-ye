@@ -9,6 +9,18 @@
     "geom:bbox":"43.64694,14.5554,43.64694,14.5554",
     "geom:latitude":14.5554,
     "geom:longitude":43.64694,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Khaniqah",
+    "gn:country_code":"YE",
+    "gn:dem":2325,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064294,
+    "gn:latitude":14.5554,
+    "gn:longitude":43.64694,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Kh\u0101niqah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064294: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064294"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081506,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kh\u0101niqah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.38154,13.27778,44.38154,13.27778",
     "geom:latitude":13.27778,
     "geom:longitude":44.38154,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Faqir",
+    "gn:country_code":"YE",
+    "gn:dem":1309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967333,
+    "gn:latitude":13.27778,
+    "gn:longitude":44.38154,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Faq\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967333: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967333"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073508,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Faq\u012br",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

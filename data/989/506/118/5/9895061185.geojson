@@ -9,6 +9,18 @@
     "geom:bbox":"44.64109,14.60529,44.64109,14.60529",
     "geom:latitude":14.60529,
     "geom:longitude":44.64109,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Dar al Kharabah",
+    "gn:country_code":"YE",
+    "gn:dem":2583,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872971,
+    "gn:latitude":14.60529,
+    "gn:longitude":44.64109,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"D\u0101r al Khar\u0101bah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922437 (Mayfa'at Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872971: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872971"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061185,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r al Khar\u0101bah",
     "wof:parent_id":1091922437,
     "wof:placetype":"locality",

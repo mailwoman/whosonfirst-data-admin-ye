@@ -9,6 +9,18 @@
     "geom:bbox":"43.56633,15.61027,43.56633,15.61027",
     "geom:latitude":15.61027,
     "geom:longitude":43.56633,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Shurafi Jar",
+    "gn:country_code":"YE",
+    "gn:dem":1270,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049056,
+    "gn:latitude":15.61027,
+    "gn:longitude":43.56633,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Shur\u0101f\u012b J\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049056"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078430,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Shur\u0101f\u012b J\u0101r",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

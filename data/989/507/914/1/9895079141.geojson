@@ -9,6 +9,18 @@
     "geom:bbox":"43.53008,15.64617,43.53008,15.64617",
     "geom:latitude":15.64617,
     "geom:longitude":43.53008,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt ash Shabt",
+    "gn:country_code":"YE",
+    "gn:dem":942,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050227,
+    "gn:latitude":15.64617,
+    "gn:longitude":43.53008,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt ash Shab\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050227: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050227"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079141,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt ash Shab\u0163",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

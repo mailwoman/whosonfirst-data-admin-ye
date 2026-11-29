@@ -9,6 +9,18 @@
     "geom:bbox":"43.77514,15.99721,43.77514,15.99721",
     "geom:latitude":15.99721,
     "geom:longitude":43.77514,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Wablah",
+    "gn:country_code":"YE",
+    "gn:dem":1567,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048799,
+    "gn:latitude":15.99721,
+    "gn:longitude":43.77514,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Wablah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048799: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048799"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078246,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Wablah",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

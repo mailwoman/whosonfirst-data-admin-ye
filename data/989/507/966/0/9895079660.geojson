@@ -9,6 +9,18 @@
     "geom:bbox":"43.91224,14.84923,43.91224,14.84923",
     "geom:latitude":14.84923,
     "geom:longitude":43.91224,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Namlat Kirdah",
+    "gn:country_code":"YE",
+    "gn:dem":1145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051401,
+    "gn:latitude":14.84923,
+    "gn:longitude":43.91224,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Namlat Kird\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051401"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079660,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Namlat Kird\u0101\u1e29",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

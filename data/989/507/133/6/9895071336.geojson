@@ -9,6 +9,18 @@
     "geom:bbox":"44.23298,13.4303,44.23298,13.4303",
     "geom:latitude":13.4303,
     "geom:longitude":44.23298,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"As Sahsah",
+    "gn:country_code":"YE",
+    "gn:dem":1080,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956440,
+    "gn:latitude":13.4303,
+    "gn:longitude":44.23298,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"A\u015f \u015ea\u1e29\u015f\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956440"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071336,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015ea\u1e29\u015f\u0101\u1e29",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

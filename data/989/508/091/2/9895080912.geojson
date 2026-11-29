@@ -9,6 +9,18 @@
     "geom:bbox":"43.56109,15.93888,43.56109,15.93888",
     "geom:latitude":15.93888,
     "geom:longitude":43.56109,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ash Shawiriyah ash Shamiyah",
+    "gn:country_code":"YE",
+    "gn:dem":991,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12061066,
+    "gn:latitude":15.93888,
+    "gn:longitude":43.56109,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Ash Sh\u0101wir\u012byah ash Sh\u0101m\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923689 (Al Miftah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12061066: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12061066"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sh\u0101wir\u012byah ash Sh\u0101m\u012byah",
     "wof:parent_id":1091923689,
     "wof:placetype":"locality",

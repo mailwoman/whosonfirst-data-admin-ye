@@ -9,6 +9,18 @@
     "geom:bbox":"44.15548,14.01666,44.15548,14.01666",
     "geom:latitude":14.01666,
     "geom:longitude":44.15548,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dar as Sulul",
+    "gn:country_code":"YE",
+    "gn:dem":1928,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912090,
+    "gn:latitude":14.01666,
+    "gn:longitude":44.15548,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"D\u0101r a\u015f \u015eul\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924621 (Ibb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912090: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912090"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066980,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r a\u015f \u015eul\u016bl",
     "wof:parent_id":1091924621,
     "wof:placetype":"locality",

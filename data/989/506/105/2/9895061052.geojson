@@ -9,7 +9,20 @@
     "geom:bbox":"43.32749,16.23181,43.32749,16.23181",
     "geom:latitude":16.23181,
     "geom:longitude":43.32749,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1706",
+    "gn:asciiname":"Al Birkah",
+    "gn:country_code":"YE",
+    "gn:dem":632,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7631881,
+    "gn:latitude":16.23181,
+    "gn:longitude":43.32749,
+    "gn:modification_date":"2016-06-22",
+    "gn:name":"Al Birkah",
     "gn:population":6,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924151 (Mustaba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7631881: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7631881"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895061052,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Birkah",
     "wof:parent_id":1091924151,
     "wof:placetype":"locality",

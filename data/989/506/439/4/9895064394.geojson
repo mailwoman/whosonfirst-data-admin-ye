@@ -9,6 +9,18 @@
     "geom:bbox":"43.99568,14.19613,43.99568,14.19613",
     "geom:latitude":14.19613,
     "geom:longitude":43.99568,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Juwaylibah",
+    "gn:country_code":"YE",
+    "gn:dem":1092,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894877,
+    "gn:latitude":14.19613,
+    "gn:longitude":43.99568,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Juwaylibah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894877: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894877"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064394,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Juwaylibah",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

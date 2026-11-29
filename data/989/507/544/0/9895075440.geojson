@@ -9,6 +9,18 @@
     "geom:bbox":"44.08936,13.88874,44.08936,13.88874",
     "geom:latitude":13.88874,
     "geom:longitude":44.08936,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Fawq al Jarjur",
+    "gn:country_code":"YE",
+    "gn:dem":2753,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006400,
+    "gn:latitude":13.88874,
+    "gn:longitude":44.08936,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Fawq al Jarj\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924651 (Jiblah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006400"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075440,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Fawq al Jarj\u016br",
     "wof:parent_id":1091924651,
     "wof:placetype":"locality",

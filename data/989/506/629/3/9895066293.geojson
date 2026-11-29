@@ -9,6 +9,18 @@
     "geom:bbox":"44.48558,14.19549,44.48558,14.19549",
     "geom:latitude":14.19549,
     "geom:longitude":44.48558,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt al Humays",
+    "gn:country_code":"YE",
+    "gn:dem":2726,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901075,
+    "gn:latitude":14.19549,
+    "gn:longitude":44.48558,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt al \u1e28umays",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924483 (Ar Radmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901075"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066293,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al \u1e28umays",
     "wof:parent_id":1091924483,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.71372,14.62061,43.71372,14.62061",
     "geom:latitude":14.62061,
     "geom:longitude":43.71372,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ath Thalibah",
+    "gn:country_code":"YE",
+    "gn:dem":2402,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063683,
+    "gn:latitude":14.62061,
+    "gn:longitude":43.71372,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Ath Th\u0101libah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063683"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081053,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ath Th\u0101libah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

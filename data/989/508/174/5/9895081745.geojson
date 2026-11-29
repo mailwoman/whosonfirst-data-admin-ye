@@ -9,6 +9,18 @@
     "geom:bbox":"43.63294,14.57574,43.63294,14.57574",
     "geom:latitude":14.57574,
     "geom:longitude":43.63294,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Qutbah",
+    "gn:country_code":"YE",
+    "gn:dem":2573,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064605,
+    "gn:latitude":14.57574,
+    "gn:longitude":43.63294,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Qutbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064605: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064605"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081745,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qutbah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

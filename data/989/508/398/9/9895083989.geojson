@@ -9,6 +9,18 @@
     "geom:bbox":"43.92288,13.92578,43.92288,13.92578",
     "geom:latitude":13.92578,
     "geom:longitude":43.92288,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Khantab",
+    "gn:country_code":"YE",
+    "gn:dem":1348,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098129,
+    "gn:latitude":13.92578,
+    "gn:longitude":43.92288,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Khantab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098129: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098129"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083989,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Khantab",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

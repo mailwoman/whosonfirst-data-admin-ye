@@ -9,6 +9,18 @@
     "geom:bbox":"43.31662,15.68836,43.31662,15.68836",
     "geom:latitude":15.68836,
     "geom:longitude":43.31662,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Wadi ar Rakb",
+    "gn:country_code":"YE",
+    "gn:dem":375,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028381,
+    "gn:latitude":15.68836,
+    "gn:longitude":43.31662,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"W\u0101d\u012b ar Rakb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028381"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077232,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b ar Rakb",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

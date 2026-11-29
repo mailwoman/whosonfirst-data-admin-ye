@@ -9,6 +9,18 @@
     "geom:bbox":"43.64035,15.593,43.64035,15.593",
     "geom:latitude":15.593,
     "geom:longitude":43.64035,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ghawlat al Harit",
+    "gn:country_code":"YE",
+    "gn:dem":1953,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049441,
+    "gn:latitude":15.593,
+    "gn:longitude":43.64035,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ghawlat al \u1e28\u0101ri\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049441: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049441"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078650,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghawlat al \u1e28\u0101ri\u0163",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

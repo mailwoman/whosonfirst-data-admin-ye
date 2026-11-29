@@ -9,6 +9,18 @@
     "geom:bbox":"44.45053,13.23946,44.45053,13.23946",
     "geom:latitude":13.23946,
     "geom:longitude":44.45053,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Mawhisah",
+    "gn:country_code":"YE",
+    "gn:dem":870,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967476,
+    "gn:latitude":13.23946,
+    "gn:longitude":44.45053,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Maw\u1e29isah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967476: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967476"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073566,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maw\u1e29isah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

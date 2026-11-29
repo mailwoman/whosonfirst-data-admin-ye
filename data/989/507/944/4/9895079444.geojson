@@ -9,6 +9,18 @@
     "geom:bbox":"43.94862,15.65982,43.94862,15.65982",
     "geom:latitude":15.65982,
     "geom:longitude":43.94862,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Hadabah al Wusta",
+    "gn:country_code":"YE",
+    "gn:dem":2239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050731,
+    "gn:latitude":15.65982,
+    "gn:longitude":43.94862,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al \u1e28adabah al Wus\u0163\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921709 (Amran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050731"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079444,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28adabah al Wus\u0163\u00e1",
     "wof:parent_id":1091921709,
     "wof:placetype":"locality",

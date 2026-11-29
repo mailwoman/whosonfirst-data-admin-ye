@@ -9,6 +9,19 @@
     "geom:bbox":"43.83054,13.53927,43.83054,13.53927",
     "geom:latitude":13.53927,
     "geom:longitude":43.83054,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1509",
+    "gn:asciiname":"Al Qirf",
+    "gn:country_code":"YE",
+    "gn:dem":1178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443051,
+    "gn:latitude":13.53927,
+    "gn:longitude":43.83054,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Qirf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926555 (Jabal Habashy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443051: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443051"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087894,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qirf",
     "wof:parent_id":1091926555,
     "wof:placetype":"locality",

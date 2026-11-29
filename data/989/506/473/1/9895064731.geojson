@@ -9,6 +9,18 @@
     "geom:bbox":"43.92575,14.00418,43.92575,14.00418",
     "geom:latitude":14.00418,
     "geom:longitude":43.92575,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Alsab",
+    "gn:country_code":"YE",
+    "gn:dem":1195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11896091,
+    "gn:latitude":14.00418,
+    "gn:longitude":43.92575,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Al\u015f\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896091: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896091"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064731,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Al\u015f\u0101b",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

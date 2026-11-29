@@ -9,6 +9,18 @@
     "geom:bbox":"44.25143,14.65244,44.25143,14.65244",
     "geom:latitude":14.65244,
     "geom:longitude":44.25143,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"An Naqil al Mandab",
+    "gn:country_code":"YE",
+    "gn:dem":2129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970531,
+    "gn:latitude":14.65244,
+    "gn:longitude":44.25143,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"An Naq\u012bl al Mandab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922231 (Al Manar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970531: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970531"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074314,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Naq\u012bl al Mandab",
     "wof:parent_id":1091922231,
     "wof:placetype":"locality",

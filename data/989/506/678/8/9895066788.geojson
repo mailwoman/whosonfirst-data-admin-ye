@@ -9,6 +9,18 @@
     "geom:bbox":"44.09372,14.14879,44.09372,14.14879",
     "geom:latitude":14.14879,
     "geom:longitude":44.09372,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Manbus",
+    "gn:country_code":"YE",
+    "gn:dem":1838,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911616,
+    "gn:latitude":14.14879,
+    "gn:longitude":44.09372,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Manb\u016bs",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911616: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911616"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066788,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Manb\u016bs",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.80841,14.2723,43.80841,14.2723",
     "geom:latitude":14.2723,
     "geom:longitude":43.80841,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Qayrizah",
+    "gn:country_code":"YE",
+    "gn:dem":1306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008097,
+    "gn:latitude":14.2723,
+    "gn:longitude":43.80841,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Qayr\u012bz\u0327ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008097: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008097"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075824,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qayr\u012bz\u0327ah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

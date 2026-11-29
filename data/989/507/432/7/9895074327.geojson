@@ -9,6 +9,18 @@
     "geom:bbox":"44.45156,14.54437,44.45156,14.54437",
     "geom:latitude":14.54437,
     "geom:longitude":44.45156,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hudad",
+    "gn:country_code":"YE",
+    "gn:dem":2463,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970549,
+    "gn:latitude":14.54437,
+    "gn:longitude":44.45156,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Hudad",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922249 (Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970549"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074327,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Hudad",
     "wof:parent_id":1091922249,
     "wof:placetype":"locality",

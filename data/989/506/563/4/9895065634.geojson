@@ -9,6 +9,18 @@
     "geom:bbox":"44.04639,14.44848,44.04639,14.44848",
     "geom:latitude":14.44848,
     "geom:longitude":44.04639,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Mawabir",
+    "gn:country_code":"YE",
+    "gn:dem":1458,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898184,
+    "gn:latitude":14.44848,
+    "gn:longitude":44.04639,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Maw\u0101bir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898184"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065634,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maw\u0101bir",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

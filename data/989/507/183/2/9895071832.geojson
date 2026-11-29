@@ -9,6 +9,18 @@
     "geom:bbox":"44.14368,13.34252,44.14368,13.34252",
     "geom:latitude":13.34252,
     "geom:longitude":44.14368,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Khirs Labis",
+    "gn:country_code":"YE",
+    "gn:dem":1884,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958437,
+    "gn:latitude":13.34252,
+    "gn:longitude":44.14368,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Khir\u015f L\u0101b\u012bs",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926325 (Al Mawasit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958437"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071832,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Khir\u015f L\u0101b\u012bs",
     "wof:parent_id":1091926325,
     "wof:placetype":"locality",

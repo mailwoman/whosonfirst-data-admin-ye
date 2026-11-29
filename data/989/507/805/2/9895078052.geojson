@@ -9,6 +9,18 @@
     "geom:bbox":"43.82241,15.86336,43.82241,15.86336",
     "geom:latitude":15.86336,
     "geom:longitude":43.82241,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Ghayl Hurah",
+    "gn:country_code":"YE",
+    "gn:dem":1769,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048524,
+    "gn:latitude":15.86336,
+    "gn:longitude":43.82241,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ghayl \u1e28\u016brah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921965 (Jabal Iyal Yazid), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048524"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078052,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghayl \u1e28\u016brah",
     "wof:parent_id":1091921965,
     "wof:placetype":"locality",

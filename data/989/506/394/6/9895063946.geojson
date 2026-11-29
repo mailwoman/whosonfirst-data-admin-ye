@@ -9,6 +9,18 @@
     "geom:bbox":"44.22613,14.39761,44.22613,14.39761",
     "geom:latitude":14.39761,
     "geom:longitude":44.22613,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hisn Qurun",
+    "gn:country_code":"YE",
+    "gn:dem":2518,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11888117,
+    "gn:latitude":14.39761,
+    "gn:longitude":44.22613,
+    "gn:modification_date":"2018-07-05",
+    "gn:name":"\u1e28i\u015fn Qur\u016bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924693 (Yarim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11888117: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11888117"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28i\u015fn Qur\u016bn",
     "wof:parent_id":1091924693,
     "wof:placetype":"locality",

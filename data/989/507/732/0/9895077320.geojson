@@ -9,6 +9,18 @@
     "geom:bbox":"43.35303,15.95811,43.35303,15.95811",
     "geom:latitude":15.95811,
     "geom:longitude":43.35303,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mahallat Ibrahim Zabar",
+    "gn:country_code":"YE",
+    "gn:dem":388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028519,
+    "gn:latitude":15.95811,
+    "gn:longitude":43.35303,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ma\u1e29allat Ibr\u0101h\u012bm Zab\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923953 (Khayran Al Muharraq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028519: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028519"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077320,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29allat Ibr\u0101h\u012bm Zab\u0101r",
     "wof:parent_id":1091923953,
     "wof:placetype":"locality",

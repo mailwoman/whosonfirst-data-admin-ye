@@ -9,6 +9,18 @@
     "geom:bbox":"44.34706,13.2508,44.34706,13.2508",
     "geom:latitude":13.2508,
     "geom:longitude":44.34706,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Ar Ruzuq",
+    "gn:country_code":"YE",
+    "gn:dem":1062,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966744,
+    "gn:latitude":13.2508,
+    "gn:longitude":44.34706,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ar Ruz\u016bq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966744"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073195,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Ruz\u016bq",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.05365,14.50904,44.05365,14.50904",
     "geom:latitude":14.50904,
     "geom:longitude":44.05365,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Suqqah",
+    "gn:country_code":"YE",
+    "gn:dem":2476,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100177,
+    "gn:latitude":14.50904,
+    "gn:longitude":44.05365,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"As Suqqah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100177"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085384,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Suqqah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

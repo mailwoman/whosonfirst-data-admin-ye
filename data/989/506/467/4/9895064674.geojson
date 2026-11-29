@@ -9,6 +9,18 @@
     "geom:bbox":"43.78827,14.04329,43.78827,14.04329",
     "geom:latitude":14.04329,
     "geom:longitude":43.78827,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hubayl Shihab",
+    "gn:country_code":"YE",
+    "gn:dem":677,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895990,
+    "gn:latitude":14.04329,
+    "gn:longitude":43.78827,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"\u1e28ubayl Shih\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895990"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064674,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ubayl Shih\u0101b",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

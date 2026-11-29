@@ -9,6 +9,18 @@
     "geom:bbox":"44.14008,13.98844,44.14008,13.98844",
     "geom:latitude":13.98844,
     "geom:longitude":44.14008,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Haffah ash Sharqiyah",
+    "gn:country_code":"YE",
+    "gn:dem":2137,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065536,
+    "gn:latitude":13.98844,
+    "gn:longitude":44.14008,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al \u1e28\u0101ffah ash Sharq\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924353 (Al Dhihar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065536: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065536"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081975,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28\u0101ffah ash Sharq\u012byah",
     "wof:parent_id":1091924353,
     "wof:placetype":"locality",

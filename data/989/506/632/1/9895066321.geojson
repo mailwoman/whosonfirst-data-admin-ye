@@ -9,6 +9,18 @@
     "geom:bbox":"44.43124,14.16464,44.43124,14.16464",
     "geom:latitude":14.16464,
     "geom:longitude":44.43124,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt al Majdhub",
+    "gn:country_code":"YE",
+    "gn:dem":2721,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901110,
+    "gn:latitude":14.16464,
+    "gn:longitude":44.43124,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Bayt al Majdh\u016bb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924507 (As Saddah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901110"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066321,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Majdh\u016bb",
     "wof:parent_id":1091924507,
     "wof:placetype":"locality",

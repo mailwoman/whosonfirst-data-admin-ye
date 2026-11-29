@@ -9,6 +9,18 @@
     "geom:bbox":"44.32499,13.95991,44.32499,13.95991",
     "geom:latitude":13.95991,
     "geom:longitude":44.32499,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ad Damlahah",
+    "gn:country_code":"YE",
+    "gn:dem":2058,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066898,
+    "gn:latitude":13.95991,
+    "gn:longitude":44.32499,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Ad Daml\u0101hah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066898: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066898"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082524,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Daml\u0101hah",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

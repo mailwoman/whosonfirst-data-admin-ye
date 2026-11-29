@@ -9,6 +9,18 @@
     "geom:bbox":"43.78625,15.30169,43.78625,15.30169",
     "geom:latitude":15.30169,
     "geom:longitude":43.78625,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Maraghah",
+    "gn:country_code":"YE",
+    "gn:dem":1511,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102226,
+    "gn:latitude":15.30169,
+    "gn:longitude":43.78625,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Mar\u0101ghah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102226"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085723,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mar\u0101ghah",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",
