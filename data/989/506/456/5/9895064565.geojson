@@ -9,6 +9,18 @@
     "geom:bbox":"43.88895,14.0552,43.88895,14.0552",
     "geom:latitude":14.0552,
     "geom:longitude":43.88895,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ar Rujafah",
+    "gn:country_code":"YE",
+    "gn:dem":1461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895809,
+    "gn:latitude":14.0552,
+    "gn:longitude":43.88895,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Ar Ruj\u0101fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895809: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895809"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064565,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Ruj\u0101fah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

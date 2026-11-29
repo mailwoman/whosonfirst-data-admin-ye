@@ -9,6 +9,18 @@
     "geom:bbox":"43.43386,15.84764,43.43386,15.84764",
     "geom:latitude":15.84764,
     "geom:longitude":43.43386,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Batinah",
+    "gn:country_code":"YE",
+    "gn:dem":1184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027608,
+    "gn:latitude":15.84764,
+    "gn:longitude":43.43386,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al B\u0101\u0163inah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923719 (Ash Shahil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027608"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076717,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al B\u0101\u0163inah",
     "wof:parent_id":1091923719,
     "wof:placetype":"locality",

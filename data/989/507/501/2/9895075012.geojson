@@ -9,6 +9,18 @@
     "geom:bbox":"43.67156,14.97004,43.67156,14.97004",
     "geom:latitude":14.97004,
     "geom:longitude":43.67156,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Jahrat Bin Salman",
+    "gn:country_code":"YE",
+    "gn:dem":737,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005179,
+    "gn:latitude":14.97004,
+    "gn:longitude":43.67156,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Jahrat Bin Salm\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005179"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075012,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jahrat Bin Salm\u0101n",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.93809,15.6524,43.93809,15.6524",
     "geom:latitude":15.6524,
     "geom:longitude":43.93809,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Kart",
+    "gn:country_code":"YE",
+    "gn:dem":2244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050741,
+    "gn:latitude":15.6524,
+    "gn:longitude":43.93809,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Kart",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921709 (Amran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050741: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050741"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079454,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kart",
     "wof:parent_id":1091921709,
     "wof:placetype":"locality",

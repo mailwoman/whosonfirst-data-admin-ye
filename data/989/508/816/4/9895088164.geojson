@@ -9,6 +9,19 @@
     "geom:bbox":"44.08001,13.29476,44.08001,13.29476",
     "geom:latitude":13.29476,
     "geom:longitude":44.08001,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1522",
+    "gn:asciiname":"Al Hajar",
+    "gn:country_code":"YE",
+    "gn:dem":1725,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443558,
+    "gn:latitude":13.29476,
+    "gn:longitude":44.08001,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28ajar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926325 (Al Mawasit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443558: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443558"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088164,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ajar",
     "wof:parent_id":1091926325,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.88835,15.21016,43.88835,15.21016",
     "geom:latitude":15.21016,
     "geom:longitude":43.88835,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt Suhayl",
+    "gn:country_code":"YE",
+    "gn:dem":1621,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102516,
+    "gn:latitude":15.21016,
+    "gn:longitude":43.88835,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt Suhayl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102516: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102516"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085915,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Suhayl",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

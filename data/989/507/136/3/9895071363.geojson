@@ -9,6 +9,18 @@
     "geom:bbox":"44.23519,13.43852,44.23519,13.43852",
     "geom:latitude":13.43852,
     "geom:longitude":44.23519,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Madinah",
+    "gn:country_code":"YE",
+    "gn:dem":1105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956482,
+    "gn:latitude":13.43852,
+    "gn:longitude":44.23519,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Mad\u012bnah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956482: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956482"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071363,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mad\u012bnah",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

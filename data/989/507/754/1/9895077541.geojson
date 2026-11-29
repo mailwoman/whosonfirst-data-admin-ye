@@ -9,6 +9,18 @@
     "geom:bbox":"43.35212,15.85644,43.35212,15.85644",
     "geom:latitude":15.85644,
     "geom:longitude":43.35212,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Maghribat al Hadab",
+    "gn:country_code":"YE",
+    "gn:dem":958,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028835,
+    "gn:latitude":15.85644,
+    "gn:longitude":43.35212,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Maghribat al \u1e28adab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028835"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077541,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Maghribat al \u1e28adab",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

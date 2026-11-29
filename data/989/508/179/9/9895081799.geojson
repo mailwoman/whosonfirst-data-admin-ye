@@ -9,6 +9,18 @@
     "geom:bbox":"43.63946,14.593,43.63946,14.593",
     "geom:latitude":14.593,
     "geom:longitude":43.63946,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Hawrah",
+    "gn:country_code":"YE",
+    "gn:dem":2496,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064682,
+    "gn:latitude":14.593,
+    "gn:longitude":43.63946,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u1e28awrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064682: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064682"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081799,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awrah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

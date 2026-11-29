@@ -9,6 +9,18 @@
     "geom:bbox":"43.93514,13.80573,43.93514,13.80573",
     "geom:latitude":13.80573,
     "geom:longitude":43.93514,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Hajafah",
+    "gn:country_code":"YE",
+    "gn:dem":1452,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918613,
+    "gn:latitude":13.80573,
+    "gn:longitude":43.93514,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al \u1e28ajafah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918613"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068718,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ajafah",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

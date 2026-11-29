@@ -9,6 +9,18 @@
     "geom:bbox":"43.60043,15.89653,43.60043,15.89653",
     "geom:latitude":15.89653,
     "geom:longitude":43.60043,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ad Dahir",
+    "gn:country_code":"YE",
+    "gn:dem":1024,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049161,
+    "gn:latitude":15.89653,
+    "gn:longitude":43.60043,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ad D\u0101\u1e29ir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049161: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049161"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078489,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad D\u0101\u1e29ir",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

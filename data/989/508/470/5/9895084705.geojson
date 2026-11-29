@@ -9,6 +9,18 @@
     "geom:bbox":"44.01016,13.18702,44.01016,13.18702",
     "geom:latitude":13.18702,
     "geom:longitude":44.01016,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Az Zahrur",
+    "gn:country_code":"YE",
+    "gn:dem":1129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099203,
+    "gn:latitude":13.18702,
+    "gn:longitude":44.01016,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Az\u0327 Z\u0327ahr\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099203"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084705,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327ahr\u016br",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

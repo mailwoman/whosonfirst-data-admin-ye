@@ -9,6 +9,18 @@
     "geom:bbox":"43.84453,14.57863,43.84453,14.57863",
     "geom:latitude":14.57863,
     "geom:longitude":43.84453,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Mahdudah",
+    "gn:country_code":"YE",
+    "gn:dem":1565,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052921,
+    "gn:latitude":14.57863,
+    "gn:longitude":43.84453,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Ma\u1e29\u1e11\u016b\u1e11ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052921"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080708,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29\u1e11\u016b\u1e11ah",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

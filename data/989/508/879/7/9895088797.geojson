@@ -9,6 +9,19 @@
     "geom:bbox":"43.83873,14.99779,43.83873,14.99779",
     "geom:latitude":14.99779,
     "geom:longitude":43.83873,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2309",
+    "gn:asciiname":"Madarah",
+    "gn:country_code":"YE",
+    "gn:dem":1809,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445617,
+    "gn:latitude":14.99779,
+    "gn:longitude":43.83873,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Mad\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445617: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445617"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088797,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mad\u0101rah",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

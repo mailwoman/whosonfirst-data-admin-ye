@@ -9,6 +9,18 @@
     "geom:bbox":"44.15675,13.8036,44.15675,13.8036",
     "geom:latitude":13.8036,
     "geom:longitude":44.15675,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Mahariq",
+    "gn:country_code":"YE",
+    "gn:dem":1733,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066318,
+    "gn:latitude":13.8036,
+    "gn:longitude":44.15675,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Ma\u1e29\u0101r\u012bq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066318: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066318"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082288,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29\u0101r\u012bq",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

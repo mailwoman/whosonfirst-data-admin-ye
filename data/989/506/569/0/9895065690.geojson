@@ -9,6 +9,18 @@
     "geom:bbox":"44.04673,14.4969,44.04673,14.4969",
     "geom:latitude":14.4969,
     "geom:longitude":44.04673,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Sutuh",
+    "gn:country_code":"YE",
+    "gn:dem":1877,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898264,
+    "gn:latitude":14.4969,
+    "gn:longitude":44.04673,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Su\u0163\u016b\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898264"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065690,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Su\u0163\u016b\u1e29",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

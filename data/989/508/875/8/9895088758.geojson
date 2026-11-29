@@ -9,6 +9,19 @@
     "geom:bbox":"43.55113,15.71879,43.55113,15.71879",
     "geom:latitude":15.71879,
     "geom:longitude":43.55113,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1720",
+    "gn:asciiname":"Bayt as Sayidi",
+    "gn:country_code":"YE",
+    "gn:dem":1258,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445413,
+    "gn:latitude":15.71879,
+    "gn:longitude":43.55113,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bayt a\u015f \u015e\u0101yid\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445413: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445413"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088758,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt a\u015f \u015e\u0101yid\u012b",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

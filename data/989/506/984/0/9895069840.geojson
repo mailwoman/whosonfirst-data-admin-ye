@@ -9,6 +9,18 @@
     "geom:bbox":"43.75968,13.58528,43.75968,13.58528",
     "geom:latitude":13.58528,
     "geom:longitude":43.75968,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"An Nushaym",
+    "gn:country_code":"YE",
+    "gn:dem":712,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11948721,
+    "gn:latitude":13.58528,
+    "gn:longitude":43.75968,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"An Nushaym",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11948721: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11948721"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069840,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Nushaym",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"44.06597,13.83536,44.06597,13.83536",
     "geom:latitude":13.83536,
     "geom:longitude":44.06597,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1116",
+    "gn:asciiname":"Al Maqbarah",
+    "gn:country_code":"YE",
+    "gn:dem":2289,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447863,
+    "gn:latitude":13.83536,
+    "gn:longitude":44.06597,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Maqbarah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447863"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089619,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maqbarah",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

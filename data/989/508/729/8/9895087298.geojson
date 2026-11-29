@@ -9,6 +9,19 @@
     "geom:bbox":"44.50952,14.58536,44.50952,14.58536",
     "geom:latitude":14.58536,
     "geom:longitude":44.50952,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2009",
+    "gn:asciiname":"Al Hajib",
+    "gn:country_code":"YE",
+    "gn:dem":2477,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13441922,
+    "gn:latitude":14.58536,
+    "gn:longitude":44.50952,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28\u0101jib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922437 (Mayfa'at Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13441922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13441922"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087298,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28\u0101jib",
     "wof:parent_id":1091922437,
     "wof:placetype":"locality",

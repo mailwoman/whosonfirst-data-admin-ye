@@ -9,6 +9,18 @@
     "geom:bbox":"43.72591,14.59439,43.72591,14.59439",
     "geom:latitude":14.59439,
     "geom:longitude":43.72591,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Bayt az Zaylah",
+    "gn:country_code":"YE",
+    "gn:dem":1633,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064037,
+    "gn:latitude":14.59439,
+    "gn:longitude":43.72591,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Bayt az Zaylah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064037"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081316,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt az Zaylah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

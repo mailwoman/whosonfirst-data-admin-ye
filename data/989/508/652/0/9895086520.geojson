@@ -9,6 +9,18 @@
     "geom:bbox":"43.60919,14.6041,43.60919,14.6041",
     "geom:latitude":14.6041,
     "geom:longitude":43.60919,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Haqlah",
+    "gn:country_code":"YE",
+    "gn:dem":1209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118942,
+    "gn:latitude":14.6041,
+    "gn:longitude":43.60919,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Al \u1e28aqlah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118942: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118942"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086520,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28aqlah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

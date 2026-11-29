@@ -9,6 +9,18 @@
     "geom:bbox":"43.9731,14.41152,43.9731,14.41152",
     "geom:latitude":14.41152,
     "geom:longitude":43.9731,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Akamat ash Shakhad",
+    "gn:country_code":"YE",
+    "gn:dem":1418,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11883827,
+    "gn:latitude":14.41152,
+    "gn:longitude":43.9731,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Akamat ash Shakha\u1e11",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11883827: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11883827"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063097,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat ash Shakha\u1e11",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

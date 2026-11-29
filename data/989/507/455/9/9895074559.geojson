@@ -9,6 +9,18 @@
     "geom:bbox":"44.17987,15.22811,44.17987,15.22811",
     "geom:latitude":15.22811,
     "geom:longitude":44.17987,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bin Zahir",
+    "gn:country_code":"YE",
+    "gn:dem":2411,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971468,
+    "gn:latitude":15.22811,
+    "gn:longitude":44.17987,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Bin Z\u0101hir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925875 (Sanhan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971468: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971468"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074559,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bin Z\u0101hir",
     "wof:parent_id":1091925875,
     "wof:placetype":"locality",

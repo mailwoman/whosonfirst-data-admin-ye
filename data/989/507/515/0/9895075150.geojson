@@ -9,6 +9,18 @@
     "geom:bbox":"44.05065,13.94715,44.05065,13.94715",
     "geom:latitude":13.94715,
     "geom:longitude":44.05065,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qahi",
+    "gn:country_code":"YE",
+    "gn:dem":1969,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005941,
+    "gn:latitude":13.94715,
+    "gn:longitude":44.05065,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Qa\u1e29\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005941"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075150,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qa\u1e29\u012b",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

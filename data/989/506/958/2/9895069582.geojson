@@ -9,6 +9,18 @@
     "geom:bbox":"43.85366,13.67641,43.85366,13.67641",
     "geom:latitude":13.67641,
     "geom:longitude":43.85366,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Basiq",
+    "gn:country_code":"YE",
+    "gn:dem":953,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11948332,
+    "gn:latitude":13.67641,
+    "gn:longitude":43.85366,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Al B\u0101siq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11948332: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11948332"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069582,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al B\u0101siq",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

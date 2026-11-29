@@ -9,6 +9,18 @@
     "geom:bbox":"43.59857,15.19858,43.59857,15.19858",
     "geom:latitude":15.19858,
     "geom:longitude":43.59857,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Jaghabir",
+    "gn:country_code":"YE",
+    "gn:dem":1330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968459,
+    "gn:latitude":15.19858,
+    "gn:longitude":43.59857,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"J\u0101ghab\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968459: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968459"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073996,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"J\u0101ghab\u012br",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

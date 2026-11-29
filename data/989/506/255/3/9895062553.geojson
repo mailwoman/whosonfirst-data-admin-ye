@@ -9,6 +9,18 @@
     "geom:bbox":"43.84851,14.46179,43.84851,14.46179",
     "geom:latitude":14.46179,
     "geom:longitude":43.84851,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Salul",
+    "gn:country_code":"YE",
+    "gn:dem":1427,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882147,
+    "gn:latitude":14.46179,
+    "gn:longitude":43.84851,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"A\u015f \u015eal\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882147: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882147"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062553,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eal\u016bl",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.32351,13.86003,44.32351,13.86003",
     "geom:latitude":13.86003,
     "geom:longitude":44.32351,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Akamat at Tawmajah",
+    "gn:country_code":"YE",
+    "gn:dem":1590,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066992,
+    "gn:latitude":13.86003,
+    "gn:longitude":44.32351,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Akamat at Tawmajah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066992: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066992"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082579,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat at Tawmajah",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"44.32318,15.70046,44.32318,15.70046",
     "geom:latitude":15.70046,
     "geom:longitude":44.32318,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2302",
+    "gn:asciiname":"Aryash",
+    "gn:country_code":"YE",
+    "gn:dem":2275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13424403,
+    "gn:latitude":15.70046,
+    "gn:longitude":44.32318,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ary\u0101sh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925695 (Arhab), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13424403: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13424403"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087206,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ary\u0101sh",
     "wof:parent_id":1091925695,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.21139,13.26185,44.21139,13.26185",
     "geom:latitude":13.26185,
     "geom:longitude":44.21139,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Najd ad Daby",
+    "gn:country_code":"YE",
+    "gn:dem":1124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958855,
+    "gn:latitude":13.26185,
+    "gn:longitude":44.21139,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Najd a\u1e11 \u1e10aby",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926543 (Hayfan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958855: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958855"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072120,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Najd a\u1e11 \u1e10aby",
     "wof:parent_id":1091926543,
     "wof:placetype":"locality",

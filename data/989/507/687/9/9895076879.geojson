@@ -9,6 +9,18 @@
     "geom:bbox":"43.49104,15.67726,43.49104,15.67726",
     "geom:latitude":15.67726,
     "geom:longitude":43.49104,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mazlum",
+    "gn:country_code":"YE",
+    "gn:dem":607,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027845,
+    "gn:latitude":15.67726,
+    "gn:longitude":43.49104,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Maz\u0327l\u016bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027845: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027845"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076879,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maz\u0327l\u016bm",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

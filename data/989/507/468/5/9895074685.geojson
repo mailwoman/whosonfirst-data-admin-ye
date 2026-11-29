@@ -9,6 +9,18 @@
     "geom:bbox":"43.74365,14.88181,43.74365,14.88181",
     "geom:latitude":14.88181,
     "geom:longitude":43.74365,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Zahrat al Ashraf",
+    "gn:country_code":"YE",
+    "gn:dem":782,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004712,
+    "gn:latitude":14.88181,
+    "gn:longitude":43.74365,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Z\u0327ahrat al Ashr\u0101f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004712"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074685,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahrat al Ashr\u0101f",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

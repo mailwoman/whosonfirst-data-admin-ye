@@ -9,6 +9,18 @@
     "geom:bbox":"43.7029,14.2304,43.7029,14.2304",
     "geom:latitude":14.2304,
     "geom:longitude":43.7029,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Suhaylah",
+    "gn:country_code":"YE",
+    "gn:dem":933,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897249,
+    "gn:latitude":14.2304,
+    "gn:longitude":43.7029,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"As Suhaylah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897249: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897249"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065378,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Suhaylah",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

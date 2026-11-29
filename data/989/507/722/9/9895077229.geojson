@@ -9,6 +9,18 @@
     "geom:bbox":"43.36754,15.71819,43.36754,15.71819",
     "geom:latitude":15.71819,
     "geom:longitude":43.36754,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ar Rudayni wa az Zuhur",
+    "gn:country_code":"YE",
+    "gn:dem":388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028373,
+    "gn:latitude":15.71819,
+    "gn:longitude":43.36754,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ar Rudayn\u012b wa az\u0327 Z\u0327uh\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028373: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028373"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077229,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rudayn\u012b wa az\u0327 Z\u0327uh\u016br",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

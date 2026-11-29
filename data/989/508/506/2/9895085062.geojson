@@ -9,6 +9,18 @@
     "geom:bbox":"44.09496,14.55704,44.09496,14.55704",
     "geom:latitude":14.55704,
     "geom:longitude":44.09496,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hadath",
+    "gn:country_code":"YE",
+    "gn:dem":1750,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099696,
+    "gn:latitude":14.55704,
+    "gn:longitude":44.09496,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28adath",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922403 (Maghirib Ans), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099696: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099696"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085062,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28adath",
     "wof:parent_id":1091922403,
     "wof:placetype":"locality",

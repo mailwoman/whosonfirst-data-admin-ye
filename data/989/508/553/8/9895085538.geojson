@@ -9,6 +9,18 @@
     "geom:bbox":"43.87366,15.00408,43.87366,15.00408",
     "geom:latitude":15.00408,
     "geom:longitude":43.87366,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Az Zahrah",
+    "gn:country_code":"YE",
+    "gn:dem":1631,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12101950,
+    "gn:latitude":15.00408,
+    "gn:longitude":43.87366,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Az\u0327 Z\u0327ahrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12101950: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12101950"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085538,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327ahrah",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

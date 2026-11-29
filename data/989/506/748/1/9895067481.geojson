@@ -9,6 +9,18 @@
     "geom:bbox":"44.0803,14.06783,44.0803,14.06783",
     "geom:latitude":14.06783,
     "geom:longitude":44.0803,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Fajrah",
+    "gn:country_code":"YE",
+    "gn:dem":2422,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11914523,
+    "gn:latitude":14.06783,
+    "gn:longitude":44.0803,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Fajrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11914523: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11914523"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067481,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Fajrah",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

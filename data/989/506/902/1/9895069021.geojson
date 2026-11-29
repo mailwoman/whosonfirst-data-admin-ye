@@ -9,6 +9,18 @@
     "geom:bbox":"43.81413,13.88283,43.81413,13.88283",
     "geom:latitude":13.88283,
     "geom:longitude":43.81413,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Az Zuhayra",
+    "gn:country_code":"YE",
+    "gn:dem":1201,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946020,
+    "gn:latitude":13.88283,
+    "gn:longitude":43.81413,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Az\u0327 Z\u0327uhayr\u0101",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946020: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946020"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069021,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327uhayr\u0101",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

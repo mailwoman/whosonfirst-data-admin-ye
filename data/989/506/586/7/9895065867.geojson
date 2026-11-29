@@ -9,6 +9,18 @@
     "geom:bbox":"44.1553,14.475,44.1553,14.475",
     "geom:latitude":14.475,
     "geom:longitude":44.1553,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Harad",
+    "gn:country_code":"YE",
+    "gn:dem":1699,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898534,
+    "gn:latitude":14.475,
+    "gn:longitude":44.1553,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"\u1e28ar\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922403 (Maghirib Ans), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898534: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898534"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065867,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ar\u0101d",
     "wof:parent_id":1091922403,
     "wof:placetype":"locality",

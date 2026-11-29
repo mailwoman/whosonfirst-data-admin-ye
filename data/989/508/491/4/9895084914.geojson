@@ -9,6 +9,18 @@
     "geom:bbox":"44.14051,14.66578,44.14051,14.66578",
     "geom:latitude":14.66578,
     "geom:longitude":44.14051,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Maslul",
+    "gn:country_code":"YE",
+    "gn:dem":1625,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099508,
+    "gn:latitude":14.66578,
+    "gn:longitude":44.14051,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Ma\u015fl\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922231 (Al Manar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099508: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099508"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084914,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u015fl\u016bl",
     "wof:parent_id":1091922231,
     "wof:placetype":"locality",

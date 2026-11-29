@@ -9,6 +9,18 @@
     "geom:bbox":"44.19276,13.9698,44.19276,13.9698",
     "geom:latitude":13.9698,
     "geom:longitude":44.19276,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ar Ruzmah",
+    "gn:country_code":"YE",
+    "gn:dem":2051,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065389,
+    "gn:latitude":13.9698,
+    "gn:longitude":44.19276,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Ar Ruz\u0327mah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924385 (Al Mashannah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065389"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081895,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Ruz\u0327mah",
     "wof:parent_id":1091924385,
     "wof:placetype":"locality",

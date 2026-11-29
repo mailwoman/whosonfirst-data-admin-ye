@@ -9,6 +9,19 @@
     "geom:bbox":"43.42311,16.05088,43.42311,16.05088",
     "geom:latitude":16.05088,
     "geom:longitude":43.42311,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1710",
+    "gn:asciiname":"Ash Sharqi",
+    "gn:country_code":"YE",
+    "gn:dem":1571,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13409264,
+    "gn:latitude":16.05088,
+    "gn:longitude":43.42311,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ash Sharq\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923449 (Aflah Ash Shawm), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409264"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087066,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharq\u012b",
     "wof:parent_id":1091923449,
     "wof:placetype":"locality",

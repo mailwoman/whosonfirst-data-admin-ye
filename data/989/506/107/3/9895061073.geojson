@@ -9,7 +9,21 @@
     "geom:bbox":"44.17787,15.467,44.17787,15.467",
     "geom:latitude":15.467,
     "geom:longitude":44.17787,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"1310",
+    "gn:asciiname":"Jadder Cemetery",
+    "gn:country_code":"YE",
+    "gn:dem":2201,
+    "gn:elevation":1750,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":11776817,
+    "gn:latitude":15.467,
+    "gn:longitude":44.17787,
+    "gn:modification_date":"2017-11-21",
+    "gn:name":"Jadder Cemetery",
     "gn:population":10000,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921523 (Bani Al Harith), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11776817: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11776817"
         }
     ],
     "mz:is_current":1,
@@ -64,7 +83,7 @@
         }
     ],
     "wof:id":9895061073,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jadder Cemetery",
     "wof:parent_id":1091921523,
     "wof:placetype":"locality",

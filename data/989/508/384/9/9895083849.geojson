@@ -9,6 +9,18 @@
     "geom:bbox":"44.50522,13.95871,44.50522,13.95871",
     "geom:latitude":13.95871,
     "geom:longitude":44.50522,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Bayt Samil",
+    "gn:country_code":"YE",
+    "gn:dem":1612,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097906,
+    "gn:latitude":13.95871,
+    "gn:longitude":44.50522,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt \u015eam\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097906: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097906"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083849,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u015eam\u012bl",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

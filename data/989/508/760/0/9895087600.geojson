@@ -9,6 +9,19 @@
     "geom:bbox":"44.46337,14.22416,44.46337,14.22416",
     "geom:latitude":14.22416,
     "geom:longitude":44.46337,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1106",
+    "gn:asciiname":"Ash Shurf",
+    "gn:country_code":"YE",
+    "gn:dem":2629,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442501,
+    "gn:latitude":14.22416,
+    "gn:longitude":44.46337,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ash Shurf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924507 (As Saddah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442501: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442501"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087600,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shurf",
     "wof:parent_id":1091924507,
     "wof:placetype":"locality",

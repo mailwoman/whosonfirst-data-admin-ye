@@ -9,6 +9,18 @@
     "geom:bbox":"43.66589,14.10658,43.66589,14.10658",
     "geom:latitude":14.10658,
     "geom:longitude":43.66589,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hayjat al Qaryah",
+    "gn:country_code":"YE",
+    "gn:dem":545,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897123,
+    "gn:latitude":14.10658,
+    "gn:longitude":43.66589,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Hayjat al Qaryah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897123: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897123"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065286,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Hayjat al Qaryah",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

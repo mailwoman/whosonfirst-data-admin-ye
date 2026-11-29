@@ -9,6 +9,18 @@
     "geom:bbox":"43.6939,14.54906,43.6939,14.54906",
     "geom:latitude":14.54906,
     "geom:longitude":43.6939,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Qifl",
+    "gn:country_code":"YE",
+    "gn:dem":2006,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064384,
+    "gn:latitude":14.54906,
+    "gn:longitude":43.6939,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Qifl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081580,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qifl",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

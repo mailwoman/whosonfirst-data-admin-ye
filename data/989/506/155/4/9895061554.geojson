@@ -9,6 +9,18 @@
     "geom:bbox":"44.54966,14.06441,44.54966,14.06441",
     "geom:latitude":14.06441,
     "geom:longitude":44.54966,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhilah",
+    "gn:country_code":"YE",
+    "gn:dem":2047,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879598,
+    "gn:latitude":14.06441,
+    "gn:longitude":44.54966,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Dhil\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924467 (An Nadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879598: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879598"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061554,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dhil\u0101\u1e29",
     "wof:parent_id":1091924467,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.72949,14.59563,43.72949,14.59563",
     "geom:latitude":14.59563,
     "geom:longitude":43.72949,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Jadhan",
+    "gn:country_code":"YE",
+    "gn:dem":1817,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064036,
+    "gn:latitude":14.59563,
+    "gn:longitude":43.72949,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Jadhan",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064036: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064036"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081315,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jadhan",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

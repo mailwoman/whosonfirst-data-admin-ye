@@ -9,6 +9,18 @@
     "geom:bbox":"43.67736,15.05459,43.67736,15.05459",
     "geom:latitude":15.05459,
     "geom:longitude":43.67736,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bani an Nahimi",
+    "gn:country_code":"YE",
+    "gn:dem":1701,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968635,
+    "gn:latitude":15.05459,
+    "gn:longitude":43.67736,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ban\u012b an N\u0101him\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968635: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968635"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074115,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b an N\u0101him\u012b",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

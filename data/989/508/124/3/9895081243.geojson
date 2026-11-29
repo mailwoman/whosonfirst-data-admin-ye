@@ -9,6 +9,18 @@
     "geom:bbox":"43.63714,14.7088,43.63714,14.7088",
     "geom:latitude":14.7088,
     "geom:longitude":43.63714,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ash Shatt",
+    "gn:country_code":"YE",
+    "gn:dem":1555,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063933,
+    "gn:latitude":14.7088,
+    "gn:longitude":43.63714,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Ash Sha\u0163\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063933: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063933"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081243,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sha\u0163\u0163",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

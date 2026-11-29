@@ -9,6 +9,19 @@
     "geom:bbox":"43.4311,16.26625,43.4311,16.26625",
     "geom:latitude":16.26625,
     "geom:longitude":43.4311,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1731",
+    "gn:asciiname":"Al Jurf",
+    "gn:country_code":"YE",
+    "gn:dem":680,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13409576,
+    "gn:latitude":16.26625,
+    "gn:longitude":43.4311,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al Jurf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924239 (Qarah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409576: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409576"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087085,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jurf",
     "wof:parent_id":1091924239,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.37242,15.87724,43.37242,15.87724",
     "geom:latitude":15.87724,
     "geom:longitude":43.37242,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Ghalahim",
+    "gn:country_code":"YE",
+    "gn:dem":1123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028769,
+    "gn:latitude":15.87724,
+    "gn:longitude":43.37242,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Ghal\u0101him",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924209 (Qafl Shamer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028769"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077499,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghal\u0101him",
     "wof:parent_id":1091924209,
     "wof:placetype":"locality",

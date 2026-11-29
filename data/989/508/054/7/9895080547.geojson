@@ -9,6 +9,18 @@
     "geom:bbox":"43.77613,14.53674,43.77613,14.53674",
     "geom:latitude":14.53674,
     "geom:longitude":43.77613,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Sharadi",
+    "gn:country_code":"YE",
+    "gn:dem":1647,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052701,
+    "gn:latitude":14.53674,
+    "gn:longitude":43.77613,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Shar\u0101d\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052701: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052701"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080547,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Shar\u0101d\u012b",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

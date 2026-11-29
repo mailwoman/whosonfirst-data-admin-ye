@@ -9,6 +9,18 @@
     "geom:bbox":"43.67181,15.70617,43.67181,15.70617",
     "geom:latitude":15.70617,
     "geom:longitude":43.67181,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Jihar",
+    "gn:country_code":"YE",
+    "gn:dem":1111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049762,
+    "gn:latitude":15.70617,
+    "gn:longitude":43.67181,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Ji\u1e29\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924267 (Sharas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049762: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049762"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078831,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ji\u1e29\u0101r",
     "wof:parent_id":1091924267,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.96777,14.91881,44.96777,14.91881",
     "geom:latitude":14.91881,
     "geom:longitude":44.96777,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Al Hadah",
+    "gn:country_code":"YE",
+    "gn:dem":1436,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11873000,
+    "gn:latitude":14.91881,
+    "gn:longitude":44.96777,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Al \u1e28ad\u0101h",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925277 (Rahabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11873000: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11873000"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061205,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ad\u0101h",
     "wof:parent_id":1091925277,
     "wof:placetype":"locality",

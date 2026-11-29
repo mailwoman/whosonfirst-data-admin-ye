@@ -9,6 +9,18 @@
     "geom:bbox":"43.71002,15.96414,43.71002,15.96414",
     "geom:latitude":15.96414,
     "geom:longitude":43.71002,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Masharib",
+    "gn:country_code":"YE",
+    "gn:dem":1426,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050657,
+    "gn:latitude":15.96414,
+    "gn:longitude":43.71002,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mash\u0101rib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921861 (Habur Zulaymah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050657: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050657"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079400,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mash\u0101rib",
     "wof:parent_id":1091921861,
     "wof:placetype":"locality",

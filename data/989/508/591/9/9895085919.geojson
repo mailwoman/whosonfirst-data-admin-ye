@@ -9,6 +9,18 @@
     "geom:bbox":"43.88002,15.21111,43.88002,15.21111",
     "geom:latitude":15.21111,
     "geom:longitude":43.88002,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt Sabwah",
+    "gn:country_code":"YE",
+    "gn:dem":1474,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102520,
+    "gn:latitude":15.21111,
+    "gn:longitude":43.88002,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt Sabwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102520"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Sabwah",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

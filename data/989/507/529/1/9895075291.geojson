@@ -9,6 +9,18 @@
     "geom:bbox":"44.03051,13.94643,44.03051,13.94643",
     "geom:latitude":13.94643,
     "geom:longitude":44.03051,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Az Zabbah",
+    "gn:country_code":"YE",
+    "gn:dem":1466,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006174,
+    "gn:latitude":13.94643,
+    "gn:longitude":44.03051,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Az\u0327 Z\u0327abbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006174"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075291,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327abbah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

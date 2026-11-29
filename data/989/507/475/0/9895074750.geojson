@@ -9,6 +9,18 @@
     "geom:bbox":"43.64283,14.83074,43.64283,14.83074",
     "geom:latitude":14.83074,
     "geom:longitude":43.64283,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Mihshash",
+    "gn:country_code":"YE",
+    "gn:dem":756,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004803,
+    "gn:latitude":14.83074,
+    "gn:longitude":43.64283,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Mi\u1e29sh\u0101sh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004803"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074750,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mi\u1e29sh\u0101sh",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.67728,14.85485,43.67728,14.85485",
     "geom:latitude":14.85485,
     "geom:longitude":43.67728,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Hatabah",
+    "gn:country_code":"YE",
+    "gn:dem":684,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004978,
+    "gn:latitude":14.85485,
+    "gn:longitude":43.67728,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al \u1e28a\u0163abah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004978: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004978"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074880,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28a\u0163abah",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

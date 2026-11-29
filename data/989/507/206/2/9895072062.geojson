@@ -9,6 +9,18 @@
     "geom:bbox":"44.20814,13.29387,44.20814,13.29387",
     "geom:latitude":13.29387,
     "geom:longitude":44.20814,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dar ad Dahah",
+    "gn:country_code":"YE",
+    "gn:dem":1214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958780,
+    "gn:latitude":13.29387,
+    "gn:longitude":44.20814,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"D\u0101r a\u1e11 \u1e10\u0101\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926325 (Al Mawasit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958780: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958780"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072062,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r a\u1e11 \u1e10\u0101\u1e29ah",
     "wof:parent_id":1091926325,
     "wof:placetype":"locality",

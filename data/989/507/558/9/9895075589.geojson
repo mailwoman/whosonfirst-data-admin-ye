@@ -9,6 +9,18 @@
     "geom:bbox":"44.02036,13.8866,44.02036,13.8866",
     "geom:latitude":13.8866,
     "geom:longitude":44.02036,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Madiyah al Batha",
+    "gn:country_code":"YE",
+    "gn:dem":1485,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006632,
+    "gn:latitude":13.8866,
+    "gn:longitude":44.02036,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Ma\u1e11\u012byah al Ba\u0163\u1e29\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006632: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006632"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075589,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e11\u012byah al Ba\u0163\u1e29\u00e1",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

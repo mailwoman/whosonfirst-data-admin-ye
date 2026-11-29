@@ -9,6 +9,18 @@
     "geom:bbox":"43.42793,15.90417,43.42793,15.90417",
     "geom:latitude":15.90417,
     "geom:longitude":43.42793,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bani al Makhtar",
+    "gn:country_code":"YE",
+    "gn:dem":1014,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028274,
+    "gn:latitude":15.90417,
+    "gn:longitude":43.42793,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ban\u012b al Makh\u0163ar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028274: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028274"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077163,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b al Makh\u0163ar",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

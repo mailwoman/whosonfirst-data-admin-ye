@@ -9,6 +9,18 @@
     "geom:bbox":"44.13911,13.41345,44.13911,13.41345",
     "geom:latitude":13.41345,
     "geom:longitude":44.13911,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Az Zaribah",
+    "gn:country_code":"YE",
+    "gn:dem":1840,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956730,
+    "gn:latitude":13.41345,
+    "gn:longitude":44.13911,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Az Zar\u012bbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956730"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071512,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az Zar\u012bbah",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

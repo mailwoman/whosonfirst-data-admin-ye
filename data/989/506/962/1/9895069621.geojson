@@ -9,6 +9,18 @@
     "geom:bbox":"43.83664,13.53101,43.83664,13.53101",
     "geom:latitude":13.53101,
     "geom:longitude":43.83664,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Az Ziqaq",
+    "gn:country_code":"YE",
+    "gn:dem":1064,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11948393,
+    "gn:latitude":13.53101,
+    "gn:longitude":43.83664,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Az Ziq\u0101q",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926555 (Jabal Habashy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11948393: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11948393"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069621,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az Ziq\u0101q",
     "wof:parent_id":1091926555,
     "wof:placetype":"locality",

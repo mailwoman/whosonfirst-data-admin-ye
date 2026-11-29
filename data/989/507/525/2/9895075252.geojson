@@ -9,6 +9,18 @@
     "geom:bbox":"44.00646,13.98244,44.00646,13.98244",
     "geom:latitude":13.98244,
     "geom:longitude":44.00646,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"As Sarrafah",
+    "gn:country_code":"YE",
+    "gn:dem":1452,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006110,
+    "gn:latitude":13.98244,
+    "gn:longitude":44.00646,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"A\u015f \u015earr\u0101fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006110"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075252,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015earr\u0101fah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

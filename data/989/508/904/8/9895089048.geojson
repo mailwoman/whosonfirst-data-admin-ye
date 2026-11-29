@@ -9,6 +9,19 @@
     "geom:bbox":"44.44221,13.80075,44.44221,13.80075",
     "geom:latitude":13.80075,
     "geom:longitude":44.44221,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"3009",
+    "gn:asciiname":"Al Majil",
+    "gn:country_code":"YE",
+    "gn:dem":1377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446378,
+    "gn:latitude":13.80075,
+    "gn:longitude":44.44221,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al M\u0101jil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446378"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089048,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al M\u0101jil",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

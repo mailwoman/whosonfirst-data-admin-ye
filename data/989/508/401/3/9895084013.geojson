@@ -9,6 +9,18 @@
     "geom:bbox":"43.98936,13.88032,43.98936,13.88032",
     "geom:latitude":13.88032,
     "geom:longitude":43.98936,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi al Farasik",
+    "gn:country_code":"YE",
+    "gn:dem":2203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12098166,
+    "gn:latitude":13.88032,
+    "gn:longitude":43.98936,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Dh\u012b al Far\u0101sik",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098166"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084013,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b al Far\u0101sik",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

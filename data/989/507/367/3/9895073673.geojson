@@ -9,6 +9,18 @@
     "geom:bbox":"44.27847,13.20629,44.27847,13.20629",
     "geom:latitude":13.20629,
     "geom:longitude":44.27847,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ad Dafah",
+    "gn:country_code":"YE",
+    "gn:dem":932,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967629,
+    "gn:latitude":13.20629,
+    "gn:longitude":44.27847,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ad D\u0101fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967629: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967629"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073673,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad D\u0101fah",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

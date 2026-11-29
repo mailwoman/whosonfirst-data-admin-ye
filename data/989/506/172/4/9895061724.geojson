@@ -9,6 +9,18 @@
     "geom:bbox":"44.60978,14.08939,44.60978,14.08939",
     "geom:latitude":14.08939,
     "geom:longitude":44.60978,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Al Qabil az Zami",
+    "gn:country_code":"YE",
+    "gn:dem":1957,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879864,
+    "gn:latitude":14.08939,
+    "gn:longitude":44.60978,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Q\u0101bil az\u0327 Z\u0327am\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919725 (Damt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879864: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879864"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061724,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Q\u0101bil az\u0327 Z\u0327am\u012b",
     "wof:parent_id":1091919725,
     "wof:placetype":"locality",

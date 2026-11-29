@@ -9,6 +9,18 @@
     "geom:bbox":"43.85168,14.67531,43.85168,14.67531",
     "geom:latitude":14.67531,
     "geom:longitude":43.85168,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Wusta",
+    "gn:country_code":"YE",
+    "gn:dem":1451,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052989,
+    "gn:latitude":14.67531,
+    "gn:longitude":43.85168,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Wus\u0163\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052989"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080760,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Wus\u0163\u00e1",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

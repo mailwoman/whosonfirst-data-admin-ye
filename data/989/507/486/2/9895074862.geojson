@@ -9,6 +9,18 @@
     "geom:bbox":"43.5333,14.82344,43.5333,14.82344",
     "geom:latitude":14.82344,
     "geom:longitude":43.5333,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ar Rujayf",
+    "gn:country_code":"YE",
+    "gn:dem":1204,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004953,
+    "gn:latitude":14.82344,
+    "gn:longitude":43.5333,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ar Rujayf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004953: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004953"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074862,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rujayf",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

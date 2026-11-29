@@ -9,6 +9,18 @@
     "geom:bbox":"43.94794,13.53968,43.94794,13.53968",
     "geom:latitude":13.53968,
     "geom:longitude":43.94794,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ad Dabbarah",
+    "gn:country_code":"YE",
+    "gn:dem":1190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949700,
+    "gn:latitude":13.53968,
+    "gn:longitude":43.94794,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"A\u1e11 \u1e10abb\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949700: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949700"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070269,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10abb\u0101rah",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

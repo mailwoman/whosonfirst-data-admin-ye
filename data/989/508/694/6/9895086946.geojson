@@ -9,6 +9,18 @@
     "geom:bbox":"44.03592,13.75382,44.03592,13.75382",
     "geom:latitude":13.75382,
     "geom:longitude":44.03592,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Akamat ash Shawb",
+    "gn:country_code":"YE",
+    "gn:dem":1522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138419,
+    "gn:latitude":13.75382,
+    "gn:longitude":44.03592,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Akamat ash Shawb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138419: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138419"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat ash Shawb",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

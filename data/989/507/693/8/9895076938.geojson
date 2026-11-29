@@ -9,6 +9,18 @@
     "geom:bbox":"43.38794,15.97372,43.38794,15.97372",
     "geom:latitude":15.97372,
     "geom:longitude":43.38794,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ad Dimnah wa al Karif",
+    "gn:country_code":"YE",
+    "gn:dem":598,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027955,
+    "gn:latitude":15.97372,
+    "gn:longitude":43.38794,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Ad Dimnah wa al Kar\u012bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027955: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027955"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076938,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Dimnah wa al Kar\u012bf",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

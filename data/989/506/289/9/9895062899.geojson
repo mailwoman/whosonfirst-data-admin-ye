@@ -9,6 +9,18 @@
     "geom:bbox":"43.75939,14.43418,43.75939,14.43418",
     "geom:latitude":14.43418,
     "geom:longitude":43.75939,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Masbahi",
+    "gn:country_code":"YE",
+    "gn:dem":1025,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11882615,
+    "gn:latitude":14.43418,
+    "gn:longitude":43.75939,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Ma\u015fba\u1e29\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882615: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882615"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062899,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u015fba\u1e29\u012b",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

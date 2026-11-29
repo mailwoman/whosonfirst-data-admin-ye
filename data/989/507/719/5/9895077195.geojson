@@ -9,6 +9,18 @@
     "geom:bbox":"43.41089,15.56485,43.41089,15.56485",
     "geom:latitude":15.56485,
     "geom:longitude":43.41089,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bani Hajar",
+    "gn:country_code":"YE",
+    "gn:dem":448,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028320,
+    "gn:latitude":15.56485,
+    "gn:longitude":43.41089,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ban\u012b H\u0101jar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028320: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028320"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077195,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b H\u0101jar",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

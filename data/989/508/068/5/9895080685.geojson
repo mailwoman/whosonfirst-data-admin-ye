@@ -9,6 +9,18 @@
     "geom:bbox":"43.77555,14.71163,43.77555,14.71163",
     "geom:latitude":14.71163,
     "geom:longitude":43.77555,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Mashbah",
+    "gn:country_code":"YE",
+    "gn:dem":2056,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052892,
+    "gn:latitude":14.71163,
+    "gn:longitude":43.77555,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mashbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052892: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052892"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080685,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mashbah",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

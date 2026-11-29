@@ -9,6 +9,19 @@
     "geom:bbox":"43.64766,15.59285,43.64766,15.59285",
     "geom:latitude":15.59285,
     "geom:longitude":43.64766,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1727",
+    "gn:asciiname":"Bayt Hasan",
+    "gn:country_code":"YE",
+    "gn:dem":2228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445346,
+    "gn:latitude":15.59285,
+    "gn:longitude":43.64766,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bayt \u1e28asan",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445346: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445346"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088722,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u1e28asan",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

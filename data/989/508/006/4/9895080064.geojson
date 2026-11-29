@@ -9,6 +9,18 @@
     "geom:bbox":"43.9141,14.53443,43.9141,14.53443",
     "geom:latitude":14.53443,
     "geom:longitude":43.9141,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Ghul",
+    "gn:country_code":"YE",
+    "gn:dem":1423,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052084,
+    "gn:latitude":14.53443,
+    "gn:longitude":43.9141,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Gh\u016bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052084: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052084"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080064,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Gh\u016bl",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

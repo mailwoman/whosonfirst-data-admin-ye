@@ -9,6 +9,18 @@
     "geom:bbox":"43.24395,15.88463,43.24395,15.88463",
     "geom:latitude":15.88463,
     "geom:longitude":43.24395,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Qawz",
+    "gn:country_code":"YE",
+    "gn:dem":250,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029099,
+    "gn:latitude":15.88463,
+    "gn:longitude":43.24395,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Qawz",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029099: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029099"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077718,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qawz",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

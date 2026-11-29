@@ -9,6 +9,19 @@
     "geom:bbox":"44.74896,14.41858,44.74896,14.41858",
     "geom:latitude":14.41858,
     "geom:longitude":44.74896,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"1416",
+    "gn:asciiname":"Al Hammah",
+    "gn:country_code":"YE",
+    "gn:dem":2228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13441944,
+    "gn:latitude":14.41858,
+    "gn:longitude":44.74896,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28ammah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091918965 (Al A'rsh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13441944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13441944"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087306,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ammah",
     "wof:parent_id":1091918965,
     "wof:placetype":"locality",

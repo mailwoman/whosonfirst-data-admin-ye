@@ -9,6 +9,19 @@
     "geom:bbox":"43.61169,14.55825,43.61169,14.55825",
     "geom:latitude":14.55825,
     "geom:longitude":43.61169,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"3104",
+    "gn:asciiname":"Adh Dhari",
+    "gn:country_code":"YE",
+    "gn:dem":2541,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447587,
+    "gn:latitude":14.55825,
+    "gn:longitude":43.61169,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Adh Dh\u0101r\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447587"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089576,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Adh Dh\u0101r\u012b",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.82258,13.86284,43.82258,13.86284",
     "geom:latitude":13.86284,
     "geom:longitude":43.82258,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ruqad",
+    "gn:country_code":"YE",
+    "gn:dem":1024,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946790,
+    "gn:latitude":13.86284,
+    "gn:longitude":43.82258,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Ruq\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926691 (Shara'b As Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946790: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946790"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069397,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ruq\u0101d",
     "wof:parent_id":1091926691,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.1348,14.11987,44.1348,14.11987",
     "geom:latitude":14.11987,
     "geom:longitude":44.1348,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Mishqar",
+    "gn:country_code":"YE",
+    "gn:dem":1692,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912401,
+    "gn:latitude":14.11987,
+    "gn:longitude":44.1348,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Mishq\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912401"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067175,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mishq\u0101r",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

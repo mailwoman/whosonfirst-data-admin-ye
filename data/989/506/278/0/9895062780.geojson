@@ -9,6 +9,18 @@
     "geom:bbox":"43.83017,14.40303,43.83017,14.40303",
     "geom:latitude":14.40303,
     "geom:longitude":43.83017,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Mawdah",
+    "gn:country_code":"YE",
+    "gn:dem":1822,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882458,
+    "gn:latitude":14.40303,
+    "gn:longitude":43.83017,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Maw\u1e11ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882458"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062780,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Maw\u1e11ah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

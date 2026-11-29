@@ -9,6 +9,18 @@
     "geom:bbox":"44.14374,13.32316,44.14374,13.32316",
     "geom:latitude":13.32316,
     "geom:longitude":44.14374,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Saddah",
+    "gn:country_code":"YE",
+    "gn:dem":1841,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958507,
+    "gn:latitude":13.32316,
+    "gn:longitude":44.14374,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Saddah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926325 (Al Mawasit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958507: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958507"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071876,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Saddah",
     "wof:parent_id":1091926325,
     "wof:placetype":"locality",

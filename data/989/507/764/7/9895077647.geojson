@@ -9,6 +9,18 @@
     "geom:bbox":"43.42086,15.78236,43.42086,15.78236",
     "geom:latitude":15.78236,
     "geom:longitude":43.42086,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Dahir Hunwab as Sahifah",
+    "gn:country_code":"YE",
+    "gn:dem":509,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028990,
+    "gn:latitude":15.78236,
+    "gn:longitude":43.42086,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"D\u0101\u1e29ir \u1e28unw\u0101b a\u015f \u015e\u0101hifah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028990"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077647,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101\u1e29ir \u1e28unw\u0101b a\u015f \u015e\u0101hifah",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

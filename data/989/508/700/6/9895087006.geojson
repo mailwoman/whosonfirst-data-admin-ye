@@ -9,6 +9,19 @@
     "geom:bbox":"44.42722,14.02457,44.42722,14.02457",
     "geom:latitude":14.02457,
     "geom:longitude":44.42722,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1105",
+    "gn:asciiname":"As Salulah",
+    "gn:country_code":"YE",
+    "gn:dem":2132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406521,
+    "gn:latitude":14.02457,
+    "gn:longitude":44.42722,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"A\u015f \u015eal\u016blah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924511 (Ash Sha'ir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406521: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406521"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087006,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eal\u016blah",
     "wof:parent_id":1091924511,
     "wof:placetype":"locality",

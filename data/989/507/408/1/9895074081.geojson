@@ -9,6 +9,18 @@
     "geom:bbox":"43.70448,15.0141,43.70448,15.0141",
     "geom:latitude":15.0141,
     "geom:longitude":43.70448,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt al Majarayn",
+    "gn:country_code":"YE",
+    "gn:dem":1803,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968583,
+    "gn:latitude":15.0141,
+    "gn:longitude":43.70448,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Bayt al Maj\u0101rayn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968583"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074081,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Maj\u0101rayn",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

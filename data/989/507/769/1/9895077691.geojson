@@ -9,6 +9,18 @@
     "geom:bbox":"43.24173,15.73472,43.24173,15.73472",
     "geom:latitude":15.73472,
     "geom:longitude":43.24173,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Dayr al Haqq",
+    "gn:country_code":"YE",
+    "gn:dem":248,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029067,
+    "gn:latitude":15.73472,
+    "gn:longitude":43.24173,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Dayr al \u1e28aqq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029067: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029067"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077691,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dayr al \u1e28aqq",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

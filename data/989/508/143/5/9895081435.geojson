@@ -9,6 +9,18 @@
     "geom:bbox":"43.65151,14.52463,43.65151,14.52463",
     "geom:latitude":14.52463,
     "geom:longitude":43.65151,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Marzam",
+    "gn:country_code":"YE",
+    "gn:dem":1754,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064202,
+    "gn:latitude":14.52463,
+    "gn:longitude":43.65151,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Marzam",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064202: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064202"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081435,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Marzam",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

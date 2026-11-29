@@ -9,6 +9,18 @@
     "geom:bbox":"43.88432,14.11502,43.88432,14.11502",
     "geom:latitude":14.11502,
     "geom:longitude":43.88432,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"As Sabkhah",
+    "gn:country_code":"YE",
+    "gn:dem":1408,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11896605,
+    "gn:latitude":14.11502,
+    "gn:longitude":43.88432,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"As Sabkhah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896605: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896605"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065053,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sabkhah",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

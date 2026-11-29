@@ -9,6 +9,18 @@
     "geom:bbox":"43.80069,15.0131,43.80069,15.0131",
     "geom:latitude":15.0131,
     "geom:longitude":43.80069,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Kharashib",
+    "gn:country_code":"YE",
+    "gn:dem":1478,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102354,
+    "gn:latitude":15.0131,
+    "gn:longitude":43.80069,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Khar\u0101shib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102354: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102354"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085803,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Khar\u0101shib",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

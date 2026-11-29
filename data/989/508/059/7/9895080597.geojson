@@ -9,6 +9,18 @@
     "geom:bbox":"43.82511,14.53952,43.82511,14.53952",
     "geom:latitude":14.53952,
     "geom:longitude":43.82511,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ash Shajar",
+    "gn:country_code":"YE",
+    "gn:dem":1807,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052774,
+    "gn:latitude":14.53952,
+    "gn:longitude":43.82511,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ash Shajar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052774"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080597,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shajar",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

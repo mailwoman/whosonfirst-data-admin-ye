@@ -9,6 +9,18 @@
     "geom:bbox":"43.50976,14.21648,43.50976,14.21648",
     "geom:latitude":14.21648,
     "geom:longitude":43.50976,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Mahallat ad Dar",
+    "gn:country_code":"YE",
+    "gn:dem":590,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897082,
+    "gn:latitude":14.21648,
+    "gn:longitude":43.50976,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Ma\u1e29allat ad D\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919903 (Al Garrahi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897082"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065255,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29allat ad D\u0101r",
     "wof:parent_id":1091919903,
     "wof:placetype":"locality",

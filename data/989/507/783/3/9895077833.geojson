@@ -9,6 +9,18 @@
     "geom:bbox":"43.48378,15.70172,43.48378,15.70172",
     "geom:latitude":15.70172,
     "geom:longitude":43.48378,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt al Jarm",
+    "gn:country_code":"YE",
+    "gn:dem":973,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029251,
+    "gn:latitude":15.70172,
+    "gn:longitude":43.48378,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Bayt al Jarm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924297 (Wadhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029251: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029251"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077833,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Jarm",
     "wof:parent_id":1091924297,
     "wof:placetype":"locality",

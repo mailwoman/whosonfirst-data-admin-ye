@@ -9,6 +9,19 @@
     "geom:bbox":"44.25314,13.4049,44.25314,13.4049",
     "geom:latitude":13.4049,
     "geom:longitude":44.25314,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1513",
+    "gn:asciiname":"Al Mihraqah",
+    "gn:country_code":"YE",
+    "gn:dem":1110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443754,
+    "gn:latitude":13.4049,
+    "gn:longitude":44.25314,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Mi\u1e29r\u0101qah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443754"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088274,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mi\u1e29r\u0101qah",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

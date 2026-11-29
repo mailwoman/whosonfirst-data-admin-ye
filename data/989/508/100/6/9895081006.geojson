@@ -9,6 +9,18 @@
     "geom:bbox":"43.73553,14.63444,43.73553,14.63444",
     "geom:latitude":14.63444,
     "geom:longitude":43.73553,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Sabuhah",
+    "gn:country_code":"YE",
+    "gn:dem":1900,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063614,
+    "gn:latitude":14.63444,
+    "gn:longitude":43.73553,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u015eab\u016b\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063614: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063614"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081006,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u015eab\u016b\u1e29ah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

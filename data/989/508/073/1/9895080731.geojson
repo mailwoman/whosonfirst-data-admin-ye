@@ -9,6 +9,18 @@
     "geom:bbox":"43.81834,14.58854,43.81834,14.58854",
     "geom:latitude":14.58854,
     "geom:longitude":43.81834,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Qahs",
+    "gn:country_code":"YE",
+    "gn:dem":1361,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052949,
+    "gn:latitude":14.58854,
+    "gn:longitude":43.81834,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Qa\u1e29\u015f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052949: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052949"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080731,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qa\u1e29\u015f",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

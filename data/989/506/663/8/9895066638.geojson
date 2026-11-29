@@ -9,6 +9,18 @@
     "geom:bbox":"44.43546,14.06999,44.43546,14.06999",
     "geom:latitude":14.06999,
     "geom:longitude":44.43546,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi ar Rayyah",
+    "gn:country_code":"YE",
+    "gn:dem":2857,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901557,
+    "gn:latitude":14.06999,
+    "gn:longitude":44.43546,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Dh\u012b ar Rayyah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924467 (An Nadirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901557: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901557"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066638,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b ar Rayyah",
     "wof:parent_id":1091924467,
     "wof:placetype":"locality",

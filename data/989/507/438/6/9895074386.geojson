@@ -9,6 +9,18 @@
     "geom:bbox":"44.36546,15.4626,44.36546,15.4626",
     "geom:latitude":15.4626,
     "geom:longitude":44.36546,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Ahqariyah",
+    "gn:country_code":"YE",
+    "gn:dem":2327,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971212,
+    "gn:latitude":15.4626,
+    "gn:longitude":44.36546,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al A\u1e29qar\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925759 (Bani Hushaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971212: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971212"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074386,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al A\u1e29qar\u012byah",
     "wof:parent_id":1091925759,
     "wof:placetype":"locality",

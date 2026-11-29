@@ -9,6 +9,18 @@
     "geom:bbox":"44.20052,15.40223,44.20052,15.40223",
     "geom:latitude":15.40223,
     "geom:longitude":44.20052,
+    "gn:admin1_code":"26",
+    "gn:asciiname":"At Tilifizyun",
+    "gn:country_code":"YE",
+    "gn:dem":2239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12120001,
+    "gn:latitude":15.40223,
+    "gn:longitude":44.20052,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"At Tilifizy\u016bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921459 (Ath'thaorah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12120001: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12120001"
         }
     ],
     "mz:is_current":1,
@@ -63,7 +80,7 @@
         }
     ],
     "wof:id":9895086600,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"At Tilifizy\u016bn",
     "wof:parent_id":1091921459,
     "wof:placetype":"locality",

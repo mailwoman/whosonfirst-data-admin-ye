@@ -9,6 +9,18 @@
     "geom:bbox":"43.65546,14.56205,43.65546,14.56205",
     "geom:latitude":14.56205,
     "geom:longitude":43.65546,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Wazim",
+    "gn:country_code":"YE",
+    "gn:dem":2489,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064150,
+    "gn:latitude":14.56205,
+    "gn:longitude":43.65546,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Waz\u012bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064150"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081400,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Waz\u012bm",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

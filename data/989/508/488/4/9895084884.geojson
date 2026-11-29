@@ -9,6 +9,18 @@
     "geom:bbox":"44.01232,14.696,44.01232,14.696",
     "geom:latitude":14.696,
     "geom:longitude":44.01232,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt Salman",
+    "gn:country_code":"YE",
+    "gn:dem":1955,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099467,
+    "gn:latitude":14.696,
+    "gn:longitude":44.01232,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt Salm\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099467: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099467"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084884,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Salm\u0101n",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

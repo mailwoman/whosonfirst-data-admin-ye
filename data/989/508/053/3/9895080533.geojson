@@ -9,6 +9,18 @@
     "geom:bbox":"43.83042,14.51275,43.83042,14.51275",
     "geom:latitude":14.51275,
     "geom:longitude":43.83042,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Jabr Nasir",
+    "gn:country_code":"YE",
+    "gn:dem":1382,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052682,
+    "gn:latitude":14.51275,
+    "gn:longitude":43.83042,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Jabr N\u0101\u015fir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052682: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052682"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080533,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jabr N\u0101\u015fir",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

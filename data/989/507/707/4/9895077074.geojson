@@ -9,6 +9,18 @@
     "geom:bbox":"43.46316,15.98378,43.46316,15.98378",
     "geom:latitude":15.98378,
     "geom:longitude":43.46316,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bab al Mahr",
+    "gn:country_code":"YE",
+    "gn:dem":1785,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028146,
+    "gn:latitude":15.98378,
+    "gn:longitude":43.46316,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"B\u0101b al Mahr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923689 (Al Miftah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028146"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077074,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"B\u0101b al Mahr",
     "wof:parent_id":1091923689,
     "wof:placetype":"locality",

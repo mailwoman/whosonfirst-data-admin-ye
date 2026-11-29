@@ -9,6 +9,18 @@
     "geom:bbox":"44.42207,15.01453,44.42207,15.01453",
     "geom:latitude":15.01453,
     "geom:longitude":44.42207,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Mawwbirah",
+    "gn:country_code":"YE",
+    "gn:dem":2537,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971359,
+    "gn:latitude":15.01453,
+    "gn:longitude":44.42207,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Mawwbirah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925667 (Al Husn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971359: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971359"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074486,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mawwbirah",
     "wof:parent_id":1091925667,
     "wof:placetype":"locality",

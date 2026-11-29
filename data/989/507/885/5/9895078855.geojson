@@ -9,6 +9,18 @@
     "geom:bbox":"43.70466,15.6783,43.70466,15.6783",
     "geom:latitude":15.6783,
     "geom:longitude":43.70466,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt al Maghribah",
+    "gn:country_code":"YE",
+    "gn:dem":2208,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049797,
+    "gn:latitude":15.6783,
+    "gn:longitude":43.70466,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt al Maghribah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049797: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049797"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078855,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Maghribah",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

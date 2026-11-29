@@ -9,6 +9,18 @@
     "geom:bbox":"44.03708,13.84726,44.03708,13.84726",
     "geom:latitude":13.84726,
     "geom:longitude":44.03708,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi ash Sharih",
+    "gn:country_code":"YE",
+    "gn:dem":2061,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138195,
+    "gn:latitude":13.84726,
+    "gn:longitude":44.03708,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Dh\u012b ash Sh\u0101ri\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138195"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086797,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b ash Sh\u0101ri\u1e29",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

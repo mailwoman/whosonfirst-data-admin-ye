@@ -9,6 +9,18 @@
     "geom:bbox":"44.08448,13.1774,44.08448,13.1774",
     "geom:latitude":13.1774,
     "geom:longitude":44.08448,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"As Safa al Ahmar",
+    "gn:country_code":"YE",
+    "gn:dem":1555,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098867,
+    "gn:latitude":13.1774,
+    "gn:longitude":44.08448,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"A\u015f \u015eaf\u0101 al A\u1e29mar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098867"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084470,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eaf\u0101 al A\u1e29mar",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

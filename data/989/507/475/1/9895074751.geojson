@@ -9,6 +9,18 @@
     "geom:bbox":"43.6442,14.82333,43.6442,14.82333",
     "geom:latitude":14.82333,
     "geom:longitude":43.6442,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Lakamah",
+    "gn:country_code":"YE",
+    "gn:dem":801,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004806,
+    "gn:latitude":14.82333,
+    "gn:longitude":43.6442,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Lakamah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004806: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004806"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074751,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Lakamah",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

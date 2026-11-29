@@ -9,6 +9,18 @@
     "geom:bbox":"43.69751,13.85225,43.69751,13.85225",
     "geom:latitude":13.85225,
     "geom:longitude":43.69751,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Kamil",
+    "gn:country_code":"YE",
+    "gn:dem":564,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917037,
+    "gn:latitude":13.85225,
+    "gn:longitude":43.69751,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Kam\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917037"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068060,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kam\u012bl",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

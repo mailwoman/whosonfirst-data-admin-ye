@@ -9,6 +9,18 @@
     "geom:bbox":"43.6586,14.66592,43.6586,14.66592",
     "geom:latitude":14.66592,
     "geom:longitude":43.6586,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Jihar",
+    "gn:country_code":"YE",
+    "gn:dem":2450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063824,
+    "gn:latitude":14.66592,
+    "gn:longitude":43.6586,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Ji\u1e29\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063824"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081160,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ji\u1e29\u0101r",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

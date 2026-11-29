@@ -9,6 +9,18 @@
     "geom:bbox":"44.05642,14.73675,44.05642,14.73675",
     "geom:latitude":14.73675,
     "geom:longitude":44.05642,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bayt Dumah",
+    "gn:country_code":"YE",
+    "gn:dem":2341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100018,
+    "gn:latitude":14.73675,
+    "gn:longitude":44.05642,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Bayt D\u016bmah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100018"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085279,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt D\u016bmah",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

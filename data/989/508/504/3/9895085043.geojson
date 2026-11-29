@@ -9,6 +9,18 @@
     "geom:bbox":"44.24346,14.65478,44.24346,14.65478",
     "geom:latitude":14.65478,
     "geom:longitude":44.24346,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Harf ad Daraj",
+    "gn:country_code":"YE",
+    "gn:dem":1996,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099673,
+    "gn:latitude":14.65478,
+    "gn:longitude":44.24346,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28arf ad Daraj",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922231 (Al Manar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099673"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085043,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28arf ad Daraj",
     "wof:parent_id":1091922231,
     "wof:placetype":"locality",

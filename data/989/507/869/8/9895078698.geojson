@@ -9,6 +9,18 @@
     "geom:bbox":"43.64952,15.65315,43.64952,15.65315",
     "geom:latitude":15.65315,
     "geom:longitude":43.64952,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Khaymah",
+    "gn:country_code":"YE",
+    "gn:dem":1500,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049513,
+    "gn:latitude":15.65315,
+    "gn:longitude":43.64952,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Khaymah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049513: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049513"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078698,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khaymah",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

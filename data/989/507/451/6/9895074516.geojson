@@ -9,6 +9,18 @@
     "geom:bbox":"44.40964,15.38188,44.40964,15.38188",
     "geom:latitude":15.38188,
     "geom:longitude":44.40964,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Wadi",
+    "gn:country_code":"YE",
+    "gn:dem":2523,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971401,
+    "gn:latitude":15.38188,
+    "gn:longitude":44.40964,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al W\u0101d\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925719 (Attyal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971401"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074516,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al W\u0101d\u012b",
     "wof:parent_id":1091925719,
     "wof:placetype":"locality",

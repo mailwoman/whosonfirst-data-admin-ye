@@ -9,6 +9,18 @@
     "geom:bbox":"43.58899,15.82141,43.58899,15.82141",
     "geom:latitude":15.82141,
     "geom:longitude":43.58899,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Kawlat al Hammadi",
+    "gn:country_code":"YE",
+    "gn:dem":718,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049160,
+    "gn:latitude":15.82141,
+    "gn:longitude":43.58899,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Kawlat al \u1e28amm\u0101d\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049160"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078488,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kawlat al \u1e28amm\u0101d\u012b",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.81319,13.91676,43.81319,13.91676",
     "geom:latitude":13.91676,
     "geom:longitude":43.81319,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Tanuhah",
+    "gn:country_code":"YE",
+    "gn:dem":1268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917991,
+    "gn:latitude":13.91676,
+    "gn:longitude":43.81319,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"\u0162an\u016b\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917991: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917991"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068398,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0162an\u016b\u1e29ah",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

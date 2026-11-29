@@ -9,6 +9,18 @@
     "geom:bbox":"43.42512,15.70554,43.42512,15.70554",
     "geom:latitude":15.70554,
     "geom:longitude":43.42512,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Zahr al Khidr",
+    "gn:country_code":"YE",
+    "gn:dem":469,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028481,
+    "gn:latitude":15.70554,
+    "gn:longitude":43.42512,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Z\u0327ahr al Khidr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028481: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028481"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077288,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahr al Khidr",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

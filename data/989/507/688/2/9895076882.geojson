@@ -9,6 +9,18 @@
     "geom:bbox":"43.4903,15.68729,43.4903,15.68729",
     "geom:latitude":15.68729,
     "geom:longitude":43.4903,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Zahr at Turbah",
+    "gn:country_code":"YE",
+    "gn:dem":594,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027849,
+    "gn:latitude":15.68729,
+    "gn:longitude":43.4903,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Z\u0327ahr at Turbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027849: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027849"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076882,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahr at Turbah",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

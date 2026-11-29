@@ -9,6 +9,18 @@
     "geom:bbox":"44.29342,13.90099,44.29342,13.90099",
     "geom:latitude":13.90099,
     "geom:longitude":44.29342,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ad Duhur",
+    "gn:country_code":"YE",
+    "gn:dem":1749,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12067185,
+    "gn:latitude":13.90099,
+    "gn:longitude":44.29342,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"A\u1e11 \u1e10uh\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924621 (Ibb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12067185: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12067185"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082684,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10uh\u016br",
     "wof:parent_id":1091924621,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.75593,15.86003,43.75593,15.86003",
     "geom:latitude":15.86003,
     "geom:longitude":43.75593,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Darb al Qari",
+    "gn:country_code":"YE",
+    "gn:dem":1264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050327,
+    "gn:latitude":15.86003,
+    "gn:longitude":43.75593,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Darb al Q\u0101r\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921745 (As Sawd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050327: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050327"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079205,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Darb al Q\u0101r\u012b",
     "wof:parent_id":1091921745,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"43.26054,16.87113,43.26054,16.87113",
     "geom:latitude":16.87113,
     "geom:longitude":43.26054,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"2205",
+    "gn:asciiname":"Adh Dhari",
+    "gn:country_code":"YE",
+    "gn:dem":923,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13411008,
+    "gn:latitude":16.87113,
+    "gn:longitude":43.26054,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Adh Dh\u0101r\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925497 (Razih), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13411008: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13411008"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087145,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Adh Dh\u0101r\u012b",
     "wof:parent_id":1091925497,
     "wof:placetype":"locality",

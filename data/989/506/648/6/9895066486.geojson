@@ -9,6 +9,18 @@
     "geom:bbox":"44.39727,14.04122,44.39727,14.04122",
     "geom:latitude":14.04122,
     "geom:longitude":44.39727,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ashrah Hasan",
+    "gn:country_code":"YE",
+    "gn:dem":2010,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901321,
+    "gn:latitude":14.04122,
+    "gn:longitude":44.39727,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Ashr\u0101\u1e29 \u1e28asan",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924511 (Ash Sha'ir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901321"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066486,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ashr\u0101\u1e29 \u1e28asan",
     "wof:parent_id":1091924511,
     "wof:placetype":"locality",

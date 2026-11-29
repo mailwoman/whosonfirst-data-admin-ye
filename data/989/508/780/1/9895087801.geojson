@@ -9,6 +9,19 @@
     "geom:bbox":"43.86742,13.85676,43.86742,13.85676",
     "geom:latitude":13.85676,
     "geom:longitude":43.86742,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1117",
+    "gn:asciiname":"Al Qawz",
+    "gn:country_code":"YE",
+    "gn:dem":1473,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442874,
+    "gn:latitude":13.85676,
+    "gn:longitude":43.86742,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Qawz",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442874: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442874"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087801,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qawz",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

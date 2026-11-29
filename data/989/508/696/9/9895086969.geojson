@@ -9,6 +9,19 @@
     "geom:bbox":"43.45899,14.28763,43.45899,14.28763",
     "geom:latitude":14.28763,
     "geom:longitude":43.45899,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1824",
+    "gn:asciiname":"Ad Dimnah",
+    "gn:country_code":"YE",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406390,
+    "gn:latitude":14.28763,
+    "gn:longitude":43.45899,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Ad Dimnah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421174007 (Zabid), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406390: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406390"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895086969,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Dimnah",
     "wof:parent_id":421174007,
     "wof:placetype":"locality",

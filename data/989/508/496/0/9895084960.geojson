@@ -9,6 +9,18 @@
     "geom:bbox":"44.214,14.79732,44.214,14.79732",
     "geom:latitude":14.79732,
     "geom:longitude":44.214,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Sarhat",
+    "gn:country_code":"YE",
+    "gn:dem":2177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099566,
+    "gn:latitude":14.79732,
+    "gn:longitude":44.214,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"A\u015f \u015ear\u1e29\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099566: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099566"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084960,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015ear\u1e29\u0101t",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

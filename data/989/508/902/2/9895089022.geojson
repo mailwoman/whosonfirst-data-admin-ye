@@ -9,6 +9,19 @@
     "geom:bbox":"44.3291,13.95238,44.3291,13.95238",
     "geom:latitude":13.95238,
     "geom:longitude":44.3291,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1114",
+    "gn:asciiname":"Al Mishrah",
+    "gn:country_code":"YE",
+    "gn:dem":2026,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446297,
+    "gn:latitude":13.95238,
+    "gn:longitude":44.3291,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Mishr\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446297: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446297"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089022,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mishr\u0101\u1e29",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

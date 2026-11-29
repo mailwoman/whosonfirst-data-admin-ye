@@ -9,6 +9,19 @@
     "geom:bbox":"43.81906,15.15892,43.81906,15.15892",
     "geom:latitude":15.15892,
     "geom:longitude":43.81906,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2309",
+    "gn:asciiname":"Al Hajar",
+    "gn:country_code":"YE",
+    "gn:dem":1196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447340,
+    "gn:latitude":15.15892,
+    "gn:longitude":43.81906,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al \u1e28ajar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447340"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089443,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ajar",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

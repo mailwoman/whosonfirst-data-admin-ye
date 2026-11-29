@@ -9,7 +9,20 @@
     "geom:bbox":"45.04424,14.30601,45.04424,14.30601",
     "geom:latitude":14.30601,
     "geom:longitude":45.04424,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"1419",
+    "gn:asciiname":"Al Qawz",
+    "gn:country_code":"YE",
+    "gn:dem":1934,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8051992,
+    "gn:latitude":14.30601,
+    "gn:longitude":45.04424,
+    "gn:modification_date":"2016-06-22",
+    "gn:name":"Al Qawz",
     "gn:population":11,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919203 (Ash Sharyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8051992: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8051992"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895061065,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qawz",
     "wof:parent_id":1091919203,
     "wof:placetype":"locality",

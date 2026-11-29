@@ -9,6 +9,18 @@
     "geom:bbox":"43.90642,13.57761,43.90642,13.57761",
     "geom:latitude":13.57761,
     "geom:longitude":43.90642,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Mishrab",
+    "gn:country_code":"YE",
+    "gn:dem":1119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949226,
+    "gn:latitude":13.57761,
+    "gn:longitude":43.90642,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Al Mishr\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949226"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mishr\u0101b",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

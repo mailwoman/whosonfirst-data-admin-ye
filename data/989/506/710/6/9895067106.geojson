@@ -9,6 +9,18 @@
     "geom:bbox":"44.24252,14.09436,44.24252,14.09436",
     "geom:latitude":14.09436,
     "geom:longitude":44.24252,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi as Sari",
+    "gn:country_code":"YE",
+    "gn:dem":2020,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912284,
+    "gn:latitude":14.09436,
+    "gn:longitude":44.24252,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Dh\u012b as S\u0101r\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912284: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912284"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067106,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b as S\u0101r\u012b",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

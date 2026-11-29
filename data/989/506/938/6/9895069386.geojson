@@ -9,6 +9,18 @@
     "geom:bbox":"43.831,13.84403,43.831,13.84403",
     "geom:latitude":13.84403,
     "geom:longitude":43.831,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Maqrud al Gharbi",
+    "gn:country_code":"YE",
+    "gn:dem":1108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946772,
+    "gn:latitude":13.84403,
+    "gn:longitude":43.831,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Al Maqr\u016b\u1e11 al Gharb\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926691 (Shara'b As Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946772: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946772"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069386,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maqr\u016b\u1e11 al Gharb\u012b",
     "wof:parent_id":1091926691,
     "wof:placetype":"locality",

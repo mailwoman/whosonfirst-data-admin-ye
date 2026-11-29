@@ -9,6 +9,18 @@
     "geom:bbox":"44.27942,13.81968,44.27942,13.81968",
     "geom:latitude":13.81968,
     "geom:longitude":44.27942,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Habil",
+    "gn:country_code":"YE",
+    "gn:dem":2059,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12067018,
+    "gn:latitude":13.81968,
+    "gn:longitude":44.27942,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al \u1e28ab\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12067018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12067018"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082594,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ab\u012bl",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

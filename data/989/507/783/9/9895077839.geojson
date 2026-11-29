@@ -9,6 +9,18 @@
     "geom:bbox":"43.47363,15.71627,43.47363,15.71627",
     "geom:latitude":15.71627,
     "geom:longitude":43.47363,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ghamrat Bani Mufrih",
+    "gn:country_code":"YE",
+    "gn:dem":798,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029262,
+    "gn:latitude":15.71627,
+    "gn:longitude":43.47363,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ghamrat Ban\u012b Mufri\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924297 (Wadhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029262: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029262"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077839,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghamrat Ban\u012b Mufri\u1e29",
     "wof:parent_id":1091924297,
     "wof:placetype":"locality",

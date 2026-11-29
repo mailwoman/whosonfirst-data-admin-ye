@@ -9,6 +9,18 @@
     "geom:bbox":"44.22435,14.47713,44.22435,14.47713",
     "geom:latitude":14.47713,
     "geom:longitude":44.22435,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Qaryah as Sufla",
+    "gn:country_code":"YE",
+    "gn:dem":1792,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898402,
+    "gn:latitude":14.47713,
+    "gn:longitude":44.22435,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Qaryah as Sufl\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922249 (Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898402: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898402"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065779,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qaryah as Sufl\u00e1",
     "wof:parent_id":1091922249,
     "wof:placetype":"locality",

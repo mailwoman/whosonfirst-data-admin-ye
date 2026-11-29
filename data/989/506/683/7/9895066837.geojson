@@ -9,6 +9,18 @@
     "geom:bbox":"44.00904,14.16366,44.00904,14.16366",
     "geom:latitude":14.16366,
     "geom:longitude":44.00904,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Maramid",
+    "gn:country_code":"YE",
+    "gn:dem":1252,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911697,
+    "gn:latitude":14.16366,
+    "gn:longitude":44.00904,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Mar\u0101mid",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911697: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911697"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066837,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mar\u0101mid",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

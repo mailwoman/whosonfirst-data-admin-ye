@@ -9,6 +9,18 @@
     "geom:bbox":"43.36572,15.9724,43.36572,15.9724",
     "geom:latitude":15.9724,
     "geom:longitude":43.36572,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Habil al Mihraq",
+    "gn:country_code":"YE",
+    "gn:dem":429,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028532,
+    "gn:latitude":15.9724,
+    "gn:longitude":43.36572,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"\u1e28ab\u012bl al Mi\u1e29raq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923953 (Khayran Al Muharraq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028532: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028532"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077329,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ab\u012bl al Mi\u1e29raq",
     "wof:parent_id":1091923953,
     "wof:placetype":"locality",

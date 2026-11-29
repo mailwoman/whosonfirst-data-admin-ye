@@ -9,6 +9,18 @@
     "geom:bbox":"43.58855,14.29591,43.58855,14.29591",
     "geom:latitude":14.29591,
     "geom:longitude":43.58855,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Halj",
+    "gn:country_code":"YE",
+    "gn:dem":1041,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880644,
+    "gn:latitude":14.29591,
+    "gn:longitude":43.58855,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Halj",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880644: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880644"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062171,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Halj",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

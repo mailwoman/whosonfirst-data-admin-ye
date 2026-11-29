@@ -9,6 +9,18 @@
     "geom:bbox":"44.08279,14.55778,44.08279,14.55778",
     "geom:latitude":14.55778,
     "geom:longitude":44.08279,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hawr",
+    "gn:country_code":"YE",
+    "gn:dem":1581,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099695,
+    "gn:latitude":14.55778,
+    "gn:longitude":44.08279,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28awr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922403 (Maghirib Ans), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099695: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099695"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085061,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awr",
     "wof:parent_id":1091922403,
     "wof:placetype":"locality",

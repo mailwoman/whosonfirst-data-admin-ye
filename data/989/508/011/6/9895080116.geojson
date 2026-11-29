@@ -9,6 +9,18 @@
     "geom:bbox":"43.96745,14.54038,43.96745,14.54038",
     "geom:latitude":14.54038,
     "geom:longitude":43.96745,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Tighrab",
+    "gn:country_code":"YE",
+    "gn:dem":1850,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052153,
+    "gn:latitude":14.54038,
+    "gn:longitude":43.96745,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Tighr\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052153: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052153"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080116,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Tighr\u0101b",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

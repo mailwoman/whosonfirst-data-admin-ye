@@ -9,6 +9,18 @@
     "geom:bbox":"44.11336,14.46768,44.11336,14.46768",
     "geom:latitude":14.46768,
     "geom:longitude":44.11336,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Jabih",
+    "gn:country_code":"YE",
+    "gn:dem":1813,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898440,
+    "gn:latitude":14.46768,
+    "gn:longitude":44.11336,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"J\u0101bi\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922403 (Maghirib Ans), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898440"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065805,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"J\u0101bi\u1e29",
     "wof:parent_id":1091922403,
     "wof:placetype":"locality",

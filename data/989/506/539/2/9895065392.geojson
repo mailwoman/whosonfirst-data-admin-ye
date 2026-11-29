@@ -9,6 +9,18 @@
     "geom:bbox":"43.61595,14.24525,43.61595,14.24525",
     "geom:latitude":14.24525,
     "geom:longitude":43.61595,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Az Zahafi",
+    "gn:country_code":"YE",
+    "gn:dem":1073,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897270,
+    "gn:latitude":14.24525,
+    "gn:longitude":43.61595,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Az Za\u1e29\u0101f\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897270: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897270"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065392,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az Za\u1e29\u0101f\u012b",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

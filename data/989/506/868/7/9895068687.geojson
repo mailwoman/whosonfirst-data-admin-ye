@@ -9,6 +9,18 @@
     "geom:bbox":"43.93503,13.80377,43.93503,13.80377",
     "geom:latitude":13.80377,
     "geom:longitude":43.93503,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Basis",
+    "gn:country_code":"YE",
+    "gn:dem":1453,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918575,
+    "gn:latitude":13.80377,
+    "gn:longitude":43.93503,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Ba\u015f\u012b\u015f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918575"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068687,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ba\u015f\u012b\u015f",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

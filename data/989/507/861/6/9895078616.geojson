@@ -9,6 +9,18 @@
     "geom:bbox":"43.58579,15.61154,43.58579,15.61154",
     "geom:latitude":15.61154,
     "geom:longitude":43.58579,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Qulalah",
+    "gn:country_code":"YE",
+    "gn:dem":1554,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049384,
+    "gn:latitude":15.61154,
+    "gn:longitude":43.58579,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Qulalah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078616,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qulalah",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

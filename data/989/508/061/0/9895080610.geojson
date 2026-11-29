@@ -9,6 +9,18 @@
     "geom:bbox":"43.77388,14.54922,43.77388,14.54922",
     "geom:latitude":14.54922,
     "geom:longitude":43.77388,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Marazim",
+    "gn:country_code":"YE",
+    "gn:dem":1300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052790,
+    "gn:latitude":14.54922,
+    "gn:longitude":43.77388,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mar\u0101z\u012bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052790: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052790"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080610,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mar\u0101z\u012bm",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

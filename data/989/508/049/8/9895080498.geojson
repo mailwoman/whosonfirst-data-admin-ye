@@ -9,6 +9,18 @@
     "geom:bbox":"43.85746,14.6015,43.85746,14.6015",
     "geom:latitude":14.6015,
     "geom:longitude":43.85746,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Miqhayah",
+    "gn:country_code":"YE",
+    "gn:dem":1801,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052643,
+    "gn:latitude":14.6015,
+    "gn:longitude":43.85746,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Miqh\u0101yah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052643: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052643"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080498,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Miqh\u0101yah",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.70647,14.97039,43.70647,14.97039",
     "geom:latitude":14.97039,
     "geom:longitude":43.70647,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Arim",
+    "gn:country_code":"YE",
+    "gn:dem":1904,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005116,
+    "gn:latitude":14.97039,
+    "gn:longitude":43.70647,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Ar\u012bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005116: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005116"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074979,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ar\u012bm",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

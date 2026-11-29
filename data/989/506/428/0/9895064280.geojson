@@ -9,6 +9,18 @@
     "geom:bbox":"43.80802,14.19131,43.80802,14.19131",
     "geom:latitude":14.19131,
     "geom:longitude":43.80802,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hufrah",
+    "gn:country_code":"YE",
+    "gn:dem":822,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894706,
+    "gn:latitude":14.19131,
+    "gn:longitude":43.80802,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"\u1e28ufrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894706"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064280,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ufrah",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

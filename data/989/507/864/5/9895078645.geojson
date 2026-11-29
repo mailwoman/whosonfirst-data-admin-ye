@@ -9,6 +9,18 @@
     "geom:bbox":"43.61028,15.60235,43.61028,15.60235",
     "geom:latitude":15.60235,
     "geom:longitude":43.61028,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Manadir",
+    "gn:country_code":"YE",
+    "gn:dem":1473,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049433,
+    "gn:latitude":15.60235,
+    "gn:longitude":43.61028,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Man\u0101dir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049433"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078645,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Man\u0101dir",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

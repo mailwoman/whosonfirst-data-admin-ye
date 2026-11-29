@@ -9,6 +9,18 @@
     "geom:bbox":"43.55229,14.91667,43.55229,14.91667",
     "geom:latitude":14.91667,
     "geom:longitude":43.55229,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Hajf",
+    "gn:country_code":"YE",
+    "gn:dem":607,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004618,
+    "gn:latitude":14.91667,
+    "gn:longitude":43.55229,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al \u1e28ajf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920387 (Bura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004618"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074614,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ajf",
     "wof:parent_id":1091920387,
     "wof:placetype":"locality",

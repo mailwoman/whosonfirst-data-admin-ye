@@ -9,6 +9,19 @@
     "geom:bbox":"44.01966,14.46974,44.01966,14.46974",
     "geom:latitude":14.46974,
     "geom:longitude":44.01966,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2005",
+    "gn:asciiname":"Ad Daym",
+    "gn:country_code":"YE",
+    "gn:dem":1885,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442428,
+    "gn:latitude":14.46974,
+    "gn:longitude":44.01966,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ad Daym",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442428"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087558,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Daym",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

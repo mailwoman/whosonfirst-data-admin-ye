@@ -9,6 +9,18 @@
     "geom:bbox":"43.7641,14.52956,43.7641,14.52956",
     "geom:latitude":14.52956,
     "geom:longitude":43.7641,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Haqibah",
+    "gn:country_code":"YE",
+    "gn:dem":1601,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052797,
+    "gn:latitude":14.52956,
+    "gn:longitude":43.7641,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u1e28aq\u012bbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052797: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052797"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080615,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28aq\u012bbah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"44.20363,14.34039,44.20363,14.34039",
     "geom:latitude":14.34039,
     "geom:longitude":44.20363,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1102",
+    "gn:asciiname":"Al Hayfah",
+    "gn:country_code":"YE",
+    "gn:dem":2713,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13429475,
+    "gn:latitude":14.34039,
+    "gn:longitude":44.20363,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al \u1e28ayfah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924693 (Yarim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13429475: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13429475"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087243,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ayfah",
     "wof:parent_id":1091924693,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"44.36005,13.29553,44.36005,13.29553",
     "geom:latitude":13.29553,
     "geom:longitude":44.36005,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"2510",
+    "gn:asciiname":"Al Mawdim",
+    "gn:country_code":"YE",
+    "gn:dem":1806,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443767,
+    "gn:latitude":13.29553,
+    "gn:longitude":44.36005,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Mawdim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443767: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443767"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088283,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mawdim",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

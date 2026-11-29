@@ -9,6 +9,18 @@
     "geom:bbox":"44.00876,13.54837,44.00876,13.54837",
     "geom:latitude":13.54837,
     "geom:longitude":44.00876,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Buran",
+    "gn:country_code":"YE",
+    "gn:dem":1885,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12075054,
+    "gn:latitude":13.54837,
+    "gn:longitude":44.00876,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"B\u016br\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12075054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12075054"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083562,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"B\u016br\u0101n",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

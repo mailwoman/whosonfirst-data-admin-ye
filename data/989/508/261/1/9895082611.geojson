@@ -9,6 +9,18 @@
     "geom:bbox":"44.36211,13.99525,44.36211,13.99525",
     "geom:latitude":13.99525,
     "geom:longitude":44.36211,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Khalaq",
+    "gn:country_code":"YE",
+    "gn:dem":2184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12067054,
+    "gn:latitude":13.99525,
+    "gn:longitude":44.36211,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Khalaq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924511 (Ash Sha'ir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12067054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12067054"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082611,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khalaq",
     "wof:parent_id":1091924511,
     "wof:placetype":"locality",

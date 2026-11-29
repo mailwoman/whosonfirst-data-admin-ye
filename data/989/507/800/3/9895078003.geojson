@@ -9,6 +9,18 @@
     "geom:bbox":"43.15122,15.65773,43.15122,15.65773",
     "geom:latitude":15.65773,
     "geom:longitude":43.15122,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Mislam",
+    "gn:country_code":"YE",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029500,
+    "gn:latitude":15.65773,
+    "gn:longitude":43.15122,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Misl\u0101m",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920353 (Az Zuhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029500: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029500"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078003,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Misl\u0101m",
     "wof:parent_id":1091920353,
     "wof:placetype":"locality",

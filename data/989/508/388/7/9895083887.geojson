@@ -9,6 +9,18 @@
     "geom:bbox":"44.61129,13.8791,44.61129,13.8791",
     "geom:latitude":13.8791,
     "geom:longitude":44.61129,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Jurb al Misk",
+    "gn:country_code":"YE",
+    "gn:dem":1294,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097965,
+    "gn:latitude":13.8791,
+    "gn:longitude":44.61129,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Jurb al Misk",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083887,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jurb al Misk",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

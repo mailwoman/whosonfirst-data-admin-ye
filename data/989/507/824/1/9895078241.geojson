@@ -9,6 +9,18 @@
     "geom:bbox":"43.81262,15.92948,43.81262,15.92948",
     "geom:latitude":15.92948,
     "geom:longitude":43.81262,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Masakhin",
+    "gn:country_code":"YE",
+    "gn:dem":1988,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048792,
+    "gn:latitude":15.92948,
+    "gn:longitude":43.81262,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mas\u0101khin",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048792: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048792"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078241,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mas\u0101khin",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

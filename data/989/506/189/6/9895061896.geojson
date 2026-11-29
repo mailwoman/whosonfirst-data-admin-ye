@@ -9,6 +9,18 @@
     "geom:bbox":"43.61469,14.25621,43.61469,14.25621",
     "geom:latitude":14.25621,
     "geom:longitude":43.61469,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ar Rubayd as Safil",
+    "gn:country_code":"YE",
+    "gn:dem":1147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880247,
+    "gn:latitude":14.25621,
+    "gn:longitude":43.61469,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Ar Rubay\u1e11 as S\u0101fil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880247: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880247"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061896,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rubay\u1e11 as S\u0101fil",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

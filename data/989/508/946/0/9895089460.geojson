@@ -9,6 +9,19 @@
     "geom:bbox":"43.57041,14.68695,43.57041,14.68695",
     "geom:latitude":14.68695,
     "geom:longitude":43.57041,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"3102",
+    "gn:asciiname":"Al Mahall",
+    "gn:country_code":"YE",
+    "gn:dem":1437,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447448,
+    "gn:latitude":14.68695,
+    "gn:longitude":43.57041,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Ma\u1e29all",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447448: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447448"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089460,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29all",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

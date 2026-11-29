@@ -9,6 +9,18 @@
     "geom:bbox":"44.21694,14.48296,44.21694,14.48296",
     "geom:latitude":14.48296,
     "geom:longitude":44.21694,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Mirzam",
+    "gn:country_code":"YE",
+    "gn:dem":1735,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898411,
+    "gn:latitude":14.48296,
+    "gn:longitude":44.21694,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Mirz\u0101m",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922249 (Anss), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898411"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065785,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mirz\u0101m",
     "wof:parent_id":1091922249,
     "wof:placetype":"locality",

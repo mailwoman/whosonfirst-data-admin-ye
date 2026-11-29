@@ -9,6 +9,19 @@
     "geom:bbox":"43.86092,14.45046,43.86092,14.45046",
     "geom:latitude":14.45046,
     "geom:longitude":43.86092,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2005",
+    "gn:asciiname":"Al Bani",
+    "gn:country_code":"YE",
+    "gn:dem":1842,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442106,
+    "gn:latitude":14.45046,
+    "gn:longitude":43.86092,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al B\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442106: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442106"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087350,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al B\u0101n\u012b",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

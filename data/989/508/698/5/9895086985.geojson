@@ -9,6 +9,19 @@
     "geom:bbox":"44.00293,13.24796,44.00293,13.24796",
     "geom:latitude":13.24796,
     "geom:longitude":44.00293,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1515",
+    "gn:asciiname":"Duqm al Ghurab",
+    "gn:country_code":"YE",
+    "gn:dem":1186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406497,
+    "gn:latitude":13.24796,
+    "gn:longitude":44.00293,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Duqm al Ghur\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406497: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406497"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895086985,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Duqm al Ghur\u0101b",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.61565,14.5338,43.61565,14.5338",
     "geom:latitude":14.5338,
     "geom:longitude":43.61565,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Dhari al Markuz",
+    "gn:country_code":"YE",
+    "gn:dem":1547,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118965,
+    "gn:latitude":14.5338,
+    "gn:longitude":43.61565,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Dh\u0101r\u012b al Mark\u016bz",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086535,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u0101r\u012b al Mark\u016bz",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

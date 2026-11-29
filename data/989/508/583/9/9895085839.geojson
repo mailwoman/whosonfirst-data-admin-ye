@@ -9,6 +9,18 @@
     "geom:bbox":"43.89877,15.33299,43.89877,15.33299",
     "geom:latitude":15.33299,
     "geom:longitude":43.89877,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Qafa al Masalif",
+    "gn:country_code":"YE",
+    "gn:dem":2500,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102408,
+    "gn:latitude":15.33299,
+    "gn:longitude":43.89877,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Qaf\u0101 al Mas\u0101l\u012bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102408: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102408"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085839,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qaf\u0101 al Mas\u0101l\u012bf",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

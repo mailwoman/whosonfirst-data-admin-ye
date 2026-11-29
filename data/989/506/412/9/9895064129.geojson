@@ -9,6 +9,18 @@
     "geom:bbox":"43.91929,14.32855,43.91929,14.32855",
     "geom:latitude":14.32855,
     "geom:longitude":43.91929,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Usluf",
+    "gn:country_code":"YE",
+    "gn:dem":1452,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894329,
+    "gn:latitude":14.32855,
+    "gn:longitude":43.91929,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Usl\u016bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894329"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064129,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Usl\u016bf",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

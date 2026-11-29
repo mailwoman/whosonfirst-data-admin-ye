@@ -9,6 +9,18 @@
     "geom:bbox":"44.39332,13.69604,44.39332,13.69604",
     "geom:latitude":13.69604,
     "geom:longitude":44.39332,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Marjal al Asfal",
+    "gn:country_code":"YE",
+    "gn:dem":1372,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12081453,
+    "gn:latitude":13.69604,
+    "gn:longitude":44.39332,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Marjal al Asfal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12081453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12081453"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083596,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Marjal al Asfal",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

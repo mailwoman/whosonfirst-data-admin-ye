@@ -9,6 +9,18 @@
     "geom:bbox":"43.72573,15.96669,43.72573,15.96669",
     "geom:latitude":15.96669,
     "geom:longitude":43.72573,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Rasharish",
+    "gn:country_code":"YE",
+    "gn:dem":1568,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048886,
+    "gn:latitude":15.96669,
+    "gn:longitude":43.72573,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Rash\u0101rish",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048886: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048886"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078310,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Rash\u0101rish",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

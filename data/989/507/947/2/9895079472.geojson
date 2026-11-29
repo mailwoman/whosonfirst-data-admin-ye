@@ -9,6 +9,18 @@
     "geom:bbox":"43.64324,15.61089,43.64324,15.61089",
     "geom:latitude":15.61089,
     "geom:longitude":43.64324,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bayt Sadiq",
+    "gn:country_code":"YE",
+    "gn:dem":2353,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050773,
+    "gn:latitude":15.61089,
+    "gn:longitude":43.64324,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt \u015e\u0101diq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922059 (Maswar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050773: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050773"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079472,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u015e\u0101diq",
     "wof:parent_id":1091922059,
     "wof:placetype":"locality",

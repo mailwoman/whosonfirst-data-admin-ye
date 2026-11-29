@@ -9,6 +9,18 @@
     "geom:bbox":"43.53537,15.66183,43.53537,15.66183",
     "geom:latitude":15.66183,
     "geom:longitude":43.53537,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Husan",
+    "gn:country_code":"YE",
+    "gn:dem":845,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050200,
+    "gn:latitude":15.66183,
+    "gn:longitude":43.53537,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u1e28\u016b\u015f\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079120,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28\u016b\u015f\u0101n",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

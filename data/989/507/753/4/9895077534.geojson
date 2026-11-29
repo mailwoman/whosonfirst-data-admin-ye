@@ -9,6 +9,18 @@
     "geom:bbox":"43.32321,15.88108,43.32321,15.88108",
     "geom:latitude":15.88108,
     "geom:longitude":43.32321,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Jurafiyah",
+    "gn:country_code":"YE",
+    "gn:dem":496,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028820,
+    "gn:latitude":15.88108,
+    "gn:longitude":43.32321,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Jur\u0101f\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028820"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077534,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jur\u0101f\u012byah",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

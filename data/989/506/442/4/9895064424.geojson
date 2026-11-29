@@ -9,6 +9,18 @@
     "geom:bbox":"43.79866,14.12687,43.79866,14.12687",
     "geom:latitude":14.12687,
     "geom:longitude":43.79866,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hayjat Humud",
+    "gn:country_code":"YE",
+    "gn:dem":697,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894925,
+    "gn:latitude":14.12687,
+    "gn:longitude":43.79866,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Hayjat \u1e28um\u016bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894925: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894925"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064424,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Hayjat \u1e28um\u016bd",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

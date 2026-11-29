@@ -9,6 +9,18 @@
     "geom:bbox":"43.91465,14.42551,43.91465,14.42551",
     "geom:latitude":14.42551,
     "geom:longitude":43.91465,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Halhal",
+    "gn:country_code":"YE",
+    "gn:dem":1672,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884624,
+    "gn:latitude":14.42551,
+    "gn:longitude":43.91465,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al \u1e28al\u1e29al",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884624: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884624"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063660,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28al\u1e29al",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

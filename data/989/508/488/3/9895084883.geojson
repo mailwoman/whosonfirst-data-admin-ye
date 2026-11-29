@@ -9,6 +9,18 @@
     "geom:bbox":"44.01131,14.68082,44.01131,14.68082",
     "geom:latitude":14.68082,
     "geom:longitude":44.01131,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Mishrafah",
+    "gn:country_code":"YE",
+    "gn:dem":2224,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099466,
+    "gn:latitude":14.68082,
+    "gn:longitude":44.01131,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Mishr\u0101fah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099466: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099466"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084883,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mishr\u0101fah",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

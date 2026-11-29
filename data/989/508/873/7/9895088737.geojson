@@ -9,6 +9,19 @@
     "geom:bbox":"43.57544,15.64765,43.57544,15.64765",
     "geom:latitude":15.64765,
     "geom:longitude":43.57544,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1729",
+    "gn:asciiname":"Ash Sharqiyah",
+    "gn:country_code":"YE",
+    "gn:dem":1587,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445374,
+    "gn:latitude":15.64765,
+    "gn:longitude":43.57544,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ash Sharq\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445374: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445374"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088737,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharq\u012byah",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

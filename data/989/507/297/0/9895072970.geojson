@@ -9,6 +9,18 @@
     "geom:bbox":"44.31196,13.35336,44.31196,13.35336",
     "geom:latitude":13.35336,
     "geom:longitude":44.31196,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ash Shuruj",
+    "gn:country_code":"YE",
+    "gn:dem":1183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966398,
+    "gn:latitude":13.35336,
+    "gn:longitude":44.31196,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ash Shur\u016bj",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966398: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966398"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072970,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shur\u016bj",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

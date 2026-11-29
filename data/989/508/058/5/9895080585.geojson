@@ -9,6 +9,18 @@
     "geom:bbox":"43.84367,14.54017,43.84367,14.54017",
     "geom:latitude":14.54017,
     "geom:longitude":43.84367,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Bir",
+    "gn:country_code":"YE",
+    "gn:dem":1649,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052757,
+    "gn:latitude":14.54017,
+    "gn:longitude":43.84367,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al B\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052757: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052757"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080585,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al B\u012br",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

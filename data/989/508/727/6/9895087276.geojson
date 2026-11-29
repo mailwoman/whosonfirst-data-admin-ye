@@ -9,6 +9,19 @@
     "geom:bbox":"43.17295,15.13691,43.17295,15.13691",
     "geom:latitude":15.13691,
     "geom:longitude":43.17295,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1810",
+    "gn:asciiname":"At Turabiyah",
+    "gn:country_code":"YE",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13430767,
+    "gn:latitude":15.13691,
+    "gn:longitude":43.17295,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"At Tur\u0101b\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421183315 (Bajil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13430767: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13430767"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087276,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"At Tur\u0101b\u012byah",
     "wof:parent_id":421183315,
     "wof:placetype":"locality",

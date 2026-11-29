@@ -9,6 +9,18 @@
     "geom:bbox":"44.27164,13.82682,44.27164,13.82682",
     "geom:latitude":13.82682,
     "geom:longitude":44.27164,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hawl an Nays",
+    "gn:country_code":"YE",
+    "gn:dem":2265,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12067027,
+    "gn:latitude":13.82682,
+    "gn:longitude":44.27164,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u1e28awl an Nays",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12067027: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12067027"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082600,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awl an Nays",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

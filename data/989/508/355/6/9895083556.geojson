@@ -9,6 +9,18 @@
     "geom:bbox":"44.00951,13.56157,44.00951,13.56157",
     "geom:latitude":13.56157,
     "geom:longitude":44.00951,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Hasani",
+    "gn:country_code":"YE",
+    "gn:dem":1638,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12075045,
+    "gn:latitude":13.56157,
+    "gn:longitude":44.00951,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Al \u1e28a\u015f\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926623 (Sabir Al Mawadim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12075045: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12075045"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083556,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28a\u015f\u0101n\u012b",
     "wof:parent_id":1091926623,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.29974,14.17204,44.29974,14.17204",
     "geom:latitude":14.17204,
     "geom:longitude":44.29974,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Hisnah",
+    "gn:country_code":"YE",
+    "gn:dem":2768,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11900373,
+    "gn:latitude":14.17204,
+    "gn:longitude":44.29974,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al \u1e28i\u015fnah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924693 (Yarim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11900373: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11900373"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066270,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28i\u015fnah",
     "wof:parent_id":1091924693,
     "wof:placetype":"locality",

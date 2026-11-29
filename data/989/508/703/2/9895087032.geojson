@@ -9,6 +9,19 @@
     "geom:bbox":"43.21403,15.62081,43.21403,15.62081",
     "geom:latitude":15.62081,
     "geom:longitude":43.21403,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1801",
+    "gn:asciiname":"Al Hayjah",
+    "gn:country_code":"YE",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406564,
+    "gn:latitude":15.62081,
+    "gn:longitude":43.21403,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Al Hayjah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920353 (Az Zuhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406564"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087032,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Hayjah",
     "wof:parent_id":1091920353,
     "wof:placetype":"locality",

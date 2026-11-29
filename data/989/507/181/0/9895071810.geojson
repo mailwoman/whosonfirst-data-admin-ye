@@ -9,6 +9,18 @@
     "geom:bbox":"44.21808,13.34426,44.21808,13.34426",
     "geom:latitude":13.34426,
     "geom:longitude":44.21808,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ar Rahn al Asfal",
+    "gn:country_code":"YE",
+    "gn:dem":1634,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958401,
+    "gn:latitude":13.34426,
+    "gn:longitude":44.21808,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Ar Rahn al Asfal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926439 (As Silw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958401"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071810,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rahn al Asfal",
     "wof:parent_id":1091926439,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.86698,14.08752,43.86698,14.08752",
     "geom:latitude":14.08752,
     "geom:longitude":43.86698,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ath Thawarik",
+    "gn:country_code":"YE",
+    "gn:dem":1505,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11896611,
+    "gn:latitude":14.08752,
+    "gn:longitude":43.86698,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Ath Thaw\u0101rik",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896611: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896611"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065059,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ath Thaw\u0101rik",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

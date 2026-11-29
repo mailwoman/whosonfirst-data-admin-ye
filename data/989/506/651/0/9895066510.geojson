@@ -9,6 +9,18 @@
     "geom:bbox":"44.39481,14.01269,44.39481,14.01269",
     "geom:latitude":14.01269,
     "geom:longitude":44.39481,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Jabal ad Dar",
+    "gn:country_code":"YE",
+    "gn:dem":2212,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901360,
+    "gn:latitude":14.01269,
+    "gn:longitude":44.39481,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Jabal ad D\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924511 (Ash Sha'ir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901360: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901360"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066510,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jabal ad D\u0101r",
     "wof:parent_id":1091924511,
     "wof:placetype":"locality",

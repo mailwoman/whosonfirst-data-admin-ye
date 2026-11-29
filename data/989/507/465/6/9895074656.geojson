@@ -9,6 +9,18 @@
     "geom:bbox":"43.54305,14.90386,43.54305,14.90386",
     "geom:latitude":14.90386,
     "geom:longitude":43.54305,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"As Sahwah",
+    "gn:country_code":"YE",
+    "gn:dem":674,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004673,
+    "gn:latitude":14.90386,
+    "gn:longitude":43.54305,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"As Sahwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920387 (Bura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004673"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074656,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sahwah",
     "wof:parent_id":1091920387,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.67849,14.99381,43.67849,14.99381",
     "geom:latitude":14.99381,
     "geom:longitude":43.67849,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"As Sartahah",
+    "gn:country_code":"YE",
+    "gn:dem":1602,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005185,
+    "gn:latitude":14.99381,
+    "gn:longitude":43.67849,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"As Sar\u0163a\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005185: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005185"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075017,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sar\u0163a\u1e29ah",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

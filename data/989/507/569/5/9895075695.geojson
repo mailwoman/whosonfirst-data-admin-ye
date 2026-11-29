@@ -9,6 +9,18 @@
     "geom:bbox":"43.77658,14.32339,43.77658,14.32339",
     "geom:latitude":14.32339,
     "geom:longitude":43.77658,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ahwad",
+    "gn:country_code":"YE",
+    "gn:dem":1124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12007937,
+    "gn:latitude":14.32339,
+    "gn:longitude":43.77658,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"A\u1e29w\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12007937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12007937"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075695,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e29w\u0101d",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

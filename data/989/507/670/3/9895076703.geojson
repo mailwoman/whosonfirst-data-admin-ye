@@ -9,6 +9,18 @@
     "geom:bbox":"43.46684,15.8623,43.46684,15.8623",
     "geom:latitude":15.8623,
     "geom:longitude":43.46684,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt at Tawf",
+    "gn:country_code":"YE",
+    "gn:dem":1493,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027583,
+    "gn:latitude":15.8623,
+    "gn:longitude":43.46684,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Bayt a\u0163 \u0162awf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923719 (Ash Shahil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027583"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076703,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt a\u0163 \u0162awf",
     "wof:parent_id":1091923719,
     "wof:placetype":"locality",

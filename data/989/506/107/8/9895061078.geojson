@@ -9,6 +9,18 @@
     "geom:bbox":"44.97434,14.53679,44.97434,14.53679",
     "geom:latitude":14.53679,
     "geom:longitude":44.97434,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Al Mashnah",
+    "gn:country_code":"YE",
+    "gn:dem":1980,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872801,
+    "gn:latitude":14.53679,
+    "gn:longitude":44.97434,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Al Mashnah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919083 (Al Quraishyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872801"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061078,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mashnah",
     "wof:parent_id":1091919083,
     "wof:placetype":"locality",

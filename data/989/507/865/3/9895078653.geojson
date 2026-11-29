@@ -9,6 +9,18 @@
     "geom:bbox":"43.64318,15.59941,43.64318,15.59941",
     "geom:latitude":15.59941,
     "geom:longitude":43.64318,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bayt Hizam Nasir",
+    "gn:country_code":"YE",
+    "gn:dem":2050,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049446,
+    "gn:latitude":15.59941,
+    "gn:longitude":43.64318,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt \u1e28iz\u0101m N\u0101\u015fir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049446: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049446"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078653,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u1e28iz\u0101m N\u0101\u015fir",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"44.03897,13.21444,44.03897,13.21444",
     "geom:latitude":13.21444,
     "geom:longitude":44.03897,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1515",
+    "gn:asciiname":"Qahfat",
+    "gn:country_code":"YE",
+    "gn:dem":1392,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446990,
+    "gn:latitude":13.21444,
+    "gn:longitude":44.03897,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Qa\u1e29f\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446990: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446990"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089337,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qa\u1e29f\u0101t",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.13803,14.10225,44.13803,14.10225",
     "geom:latitude":14.10225,
     "geom:longitude":44.13803,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Haydan",
+    "gn:country_code":"YE",
+    "gn:dem":1546,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912421,
+    "gn:latitude":14.10225,
+    "gn:longitude":44.13803,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al \u1e28ayd\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912421"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067188,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ayd\u0101n",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

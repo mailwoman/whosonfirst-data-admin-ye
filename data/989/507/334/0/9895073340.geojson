@@ -9,6 +9,18 @@
     "geom:bbox":"44.43066,13.28166,44.43066,13.28166",
     "geom:latitude":13.28166,
     "geom:longitude":44.43066,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Huljum",
+    "gn:country_code":"YE",
+    "gn:dem":1275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967093,
+    "gn:latitude":13.28166,
+    "gn:longitude":44.43066,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al \u1e28ulj\u016bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967093: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967093"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073340,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ulj\u016bm",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

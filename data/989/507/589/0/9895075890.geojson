@@ -9,6 +9,18 @@
     "geom:bbox":"43.86571,14.37213,43.86571,14.37213",
     "geom:latitude":14.37213,
     "geom:longitude":43.86571,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ad Dayr",
+    "gn:country_code":"YE",
+    "gn:dem":1615,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008192,
+    "gn:latitude":14.37213,
+    "gn:longitude":43.86571,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ad Dayr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008192: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008192"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075890,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Dayr",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

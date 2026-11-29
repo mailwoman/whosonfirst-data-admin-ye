@@ -9,6 +9,18 @@
     "geom:bbox":"43.63928,14.70697,43.63928,14.70697",
     "geom:latitude":14.70697,
     "geom:longitude":43.63928,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Lahawis",
+    "gn:country_code":"YE",
+    "gn:dem":1648,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063838,
+    "gn:latitude":14.70697,
+    "gn:longitude":43.63928,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"La\u1e29\u0101wi\u015f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063838"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081168,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"La\u1e29\u0101wi\u015f",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

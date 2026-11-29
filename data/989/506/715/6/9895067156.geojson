@@ -9,6 +9,18 @@
     "geom:bbox":"44.23189,14.01882,44.23189,14.01882",
     "geom:latitude":14.01882,
     "geom:longitude":44.23189,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Arfad al Qamal",
+    "gn:country_code":"YE",
+    "gn:dem":2317,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912367,
+    "gn:latitude":14.01882,
+    "gn:longitude":44.23189,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Arf\u0101d al Qamal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924513 (Ba'dan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912367: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912367"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067156,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Arf\u0101d al Qamal",
     "wof:parent_id":1091924513,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"43.56115,15.54203,43.56115,15.54203",
     "geom:latitude":15.54203,
     "geom:longitude":43.56115,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"2709",
+    "gn:asciiname":"Bayt Mahawish",
+    "gn:country_code":"YE",
+    "gn:dem":1004,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425875,
+    "gn:latitude":15.54203,
+    "gn:longitude":43.56115,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Bayt Mah\u0101wish",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425875"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087222,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Mah\u0101wish",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

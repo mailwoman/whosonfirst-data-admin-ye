@@ -9,6 +9,18 @@
     "geom:bbox":"43.82054,13.89877,43.82054,13.89877",
     "geom:latitude":13.89877,
     "geom:longitude":43.82054,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dar al Hamrah",
+    "gn:country_code":"YE",
+    "gn:dem":1371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918010,
+    "gn:latitude":13.89877,
+    "gn:longitude":43.82054,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"D\u0101r al \u1e28amrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918010"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068409,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r al \u1e28amrah",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

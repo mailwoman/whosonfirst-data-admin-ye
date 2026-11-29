@@ -9,6 +9,18 @@
     "geom:bbox":"43.69665,14.46703,43.69665,14.46703",
     "geom:latitude":14.46703,
     "geom:longitude":43.69665,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Zahrat al Mihdad",
+    "gn:country_code":"YE",
+    "gn:dem":682,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880417,
+    "gn:latitude":14.46703,
+    "gn:longitude":43.69665,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Z\u0327ahrat al Mi\u1e29d\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880417: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880417"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062018,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahrat al Mi\u1e29d\u0101d",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

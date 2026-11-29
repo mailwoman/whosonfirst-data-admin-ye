@@ -9,6 +9,18 @@
     "geom:bbox":"44.01606,14.76654,44.01606,14.76654",
     "geom:latitude":14.76654,
     "geom:longitude":44.01606,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hayl Muharram",
+    "gn:country_code":"YE",
+    "gn:dem":2523,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099792,
+    "gn:latitude":14.76654,
+    "gn:longitude":44.01606,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"\u1e28ayl Mu\u1e29arram",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099792: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099792"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085125,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ayl Mu\u1e29arram",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

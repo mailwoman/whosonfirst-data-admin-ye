@@ -9,6 +9,18 @@
     "geom:bbox":"44.44407,13.79971,44.44407,13.79971",
     "geom:latitude":13.79971,
     "geom:longitude":44.44407,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"As Sunaysilat",
+    "gn:country_code":"YE",
+    "gn:dem":1389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12072139,
+    "gn:latitude":13.79971,
+    "gn:longitude":44.44407,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"As Sunaysil\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12072139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12072139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082699,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sunaysil\u0101t",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

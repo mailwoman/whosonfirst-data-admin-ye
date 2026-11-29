@@ -9,6 +9,18 @@
     "geom:bbox":"43.8847,14.59068,43.8847,14.59068",
     "geom:latitude":14.59068,
     "geom:longitude":43.8847,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Hawlas",
+    "gn:country_code":"YE",
+    "gn:dem":1361,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052609,
+    "gn:latitude":14.59068,
+    "gn:longitude":43.8847,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"\u1e28awlas",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052609"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080473,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awlas",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

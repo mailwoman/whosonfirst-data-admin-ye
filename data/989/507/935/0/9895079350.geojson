@@ -9,6 +9,18 @@
     "geom:bbox":"43.92265,15.99679,43.92265,15.99679",
     "geom:latitude":15.99679,
     "geom:longitude":43.92265,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Harat al Hablayn",
+    "gn:country_code":"YE",
+    "gn:dem":2344,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050565,
+    "gn:latitude":15.99679,
+    "gn:longitude":43.92265,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u1e28\u0101rat al \u1e28ablayn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921993 (Khamir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050565: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050565"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079350,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28\u0101rat al \u1e28ablayn",
     "wof:parent_id":1091921993,
     "wof:placetype":"locality",

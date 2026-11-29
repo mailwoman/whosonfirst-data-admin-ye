@@ -9,6 +9,18 @@
     "geom:bbox":"43.92401,15.19192,43.92401,15.19192",
     "geom:latitude":15.19192,
     "geom:longitude":43.92401,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Kawlah",
+    "gn:country_code":"YE",
+    "gn:dem":2185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12101970,
+    "gn:latitude":15.19192,
+    "gn:longitude":43.92401,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Kawlah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12101970: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12101970"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085549,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kawlah",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

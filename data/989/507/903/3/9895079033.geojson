@@ -9,6 +9,18 @@
     "geom:bbox":"43.53732,15.73177,43.53732,15.73177",
     "geom:latitude":15.73177,
     "geom:longitude":43.53732,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Burdah",
+    "gn:country_code":"YE",
+    "gn:dem":1043,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050067,
+    "gn:latitude":15.73177,
+    "gn:longitude":43.53732,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Burdah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050067: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050067"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079033,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Burdah",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

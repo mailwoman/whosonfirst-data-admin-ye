@@ -9,6 +9,18 @@
     "geom:bbox":"44.23295,14.12076,44.23295,14.12076",
     "geom:latitude":14.12076,
     "geom:longitude":44.23295,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Tanh as Sufla",
+    "gn:country_code":"YE",
+    "gn:dem":2120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912331,
+    "gn:latitude":14.12076,
+    "gn:longitude":44.23295,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"\u0162an\u1e29 as Sufl\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912331: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912331"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067136,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0162an\u1e29 as Sufl\u00e1",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

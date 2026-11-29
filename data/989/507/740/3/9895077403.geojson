@@ -9,6 +9,18 @@
     "geom:bbox":"43.3724,15.93559,43.3724,15.93559",
     "geom:latitude":15.93559,
     "geom:longitude":43.3724,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mahall Kawkaban",
+    "gn:country_code":"YE",
+    "gn:dem":551,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028640,
+    "gn:latitude":15.93559,
+    "gn:longitude":43.3724,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ma\u1e29all Kawkab\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924209 (Qafl Shamer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028640: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028640"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077403,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29all Kawkab\u0101n",
     "wof:parent_id":1091924209,
     "wof:placetype":"locality",

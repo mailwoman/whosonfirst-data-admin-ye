@@ -9,6 +9,18 @@
     "geom:bbox":"43.55506,15.01145,43.55506,15.01145",
     "geom:latitude":15.01145,
     "geom:longitude":43.55506,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Muhab",
+    "gn:country_code":"YE",
+    "gn:dem":519,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967955,
+    "gn:latitude":15.01145,
+    "gn:longitude":43.55506,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Muh\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919927 (Al Hajjaylah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967955: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967955"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073719,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Muh\u0101b",
     "wof:parent_id":1091919927,
     "wof:placetype":"locality",

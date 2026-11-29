@@ -9,6 +9,19 @@
     "geom:bbox":"45.27311,14.46451,45.27311,14.46451",
     "geom:latitude":14.46451,
     "geom:longitude":45.27311,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"1412",
+    "gn:asciiname":"Ar Rawdah",
+    "gn:country_code":"YE",
+    "gn:dem":2001,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13411608,
+    "gn:latitude":14.46451,
+    "gn:longitude":45.27311,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ar Raw\u1e11ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919509 (Radman Al Awad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13411608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13411608"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087163,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Raw\u1e11ah",
     "wof:parent_id":1091919509,
     "wof:placetype":"locality",

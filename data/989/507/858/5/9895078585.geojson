@@ -9,6 +9,18 @@
     "geom:bbox":"43.64581,15.55675,43.64581,15.55675",
     "geom:latitude":15.55675,
     "geom:longitude":43.64581,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt al Qanisi",
+    "gn:country_code":"YE",
+    "gn:dem":1209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049327,
+    "gn:latitude":15.55675,
+    "gn:longitude":43.64581,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt al Q\u0101ni\u015f\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049327: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049327"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078585,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Q\u0101ni\u015f\u012b",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

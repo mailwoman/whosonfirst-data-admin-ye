@@ -9,6 +9,18 @@
     "geom:bbox":"43.59048,15.62075,43.59048,15.62075",
     "geom:latitude":15.62075,
     "geom:longitude":43.59048,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Thaybah",
+    "gn:country_code":"YE",
+    "gn:dem":1956,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049412,
+    "gn:latitude":15.62075,
+    "gn:longitude":43.59048,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Thaybah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049412"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078634,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Thaybah",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.36351,13.33821,44.36351,13.33821",
     "geom:latitude":13.33821,
     "geom:longitude":44.36351,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Tawaniq",
+    "gn:country_code":"YE",
+    "gn:dem":1192,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966812,
+    "gn:latitude":13.33821,
+    "gn:longitude":44.36351,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Taw\u0101niq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966812: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966812"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073247,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Taw\u0101niq",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

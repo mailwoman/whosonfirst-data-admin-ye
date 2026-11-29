@@ -9,6 +9,18 @@
     "geom:bbox":"44.12221,14.78335,44.12221,14.78335",
     "geom:latitude":14.78335,
     "geom:longitude":44.12221,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Hamayim",
+    "gn:country_code":"YE",
+    "gn:dem":2269,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100107,
+    "gn:latitude":14.78335,
+    "gn:longitude":44.12221,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al \u1e28am\u0101yim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100107: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100107"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085337,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28am\u0101yim",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

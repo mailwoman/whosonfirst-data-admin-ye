@@ -9,6 +9,18 @@
     "geom:bbox":"43.56228,15.64284,43.56228,15.64284",
     "geom:latitude":15.64284,
     "geom:longitude":43.56228,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Hajarat as Sus",
+    "gn:country_code":"YE",
+    "gn:dem":1325,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050284,
+    "gn:latitude":15.64284,
+    "gn:longitude":43.56228,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u1e28ajarat a\u015f \u015e\u016b\u015f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050284: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050284"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079174,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ajarat a\u015f \u015e\u016b\u015f",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

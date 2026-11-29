@@ -9,6 +9,18 @@
     "geom:bbox":"43.81755,14.57267,43.81755,14.57267",
     "geom:latitude":14.57267,
     "geom:longitude":43.81755,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Majdamah",
+    "gn:country_code":"YE",
+    "gn:dem":1400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052612,
+    "gn:latitude":14.57267,
+    "gn:longitude":43.81755,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Majd\u0101mah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052612"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080475,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Majd\u0101mah",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.83788,14.64354,43.83788,14.64354",
     "geom:latitude":14.64354,
     "geom:longitude":43.83788,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ad Dahad",
+    "gn:country_code":"YE",
+    "gn:dem":1961,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052871,
+    "gn:latitude":14.64354,
+    "gn:longitude":43.83788,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ad Da\u1e29a\u1e11",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052871: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052871"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080669,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Da\u1e29a\u1e11",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

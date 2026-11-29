@@ -9,6 +9,18 @@
     "geom:bbox":"43.2333,15.89677,43.2333,15.89677",
     "geom:latitude":15.89677,
     "geom:longitude":43.2333,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Buhlus",
+    "gn:country_code":"YE",
+    "gn:dem":218,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029107,
+    "gn:latitude":15.89677,
+    "gn:longitude":43.2333,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Bu\u1e29lu\u015f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029107: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029107"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077725,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bu\u1e29lu\u015f",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

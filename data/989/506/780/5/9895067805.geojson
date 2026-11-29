@@ -9,6 +9,18 @@
     "geom:bbox":"43.4062,13.50845,43.4062,13.50845",
     "geom:latitude":13.50845,
     "geom:longitude":43.4062,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Hissi al Hafi",
+    "gn:country_code":"YE",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11915718,
+    "gn:latitude":13.50845,
+    "gn:longitude":43.4062,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"\u1e28iss\u012b al \u1e28\u0101f\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926373 (Al Mukha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915718: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915718"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067805,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28iss\u012b al \u1e28\u0101f\u012b",
     "wof:parent_id":1091926373,
     "wof:placetype":"locality",

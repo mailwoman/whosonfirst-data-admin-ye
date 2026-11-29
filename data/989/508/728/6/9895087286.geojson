@@ -9,6 +9,19 @@
     "geom:bbox":"43.22775,14.70589,43.22775,14.70589",
     "geom:latitude":14.70589,
     "geom:longitude":43.22775,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1815",
+    "gn:asciiname":"Al Farajiyah",
+    "gn:country_code":"YE",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13431104,
+    "gn:latitude":14.70589,
+    "gn:longitude":43.22775,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Far\u0101j\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920271 (As Sukhnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13431104: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13431104"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087286,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Far\u0101j\u012byah",
     "wof:parent_id":1091920271,
     "wof:placetype":"locality",

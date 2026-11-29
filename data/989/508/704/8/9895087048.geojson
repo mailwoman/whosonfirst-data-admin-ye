@@ -9,6 +9,19 @@
     "geom:bbox":"43.39774,16.20011,43.39774,16.20011",
     "geom:latitude":16.20011,
     "geom:longitude":43.39774,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1707",
+    "gn:asciiname":"Ad Darb",
+    "gn:country_code":"YE",
+    "gn:dem":457,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13409139,
+    "gn:latitude":16.20011,
+    "gn:longitude":43.39774,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ad Darb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924059 (Kushar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087048,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Darb",
     "wof:parent_id":1091924059,
     "wof:placetype":"locality",

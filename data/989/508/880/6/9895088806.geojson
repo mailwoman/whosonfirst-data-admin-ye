@@ -9,6 +9,19 @@
     "geom:bbox":"43.95409,14.72048,43.95409,14.72048",
     "geom:latitude":14.72048,
     "geom:longitude":43.95409,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2003",
+    "gn:asciiname":"Az Zahr",
+    "gn:country_code":"YE",
+    "gn:dem":2106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445637,
+    "gn:latitude":14.72048,
+    "gn:longitude":43.95409,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Az\u0327 Z\u0327ahr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445637: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445637"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088806,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327ahr",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

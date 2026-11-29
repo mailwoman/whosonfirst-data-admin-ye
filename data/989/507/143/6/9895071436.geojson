@@ -9,6 +9,18 @@
     "geom:bbox":"44.12736,13.46833,44.12736,13.46833",
     "geom:latitude":13.46833,
     "geom:longitude":44.12736,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Qashab",
+    "gn:country_code":"YE",
+    "gn:dem":1390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956612,
+    "gn:latitude":13.46833,
+    "gn:longitude":44.12736,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Qashab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956612"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071436,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qashab",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

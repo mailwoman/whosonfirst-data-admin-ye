@@ -9,6 +9,18 @@
     "geom:bbox":"43.71394,14.13575,43.71394,14.13575",
     "geom:latitude":14.13575,
     "geom:longitude":43.71394,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Milh",
+    "gn:country_code":"YE",
+    "gn:dem":777,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897139,
+    "gn:latitude":14.13575,
+    "gn:longitude":43.71394,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Mil\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065296,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mil\u1e29",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

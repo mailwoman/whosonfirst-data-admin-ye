@@ -9,6 +9,18 @@
     "geom:bbox":"44.80597,14.41353,44.80597,14.41353",
     "geom:latitude":14.41353,
     "geom:longitude":44.80597,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Al Ghawl",
+    "gn:country_code":"YE",
+    "gn:dem":2155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879071,
+    "gn:latitude":14.41353,
+    "gn:longitude":44.80597,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Ghawl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091918965 (Al A'rsh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879071"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061268,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ghawl",
     "wof:parent_id":1091918965,
     "wof:placetype":"locality",

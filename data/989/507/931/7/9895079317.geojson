@@ -9,6 +9,18 @@
     "geom:bbox":"43.91156,15.97,43.91156,15.97",
     "geom:latitude":15.97,
     "geom:longitude":43.91156,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Barayik",
+    "gn:country_code":"YE",
+    "gn:dem":2486,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050496,
+    "gn:latitude":15.97,
+    "gn:longitude":43.91156,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Bar\u0101yik",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921993 (Khamir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050496"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079317,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Bar\u0101yik",
     "wof:parent_id":1091921993,
     "wof:placetype":"locality",

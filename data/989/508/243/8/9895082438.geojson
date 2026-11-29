@@ -9,6 +9,18 @@
     "geom:bbox":"44.27297,13.9738,44.27297,13.9738",
     "geom:latitude":13.9738,
     "geom:longitude":44.27297,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Habil Dawm",
+    "gn:country_code":"YE",
+    "gn:dem":2545,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066769,
+    "gn:latitude":13.9738,
+    "gn:longitude":44.27297,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u1e28ab\u012bl Dawm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924513 (Ba'dan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066769"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082438,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ab\u012bl Dawm",
     "wof:parent_id":1091924513,
     "wof:placetype":"locality",

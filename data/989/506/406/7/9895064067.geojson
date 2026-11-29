@@ -9,6 +9,18 @@
     "geom:bbox":"43.9495,14.32564,43.9495,14.32564",
     "geom:latitude":14.32564,
     "geom:longitude":43.9495,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Huyayl",
+    "gn:country_code":"YE",
+    "gn:dem":1248,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894226,
+    "gn:latitude":14.32564,
+    "gn:longitude":43.9495,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al \u1e28uyayl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894226"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064067,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28uyayl",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

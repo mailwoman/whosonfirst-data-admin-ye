@@ -9,6 +9,18 @@
     "geom:bbox":"43.89906,13.55786,43.89906,13.55786",
     "geom:latitude":13.55786,
     "geom:longitude":43.89906,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Damah",
+    "gn:country_code":"YE",
+    "gn:dem":1224,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949377,
+    "gn:latitude":13.55786,
+    "gn:longitude":43.89906,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Damah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926555 (Jabal Habashy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949377: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949377"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070047,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Damah",
     "wof:parent_id":1091926555,
     "wof:placetype":"locality",

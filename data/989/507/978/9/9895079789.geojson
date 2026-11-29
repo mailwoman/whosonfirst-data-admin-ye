@@ -9,6 +9,18 @@
     "geom:bbox":"43.84826,14.92295,43.84826,14.92295",
     "geom:latitude":14.92295,
     "geom:longitude":43.84826,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"As Salwah",
+    "gn:country_code":"YE",
+    "gn:dem":1958,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051589,
+    "gn:latitude":14.92295,
+    "gn:longitude":43.84826,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"A\u015f \u015ealwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051589: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051589"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079789,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015ealwah",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

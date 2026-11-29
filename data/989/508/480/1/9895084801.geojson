@@ -9,6 +9,18 @@
     "geom:bbox":"44.09231,13.05927,44.09231,13.05927",
     "geom:latitude":13.05927,
     "geom:longitude":44.09231,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Zubayd",
+    "gn:country_code":"YE",
+    "gn:dem":588,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099330,
+    "gn:latitude":13.05927,
+    "gn:longitude":44.09231,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Zubayd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099330"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084801,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Zubayd",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

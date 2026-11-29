@@ -9,6 +9,18 @@
     "geom:bbox":"43.76555,13.86386,43.76555,13.86386",
     "geom:latitude":13.86386,
     "geom:longitude":43.76555,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Nawbiyah",
+    "gn:country_code":"YE",
+    "gn:dem":846,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946381,
+    "gn:latitude":13.86386,
+    "gn:longitude":43.76555,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Nawb\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926675 (Shara'b Ar Rawnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946381"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069133,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Nawb\u012byah",
     "wof:parent_id":1091926675,
     "wof:placetype":"locality",

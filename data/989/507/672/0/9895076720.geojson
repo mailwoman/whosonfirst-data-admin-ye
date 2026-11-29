@@ -9,6 +9,18 @@
     "geom:bbox":"43.41606,15.85421,43.41606,15.85421",
     "geom:latitude":15.85421,
     "geom:longitude":43.41606,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ar Rakb",
+    "gn:country_code":"YE",
+    "gn:dem":1622,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027612,
+    "gn:latitude":15.85421,
+    "gn:longitude":43.41606,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ar Rakb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923719 (Ash Shahil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027612"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076720,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rakb",
     "wof:parent_id":1091923719,
     "wof:placetype":"locality",

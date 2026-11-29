@@ -9,6 +9,18 @@
     "geom:bbox":"43.76837,15.97467,43.76837,15.97467",
     "geom:latitude":15.97467,
     "geom:longitude":43.76837,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Hujayrah",
+    "gn:country_code":"YE",
+    "gn:dem":1539,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048981,
+    "gn:latitude":15.97467,
+    "gn:longitude":43.76837,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Hujayrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048981"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078373,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Hujayrah",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

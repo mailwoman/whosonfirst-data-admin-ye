@@ -9,6 +9,18 @@
     "geom:bbox":"43.52843,14.14526,43.52843,14.14526",
     "geom:latitude":14.14526,
     "geom:longitude":43.52843,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Dar Bani ash Shami",
+    "gn:country_code":"YE",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897090,
+    "gn:latitude":14.14526,
+    "gn:longitude":43.52843,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"D\u0101r Ban\u012b ash Sh\u0101m\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897090: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897090"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065262,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r Ban\u012b ash Sh\u0101m\u012b",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

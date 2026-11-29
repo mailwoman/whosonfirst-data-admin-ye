@@ -9,6 +9,19 @@
     "geom:bbox":"44.02345,14.10208,44.02345,14.10208",
     "geom:latitude":14.10208,
     "geom:longitude":44.02345,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1109",
+    "gn:asciiname":"Az Zafir",
+    "gn:country_code":"YE",
+    "gn:dem":1701,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442737,
+    "gn:latitude":14.10208,
+    "gn:longitude":44.02345,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Az\u0327 Z\u0327af\u012br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442737"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087736,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327af\u012br",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

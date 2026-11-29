@@ -9,6 +9,18 @@
     "geom:bbox":"43.52474,14.31059,43.52474,14.31059",
     "geom:latitude":14.31059,
     "geom:longitude":43.52474,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Hakamiyah",
+    "gn:country_code":"YE",
+    "gn:dem":313,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880117,
+    "gn:latitude":14.31059,
+    "gn:longitude":43.52474,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al \u1e28ak\u0101m\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880117: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880117"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061802,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ak\u0101m\u012byah",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

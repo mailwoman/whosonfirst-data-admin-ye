@@ -9,6 +9,18 @@
     "geom:bbox":"43.64955,15.9531,43.64955,15.9531",
     "geom:latitude":15.9531,
     "geom:longitude":43.64955,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mahall al Mashquf",
+    "gn:country_code":"YE",
+    "gn:dem":930,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048731,
+    "gn:latitude":15.9531,
+    "gn:longitude":43.64955,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ma\u1e29all al Mashq\u016bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048731"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078199,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29all al Mashq\u016bf",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.60118,14.29603,43.60118,14.29603",
     "geom:latitude":14.29603,
     "geom:longitude":43.60118,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Matrah",
+    "gn:country_code":"YE",
+    "gn:dem":755,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11889284,
+    "gn:latitude":14.29603,
+    "gn:longitude":43.60118,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Ma\u0163ra\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11889284: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11889284"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063947,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u0163ra\u1e29",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

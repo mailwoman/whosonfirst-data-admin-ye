@@ -9,6 +9,18 @@
     "geom:bbox":"43.87841,14.90287,43.87841,14.90287",
     "geom:latitude":14.90287,
     "geom:longitude":43.87841,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Hablat",
+    "gn:country_code":"YE",
+    "gn:dem":1238,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051609,
+    "gn:latitude":14.90287,
+    "gn:longitude":43.87841,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al \u1e28abl\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051609"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079804,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28abl\u0101t",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

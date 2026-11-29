@@ -9,6 +9,18 @@
     "geom:bbox":"43.79841,14.76096,43.79841,14.76096",
     "geom:latitude":14.76096,
     "geom:longitude":43.79841,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Zawa al Gharf",
+    "gn:country_code":"YE",
+    "gn:dem":935,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051695,
+    "gn:latitude":14.76096,
+    "gn:longitude":43.79841,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Z\u0101w\u0101 al Gharf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051695: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051695"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079854,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0101w\u0101 al Gharf",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

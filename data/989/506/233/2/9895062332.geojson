@@ -9,6 +9,18 @@
     "geom:bbox":"43.8589,14.43768,43.8589,14.43768",
     "geom:latitude":14.43768,
     "geom:longitude":43.8589,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Barh as Safil",
+    "gn:country_code":"YE",
+    "gn:dem":1736,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11881831,
+    "gn:latitude":14.43768,
+    "gn:longitude":43.8589,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Bar\u1e29 as S\u0101fil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881831: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881831"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062332,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Bar\u1e29 as S\u0101fil",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

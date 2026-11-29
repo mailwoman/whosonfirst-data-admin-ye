@@ -9,6 +9,18 @@
     "geom:bbox":"43.76983,14.7127,43.76983,14.7127",
     "geom:latitude":14.7127,
     "geom:longitude":43.76983,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ghaniyah",
+    "gn:country_code":"YE",
+    "gn:dem":1927,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052893,
+    "gn:latitude":14.7127,
+    "gn:longitude":43.76983,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ghan\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080686,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghan\u012byah",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.81439,14.12295,43.81439,14.12295",
     "geom:latitude":14.12295,
     "geom:longitude":43.81439,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Shira Taftan",
+    "gn:country_code":"YE",
+    "gn:dem":740,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11896458,
+    "gn:latitude":14.12295,
+    "gn:longitude":43.81439,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Shir\u00e1 Taft\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896458"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064960,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Shir\u00e1 Taft\u0101n",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

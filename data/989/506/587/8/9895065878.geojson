@@ -9,6 +9,18 @@
     "geom:bbox":"44.09435,14.40563,44.09435,14.40563",
     "geom:latitude":14.40563,
     "geom:longitude":44.09435,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Kiwal Jarash",
+    "gn:country_code":"YE",
+    "gn:dem":1386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898547,
+    "gn:latitude":14.40563,
+    "gn:longitude":44.09435,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Kiw\u0101l Jar\u0101sh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922403 (Maghirib Ans), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898547: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898547"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065878,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kiw\u0101l Jar\u0101sh",
     "wof:parent_id":1091922403,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.67125,15.95317,43.67125,15.95317",
     "geom:latitude":15.95317,
     "geom:longitude":43.67125,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"As Sarbatayn",
+    "gn:country_code":"YE",
+    "gn:dem":868,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048711,
+    "gn:latitude":15.95317,
+    "gn:longitude":43.67125,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"As Sarbatayn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048711"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078184,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sarbatayn",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

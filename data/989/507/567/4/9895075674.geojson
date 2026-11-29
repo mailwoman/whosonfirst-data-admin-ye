@@ -9,6 +9,18 @@
     "geom:bbox":"43.85904,14.32802,43.85904,14.32802",
     "geom:latitude":14.32802,
     "geom:longitude":43.85904,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Mikhmas",
+    "gn:country_code":"YE",
+    "gn:dem":2125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12007907,
+    "gn:latitude":14.32802,
+    "gn:longitude":43.85904,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Mikhm\u0101s",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12007907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12007907"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075674,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Mikhm\u0101s",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

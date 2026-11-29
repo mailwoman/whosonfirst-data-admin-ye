@@ -9,6 +9,19 @@
     "geom:bbox":"44.76157,14.25456,44.76157,14.25456",
     "geom:latitude":14.25456,
     "geom:longitude":44.76157,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"1418",
+    "gn:asciiname":"Al Qasim",
+    "gn:country_code":"YE",
+    "gn:dem":2616,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13441948,
+    "gn:latitude":14.25456,
+    "gn:longitude":44.76157,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"\u0100l Q\u0101sim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919109 (Ar Ryashyyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13441948: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13441948"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087309,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0100l Q\u0101sim",
     "wof:parent_id":1091919109,
     "wof:placetype":"locality",

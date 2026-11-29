@@ -9,6 +9,18 @@
     "geom:bbox":"43.89164,13.72561,43.89164,13.72561",
     "geom:latitude":13.72561,
     "geom:longitude":43.89164,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Anana",
+    "gn:country_code":"YE",
+    "gn:dem":1134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949499,
+    "gn:latitude":13.72561,
+    "gn:longitude":43.89164,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Al An\u0101n\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926675 (Shara'b Ar Rawnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949499"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070129,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al An\u0101n\u00e1",
     "wof:parent_id":1091926675,
     "wof:placetype":"locality",

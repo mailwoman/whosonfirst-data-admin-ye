@@ -9,6 +9,18 @@
     "geom:bbox":"43.95987,14.51902,43.95987,14.51902",
     "geom:latitude":14.51902,
     "geom:longitude":43.95987,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Adlabi",
+    "gn:country_code":"YE",
+    "gn:dem":2004,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052184,
+    "gn:latitude":14.51902,
+    "gn:longitude":43.95987,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Adlab\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052184"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080141,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Adlab\u012b",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.82563,15.18844,43.82563,15.18844",
     "geom:latitude":15.18844,
     "geom:longitude":43.82563,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Ghabrah",
+    "gn:country_code":"YE",
+    "gn:dem":1266,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102042,
+    "gn:latitude":15.18844,
+    "gn:longitude":43.82563,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Ghabrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102042"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085598,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghabrah",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

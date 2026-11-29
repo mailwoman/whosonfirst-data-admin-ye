@@ -9,6 +9,18 @@
     "geom:bbox":"44.04906,13.65076,44.04906,13.65076",
     "geom:latitude":13.65076,
     "geom:longitude":44.04906,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Mudin",
+    "gn:country_code":"YE",
+    "gn:dem":1253,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12075069,
+    "gn:latitude":13.65076,
+    "gn:longitude":44.04906,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Al Mud\u012bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12075069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12075069"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083575,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mud\u012bn",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

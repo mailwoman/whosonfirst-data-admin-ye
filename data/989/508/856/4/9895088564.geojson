@@ -9,6 +9,19 @@
     "geom:bbox":"44.23192,14.1532,44.23192,14.1532",
     "geom:latitude":14.1532,
     "geom:longitude":44.23192,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1102",
+    "gn:asciiname":"Ash Sharaf",
+    "gn:country_code":"YE",
+    "gn:dem":1873,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13444808,
+    "gn:latitude":14.1532,
+    "gn:longitude":44.23192,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ash Sharaf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13444808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13444808"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088564,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharaf",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

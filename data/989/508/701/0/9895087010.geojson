@@ -9,6 +9,19 @@
     "geom:bbox":"44.14402,14.89095,44.14402,14.89095",
     "geom:latitude":14.89095,
     "geom:longitude":44.14402,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2011",
+    "gn:asciiname":"Al Harf",
+    "gn:country_code":"YE",
+    "gn:dem":1738,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406528,
+    "gn:latitude":14.89095,
+    "gn:longitude":44.14402,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Al \u1e28arf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406528"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087010,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28arf",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

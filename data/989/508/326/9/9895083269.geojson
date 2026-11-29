@@ -9,6 +9,18 @@
     "geom:bbox":"44.40503,13.73856,44.40503,13.73856",
     "geom:latitude":13.73856,
     "geom:longitude":44.40503,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Al Mimlah",
+    "gn:country_code":"YE",
+    "gn:dem":1499,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12073309,
+    "gn:latitude":13.73856,
+    "gn:longitude":44.40503,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Al Miml\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12073309: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12073309"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083269,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Miml\u0101\u1e29",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

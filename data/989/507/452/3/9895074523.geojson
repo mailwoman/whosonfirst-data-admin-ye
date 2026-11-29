@@ -9,6 +9,18 @@
     "geom:bbox":"44.46495,15.32644,44.46495,15.32644",
     "geom:latitude":15.32644,
     "geom:longitude":44.46495,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Bayt Sufan",
+    "gn:country_code":"YE",
+    "gn:dem":2625,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971410,
+    "gn:latitude":15.32644,
+    "gn:longitude":44.46495,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Bayt \u015e\u016bf\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925719 (Attyal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971410: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971410"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074523,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u015e\u016bf\u0101n",
     "wof:parent_id":1091925719,
     "wof:placetype":"locality",

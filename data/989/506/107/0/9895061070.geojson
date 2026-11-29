@@ -9,6 +9,19 @@
     "geom:bbox":"43.56897,15.59918,43.56897,15.59918",
     "geom:latitude":15.59918,
     "geom:longitude":43.56897,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1727",
+    "gn:asciiname":"Bayt Muhammad Hamid al Ghurbani",
+    "gn:country_code":"YE",
+    "gn:dem":1322,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":9980715,
+    "gn:latitude":15.59918,
+    "gn:longitude":43.56897,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Mu\u1e29ammad \u1e28am\u012bd al Ghurb\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 9980715: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9980715"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895061070,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Mu\u1e29ammad \u1e28am\u012bd al Ghurb\u0101n\u012b",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

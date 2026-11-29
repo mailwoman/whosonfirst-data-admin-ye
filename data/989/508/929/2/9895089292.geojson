@@ -9,6 +9,19 @@
     "geom:bbox":"43.95881,13.90312,43.95881,13.90312",
     "geom:latitude":13.90312,
     "geom:longitude":43.95881,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1111",
+    "gn:asciiname":"Al Atraf",
+    "gn:country_code":"YE",
+    "gn:dem":1387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446893,
+    "gn:latitude":13.90312,
+    "gn:longitude":43.95881,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al A\u0163r\u0101f",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089292,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al A\u0163r\u0101f",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

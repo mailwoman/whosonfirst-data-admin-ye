@@ -9,6 +9,18 @@
     "geom:bbox":"44.07428,14.74889,44.07428,14.74889",
     "geom:latitude":14.74889,
     "geom:longitude":44.07428,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ar Rujub",
+    "gn:country_code":"YE",
+    "gn:dem":2395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12100012,
+    "gn:latitude":14.74889,
+    "gn:longitude":44.07428,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Ar Ruj\u016bb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12100012: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12100012"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085275,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Ruj\u016bb",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

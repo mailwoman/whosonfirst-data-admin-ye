@@ -9,6 +9,18 @@
     "geom:bbox":"44.46229,14.6569,44.46229,14.6569",
     "geom:latitude":14.6569,
     "geom:longitude":44.46229,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ash Sharzah",
+    "gn:country_code":"YE",
+    "gn:dem":2350,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970290,
+    "gn:latitude":14.6569,
+    "gn:longitude":44.46229,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ash Sharzah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922199 (Al Hada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970290: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970290"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074196,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharzah",
     "wof:parent_id":1091922199,
     "wof:placetype":"locality",

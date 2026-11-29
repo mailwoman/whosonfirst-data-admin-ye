@@ -9,6 +9,19 @@
     "geom:bbox":"44.38917,16.75203,44.38917,16.75203",
     "geom:latitude":16.75203,
     "geom:longitude":44.38917,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"1611",
+    "gn:asciiname":"As Sirar",
+    "gn:country_code":"YE",
+    "gn:dem":2041,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13410200,
+    "gn:latitude":16.75203,
+    "gn:longitude":44.38917,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"As Sir\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920841 (Rajuzah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13410200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13410200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087114,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sir\u0101r",
     "wof:parent_id":1091920841,
     "wof:placetype":"locality",

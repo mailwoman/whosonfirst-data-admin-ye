@@ -9,6 +9,18 @@
     "geom:bbox":"43.51695,14.87161,43.51695,14.87161",
     "geom:latitude":14.87161,
     "geom:longitude":43.51695,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Fajr",
+    "gn:country_code":"YE",
+    "gn:dem":1306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004726,
+    "gn:latitude":14.87161,
+    "gn:longitude":43.51695,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Fajr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004726: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004726"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074697,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Fajr",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

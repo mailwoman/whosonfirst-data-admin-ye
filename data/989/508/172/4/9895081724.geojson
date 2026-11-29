@@ -9,6 +9,18 @@
     "geom:bbox":"43.74068,14.55612,43.74068,14.55612",
     "geom:latitude":14.55612,
     "geom:longitude":43.74068,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Ghar",
+    "gn:country_code":"YE",
+    "gn:dem":1269,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064576,
+    "gn:latitude":14.55612,
+    "gn:longitude":43.74068,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Gh\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064576: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064576"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081724,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Gh\u0101r",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

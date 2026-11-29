@@ -9,6 +9,18 @@
     "geom:bbox":"44.32203,13.99495,44.32203,13.99495",
     "geom:latitude":13.99495,
     "geom:longitude":44.32203,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Shawt al Faras",
+    "gn:country_code":"YE",
+    "gn:dem":2290,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12067149,
+    "gn:latitude":13.99495,
+    "gn:longitude":44.32203,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Shaw\u0163 al Faras",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924513 (Ba'dan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12067149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12067149"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082664,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Shaw\u0163 al Faras",
     "wof:parent_id":1091924513,
     "wof:placetype":"locality",

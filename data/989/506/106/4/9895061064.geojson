@@ -9,7 +9,20 @@
     "geom:bbox":"45.40161,14.15585,45.40161,14.15585",
     "geom:latitude":14.15585,
     "geom:longitude":45.40161,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"1407",
+    "gn:asciiname":"Al Hadbah",
+    "gn:country_code":"YE",
+    "gn:dem":2019,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8051802,
+    "gn:latitude":14.15585,
+    "gn:longitude":45.40161,
+    "gn:modification_date":"2016-06-22",
+    "gn:name":"Al Ha\u1e11bah",
     "gn:population":8,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919237 (At Taffah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8051802: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8051802"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895061064,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ha\u1e11bah",
     "wof:parent_id":1091919237,
     "wof:placetype":"locality",

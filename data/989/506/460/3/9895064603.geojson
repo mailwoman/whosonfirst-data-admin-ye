@@ -9,6 +9,18 @@
     "geom:bbox":"43.91004,14.10316,43.91004,14.10316",
     "geom:latitude":14.10316,
     "geom:longitude":43.91004,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Zahrat Musafir",
+    "gn:country_code":"YE",
+    "gn:dem":1139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895877,
+    "gn:latitude":14.10316,
+    "gn:longitude":43.91004,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Z\u0327ahrat Mus\u0101fir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895877: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895877"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064603,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahrat Mus\u0101fir",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

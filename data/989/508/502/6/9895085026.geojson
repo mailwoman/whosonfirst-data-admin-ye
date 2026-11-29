@@ -9,6 +9,18 @@
     "geom:bbox":"44.16861,14.72242,44.16861,14.72242",
     "geom:latitude":14.72242,
     "geom:longitude":44.16861,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Wadi Adwaj",
+    "gn:country_code":"YE",
+    "gn:dem":2310,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099655,
+    "gn:latitude":14.72242,
+    "gn:longitude":44.16861,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"W\u0101d\u012b A\u1e11waj",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099655"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085026,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b A\u1e11waj",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

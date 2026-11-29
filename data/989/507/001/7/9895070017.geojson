@@ -9,6 +9,18 @@
     "geom:bbox":"43.92295,13.67946,43.92295,13.67946",
     "geom:latitude":13.67946,
     "geom:longitude":43.92295,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Qihfat al Jab",
+    "gn:country_code":"YE",
+    "gn:dem":1041,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11949326,
+    "gn:latitude":13.67946,
+    "gn:longitude":43.92295,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Qi\u1e29fat al J\u0101b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11949326: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11949326"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070017,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qi\u1e29fat al J\u0101b",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

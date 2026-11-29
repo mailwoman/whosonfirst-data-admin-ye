@@ -9,6 +9,20 @@
     "geom:bbox":"43.69612,14.98569,43.69612,14.98569",
     "geom:latitude":14.98569,
     "geom:longitude":43.69612,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2310",
+    "gn:asciiname":"Jabal Shogroff",
+    "gn:country_code":"YE",
+    "gn:dem":1820,
+    "gn:elevation":1815,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132056,
+    "gn:latitude":14.98569,
+    "gn:longitude":43.69612,
+    "gn:modification_date":"2024-11-17",
+    "gn:name":"Jabal Shogroff",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925811 (Manakhah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132056"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +74,7 @@
         }
     ],
     "wof:id":9895086965,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jabal Shogroff",
     "wof:parent_id":1091925811,
     "wof:placetype":"locality",

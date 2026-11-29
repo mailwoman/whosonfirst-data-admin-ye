@@ -9,6 +9,18 @@
     "geom:bbox":"43.64703,15.86061,43.64703,15.86061",
     "geom:latitude":15.86061,
     "geom:longitude":43.64703,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Khatu",
+    "gn:country_code":"YE",
+    "gn:dem":954,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048549,
+    "gn:latitude":15.86061,
+    "gn:longitude":43.64703,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Kha\u0163\u016b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923647 (Al Maghrabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048549"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078072,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kha\u0163\u016b",
     "wof:parent_id":1091923647,
     "wof:placetype":"locality",

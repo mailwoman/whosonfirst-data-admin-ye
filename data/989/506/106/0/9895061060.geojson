@@ -9,7 +9,20 @@
     "geom:bbox":"44.3287,16.5254,44.3287,16.5254",
     "geom:latitude":16.5254,
     "geom:longitude":44.3287,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"1612",
+    "gn:asciiname":"Al Hajil",
+    "gn:country_code":"YE",
+    "gn:dem":1357,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7795198,
+    "gn:latitude":16.5254,
+    "gn:longitude":44.3287,
+    "gn:modification_date":"2016-06-22",
+    "gn:name":"Al \u1e28ajil",
     "gn:population":13,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920811 (Kharab Al Marashi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7795198: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7795198"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895061060,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ajil",
     "wof:parent_id":1091920811,
     "wof:placetype":"locality",

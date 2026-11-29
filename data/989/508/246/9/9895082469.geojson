@@ -9,6 +9,18 @@
     "geom:bbox":"44.36017,13.80527,44.36017,13.80527",
     "geom:latitude":13.80527,
     "geom:longitude":44.36017,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Lafjah",
+    "gn:country_code":"YE",
+    "gn:dem":1551,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066816,
+    "gn:latitude":13.80527,
+    "gn:longitude":44.36017,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Lafjah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066816: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066816"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082469,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Lafjah",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

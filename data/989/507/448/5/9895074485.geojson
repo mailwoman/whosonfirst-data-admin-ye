@@ -9,6 +9,18 @@
     "geom:bbox":"44.40717,15.00991,44.40717,15.00991",
     "geom:latitude":15.00991,
     "geom:longitude":44.40717,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Jahiliyah",
+    "gn:country_code":"YE",
+    "gn:dem":2573,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971358,
+    "gn:latitude":15.00991,
+    "gn:longitude":44.40717,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al J\u0101hil\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925667 (Al Husn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971358: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971358"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074485,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al J\u0101hil\u012byah",
     "wof:parent_id":1091925667,
     "wof:placetype":"locality",

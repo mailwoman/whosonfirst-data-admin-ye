@@ -9,6 +9,18 @@
     "geom:bbox":"43.83912,14.99563,43.83912,14.99563",
     "geom:latitude":14.99563,
     "geom:longitude":43.83912,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Akamah",
+    "gn:country_code":"YE",
+    "gn:dem":1698,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051563,
+    "gn:latitude":14.99563,
+    "gn:longitude":43.83912,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Akamah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051563"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079773,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Akamah",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

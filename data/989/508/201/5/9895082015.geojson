@@ -9,6 +9,18 @@
     "geom:bbox":"44.13427,13.89811,44.13427,13.89811",
     "geom:latitude":13.89811,
     "geom:longitude":44.13427,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt ar Rawnah",
+    "gn:country_code":"YE",
+    "gn:dem":2448,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065689,
+    "gn:latitude":13.89811,
+    "gn:longitude":44.13427,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Bayt ar Rawnah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924651 (Jiblah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065689: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065689"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082015,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt ar Rawnah",
     "wof:parent_id":1091924651,
     "wof:placetype":"locality",

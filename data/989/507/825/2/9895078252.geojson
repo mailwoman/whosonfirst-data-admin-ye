@@ -9,6 +9,18 @@
     "geom:bbox":"43.79474,15.99164,43.79474,15.99164",
     "geom:latitude":15.99164,
     "geom:longitude":43.79474,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bayt al Qazqazi",
+    "gn:country_code":"YE",
+    "gn:dem":1215,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048806,
+    "gn:latitude":15.99164,
+    "gn:longitude":43.79474,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt al Qazqaz\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048806: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048806"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078252,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Qazqaz\u012b",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

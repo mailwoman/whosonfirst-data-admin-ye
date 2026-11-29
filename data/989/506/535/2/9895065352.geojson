@@ -9,6 +9,18 @@
     "geom:bbox":"43.71546,14.24383,43.71546,14.24383",
     "geom:latitude":14.24383,
     "geom:longitude":43.71546,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Jabal Majdarah",
+    "gn:country_code":"YE",
+    "gn:dem":848,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897220,
+    "gn:latitude":14.24383,
+    "gn:longitude":43.71546,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Jabal Majdarah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897220: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897220"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065352,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jabal Majdarah",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.60578,14.46262,43.60578,14.46262",
     "geom:latitude":14.46262,
     "geom:longitude":43.60578,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Qawhab",
+    "gn:country_code":"YE",
+    "gn:dem":804,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880767,
+    "gn:latitude":14.46262,
+    "gn:longitude":43.60578,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Qaw\u1e29ab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925305 (Al Jafariyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880767: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880767"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062264,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qaw\u1e29ab",
     "wof:parent_id":1091925305,
     "wof:placetype":"locality",

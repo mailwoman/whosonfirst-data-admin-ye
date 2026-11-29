@@ -9,6 +9,18 @@
     "geom:bbox":"43.6675,14.52346,43.6675,14.52346",
     "geom:latitude":14.52346,
     "geom:longitude":43.6675,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Madharun",
+    "gn:country_code":"YE",
+    "gn:dem":2080,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064261,
+    "gn:latitude":14.52346,
+    "gn:longitude":43.6675,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Madhar\u016bn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064261: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064261"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081483,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Madhar\u016bn",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

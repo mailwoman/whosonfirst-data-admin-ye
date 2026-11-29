@@ -9,6 +9,19 @@
     "geom:bbox":"43.85779,13.99419,43.85779,13.99419",
     "geom:latitude":13.99419,
     "geom:longitude":43.85779,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1110",
+    "gn:asciiname":"Al Mahall",
+    "gn:country_code":"YE",
+    "gn:dem":1004,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442819,
+    "gn:latitude":13.99419,
+    "gn:longitude":43.85779,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Ma\u1e29all",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442819: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442819"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087772,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29all",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

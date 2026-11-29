@@ -9,6 +9,18 @@
     "geom:bbox":"43.58083,13.91517,43.58083,13.91517",
     "geom:latitude":13.91517,
     "geom:longitude":43.58083,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Jarbah",
+    "gn:country_code":"YE",
+    "gn:dem":314,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917218,
+    "gn:latitude":13.91517,
+    "gn:longitude":43.58083,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Jarba\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920423 (Hays), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917218: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917218"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068192,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jarba\u1e29",
     "wof:parent_id":1091920423,
     "wof:placetype":"locality",

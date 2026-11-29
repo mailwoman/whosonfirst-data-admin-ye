@@ -9,6 +9,19 @@
     "geom:bbox":"43.24175,16.63828,43.24175,16.63828",
     "geom:latitude":16.63828,
     "geom:longitude":43.24175,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"2207",
+    "gn:asciiname":"Al Mudafin",
+    "gn:country_code":"YE",
+    "gn:dem":239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13412355,
+    "gn:latitude":16.63828,
+    "gn:longitude":43.24175,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al Mud\u0101fin",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925365 (Al Dhaher), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13412355: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13412355"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087182,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mud\u0101fin",
     "wof:parent_id":1091925365,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.7923,14.34578,43.7923,14.34578",
     "geom:latitude":14.34578,
     "geom:longitude":43.7923,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Sarur",
+    "gn:country_code":"YE",
+    "gn:dem":1456,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008017,
+    "gn:latitude":14.34578,
+    "gn:longitude":43.7923,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"S\u0101r\u016br",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008017: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008017"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075759,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"S\u0101r\u016br",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

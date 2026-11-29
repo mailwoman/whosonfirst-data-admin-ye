@@ -9,6 +9,18 @@
     "geom:bbox":"43.74566,15.60192,43.74566,15.60192",
     "geom:latitude":15.60192,
     "geom:longitude":43.74566,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Yafuz",
+    "gn:country_code":"YE",
+    "gn:dem":2949,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048893,
+    "gn:latitude":15.60192,
+    "gn:longitude":43.74566,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Yaf\u016bz",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922171 (Thula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078315,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Yaf\u016bz",
     "wof:parent_id":1091922171,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.54432,15.05427,43.54432,15.05427",
     "geom:latitude":15.05427,
     "geom:longitude":43.54432,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Ad Dahaw",
+    "gn:country_code":"YE",
+    "gn:dem":969,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968085,
+    "gn:latitude":15.05427,
+    "gn:longitude":43.54432,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ad Dah\u0101w",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925849 (Sa'fan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968085"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073778,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Dah\u0101w",
     "wof:parent_id":1091925849,
     "wof:placetype":"locality",

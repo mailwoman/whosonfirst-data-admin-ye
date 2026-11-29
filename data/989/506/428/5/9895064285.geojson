@@ -9,6 +9,18 @@
     "geom:bbox":"43.7975,14.20492,43.7975,14.20492",
     "geom:latitude":14.20492,
     "geom:longitude":43.7975,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Mihbarah",
+    "gn:country_code":"YE",
+    "gn:dem":844,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894712,
+    "gn:latitude":14.20492,
+    "gn:longitude":43.7975,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Mi\u1e29b\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894712"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064285,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mi\u1e29b\u0101rah",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

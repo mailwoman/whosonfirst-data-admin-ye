@@ -9,6 +9,18 @@
     "geom:bbox":"44.22036,14.14602,44.22036,14.14602",
     "geom:latitude":14.14602,
     "geom:longitude":44.22036,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Rafd al Muhibb",
+    "gn:country_code":"YE",
+    "gn:dem":1799,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12014577,
+    "gn:latitude":14.14602,
+    "gn:longitude":44.22036,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Rafd al Mu\u1e29ibb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12014577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12014577"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076328,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Rafd al Mu\u1e29ibb",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

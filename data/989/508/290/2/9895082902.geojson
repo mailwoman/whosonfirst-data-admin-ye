@@ -9,6 +9,18 @@
     "geom:bbox":"44.26148,13.52968,44.26148,13.52968",
     "geom:latitude":13.52968,
     "geom:longitude":44.26148,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Habil ad Diwan",
+    "gn:country_code":"YE",
+    "gn:dem":1046,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12072740,
+    "gn:latitude":13.52968,
+    "gn:longitude":44.26148,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"\u1e28ab\u012bl ad D\u012bw\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12072740: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12072740"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082902,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ab\u012bl ad D\u012bw\u0101n",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

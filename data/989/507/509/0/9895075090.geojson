@@ -9,6 +9,18 @@
     "geom:bbox":"44.07908,13.95299,44.07908,13.95299",
     "geom:latitude":13.95299,
     "geom:longitude":44.07908,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Naqil at Taj",
+    "gn:country_code":"YE",
+    "gn:dem":1601,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005847,
+    "gn:latitude":13.95299,
+    "gn:longitude":44.07908,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Naq\u012bl at T\u0101j",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924621 (Ibb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005847: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005847"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075090,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Naq\u012bl at T\u0101j",
     "wof:parent_id":1091924621,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.21718,13.3752,44.21718,13.3752",
     "geom:latitude":13.3752,
     "geom:longitude":44.21718,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Hayran",
+    "gn:country_code":"YE",
+    "gn:dem":1258,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956344,
+    "gn:latitude":13.3752,
+    "gn:longitude":44.21718,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"\u1e28ayr\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926439 (As Silw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956344"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071268,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ayr\u0101n",
     "wof:parent_id":1091926439,
     "wof:placetype":"locality",

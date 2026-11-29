@@ -9,6 +9,18 @@
     "geom:bbox":"44.21864,13.853,44.21864,13.853",
     "geom:latitude":13.853,
     "geom:longitude":44.21864,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Ajdal al Bajar",
+    "gn:country_code":"YE",
+    "gn:dem":2327,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066366,
+    "gn:latitude":13.853,
+    "gn:longitude":44.21864,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Ajd\u0101l al Bajar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924509 (As Sayyani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066366"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082315,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ajd\u0101l al Bajar",
     "wof:parent_id":1091924509,
     "wof:placetype":"locality",

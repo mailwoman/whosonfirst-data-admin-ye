@@ -9,6 +9,18 @@
     "geom:bbox":"44.43842,13.27909,44.43842,13.27909",
     "geom:latitude":13.27909,
     "geom:longitude":44.43842,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Hashash",
+    "gn:country_code":"YE",
+    "gn:dem":1340,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967151,
+    "gn:latitude":13.27909,
+    "gn:longitude":44.43842,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Hash\u0101sh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967151"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073375,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Hash\u0101sh",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

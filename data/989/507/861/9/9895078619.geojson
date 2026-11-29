@@ -9,6 +9,18 @@
     "geom:bbox":"43.58507,15.61381,43.58507,15.61381",
     "geom:latitude":15.61381,
     "geom:longitude":43.58507,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt al Qutayl",
+    "gn:country_code":"YE",
+    "gn:dem":1519,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049387,
+    "gn:latitude":15.61381,
+    "gn:longitude":43.58507,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt al Qu\u0163ayl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049387"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078619,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Qu\u0163ayl",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

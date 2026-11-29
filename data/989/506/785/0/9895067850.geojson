@@ -9,6 +9,18 @@
     "geom:bbox":"43.72759,13.92389,43.72759,13.92389",
     "geom:latitude":13.92389,
     "geom:longitude":43.72759,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Yirah",
+    "gn:country_code":"YE",
+    "gn:dem":818,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11916713,
+    "gn:latitude":13.92389,
+    "gn:longitude":43.72759,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Y\u012brah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11916713: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11916713"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067850,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Y\u012brah",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

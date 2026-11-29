@@ -9,6 +9,18 @@
     "geom:bbox":"43.90484,14.47077,43.90484,14.47077",
     "geom:latitude":14.47077,
     "geom:longitude":43.90484,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Kummah",
+    "gn:country_code":"YE",
+    "gn:dem":2444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884339,
+    "gn:latitude":14.47077,
+    "gn:longitude":43.90484,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Kummah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884339: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884339"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063448,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kummah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

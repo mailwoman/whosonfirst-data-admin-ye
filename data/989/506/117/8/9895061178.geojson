@@ -9,6 +9,18 @@
     "geom:bbox":"44.55299,14.90149,44.55299,14.90149",
     "geom:latitude":14.90149,
     "geom:longitude":44.55299,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Ar Ribat",
+    "gn:country_code":"YE",
+    "gn:dem":1953,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11872958,
+    "gn:latitude":14.90149,
+    "gn:longitude":44.55299,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Ar Rib\u0101\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922199 (Al Hada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872958"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061178,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ar Rib\u0101\u0163",
     "wof:parent_id":1091922199,
     "wof:placetype":"locality",

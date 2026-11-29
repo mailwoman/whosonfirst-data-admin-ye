@@ -9,6 +9,18 @@
     "geom:bbox":"43.42443,13.94506,43.42443,13.94506",
     "geom:latitude":13.94506,
     "geom:longitude":43.42443,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Karim",
+    "gn:country_code":"YE",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11915832,
+    "gn:latitude":13.94506,
+    "gn:longitude":43.42443,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Kar\u012bm",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920423 (Hays), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915832: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915832"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067833,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kar\u012bm",
     "wof:parent_id":1091920423,
     "wof:placetype":"locality",

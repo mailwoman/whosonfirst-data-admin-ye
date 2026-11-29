@@ -9,6 +9,18 @@
     "geom:bbox":"43.87069,14.32754,43.87069,14.32754",
     "geom:latitude":14.32754,
     "geom:longitude":43.87069,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Dhi Jabah",
+    "gn:country_code":"YE",
+    "gn:dem":2692,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008261,
+    "gn:latitude":14.32754,
+    "gn:longitude":43.87069,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Dh\u012b Jabah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008261: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008261"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075939,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b Jabah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

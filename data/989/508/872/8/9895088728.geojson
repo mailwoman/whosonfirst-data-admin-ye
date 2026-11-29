@@ -9,6 +9,19 @@
     "geom:bbox":"43.61713,15.60614,43.61713,15.60614",
     "geom:latitude":15.60614,
     "geom:longitude":43.61713,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1727",
+    "gn:asciiname":"Az Zaylah",
+    "gn:country_code":"YE",
+    "gn:dem":1378,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445357,
+    "gn:latitude":15.60614,
+    "gn:longitude":43.61713,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Az Zaylah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445357: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445357"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088728,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az Zaylah",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

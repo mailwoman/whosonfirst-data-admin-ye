@@ -9,6 +9,18 @@
     "geom:bbox":"43.39545,15.67446,43.39545,15.67446",
     "geom:latitude":15.67446,
     "geom:longitude":43.39545,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Maramid",
+    "gn:country_code":"YE",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027782,
+    "gn:latitude":15.67446,
+    "gn:longitude":43.39545,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Mar\u0101m\u012bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027782"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076831,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mar\u0101m\u012bd",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

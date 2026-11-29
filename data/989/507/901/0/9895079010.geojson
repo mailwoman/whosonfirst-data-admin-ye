@@ -9,6 +9,18 @@
     "geom:bbox":"43.60026,15.78192,43.60026,15.78192",
     "geom:latitude":15.78192,
     "geom:longitude":43.60026,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Sahl Salim",
+    "gn:country_code":"YE",
+    "gn:dem":1424,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050022,
+    "gn:latitude":15.78192,
+    "gn:longitude":43.60026,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Sahl S\u0101lim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050022"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079010,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sahl S\u0101lim",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

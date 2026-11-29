@@ -9,6 +9,19 @@
     "geom:bbox":"43.93911,13.87524,43.93911,13.87524",
     "geom:latitude":13.87524,
     "geom:longitude":43.93911,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1117",
+    "gn:asciiname":"Al Jarrar",
+    "gn:country_code":"YE",
+    "gn:dem":1841,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446822,
+    "gn:latitude":13.87524,
+    "gn:longitude":43.93911,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Jarr\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446822: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446822"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089241,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jarr\u0101r",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

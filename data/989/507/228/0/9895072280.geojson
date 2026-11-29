@@ -9,6 +9,18 @@
     "geom:bbox":"44.11722,13.25529,44.11722,13.25529",
     "geom:latitude":13.25529,
     "geom:longitude":44.11722,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Maqbarah",
+    "gn:country_code":"YE",
+    "gn:dem":1449,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11964753,
+    "gn:latitude":13.25529,
+    "gn:longitude":44.11722,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Maqbarah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926463 (Ash Shamayatayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11964753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11964753"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072280,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maqbarah",
     "wof:parent_id":1091926463,
     "wof:placetype":"locality",

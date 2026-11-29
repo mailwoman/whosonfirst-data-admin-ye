@@ -9,6 +9,18 @@
     "geom:bbox":"43.54792,13.52786,43.54792,13.52786",
     "geom:latitude":13.52786,
     "geom:longitude":43.54792,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"As Suraybah",
+    "gn:country_code":"YE",
+    "gn:dem":232,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11954395,
+    "gn:latitude":13.52786,
+    "gn:longitude":43.54792,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"As Suraybah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926707 (Mawza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11954395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11954395"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070644,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Suraybah",
     "wof:parent_id":1091926707,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"43.79629,14.53528,43.79629,14.53528",
     "geom:latitude":14.53528,
     "geom:longitude":43.79629,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"3106",
+    "gn:asciiname":"As Sahlah",
+    "gn:country_code":"YE",
+    "gn:dem":1017,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445745,
+    "gn:latitude":14.53528,
+    "gn:longitude":43.79629,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"As Sahlah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445745"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088895,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sahlah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

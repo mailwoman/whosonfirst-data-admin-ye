@@ -9,6 +9,18 @@
     "geom:bbox":"44.37725,13.35798,44.37725,13.35798",
     "geom:latitude":13.35798,
     "geom:longitude":44.37725,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Jubaynah",
+    "gn:country_code":"YE",
+    "gn:dem":957,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967292,
+    "gn:latitude":13.35798,
+    "gn:longitude":44.37725,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Jubaynah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967292"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073475,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jubaynah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

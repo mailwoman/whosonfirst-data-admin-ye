@@ -9,6 +9,18 @@
     "geom:bbox":"43.43892,15.99691,43.43892,15.99691",
     "geom:latitude":15.99691,
     "geom:longitude":43.43892,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt al Kawr",
+    "gn:country_code":"YE",
+    "gn:dem":1264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028776,
+    "gn:latitude":15.99691,
+    "gn:longitude":43.43892,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Bayt al Kawr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924033 (Kuhlan Ash Sharaf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028776: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028776"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077505,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Kawr",
     "wof:parent_id":1091924033,
     "wof:placetype":"locality",

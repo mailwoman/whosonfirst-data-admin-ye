@@ -9,6 +9,18 @@
     "geom:bbox":"44.00938,13.98739,44.00938,13.98739",
     "geom:latitude":13.98739,
     "geom:longitude":44.00938,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Hanamah",
+    "gn:country_code":"YE",
+    "gn:dem":1523,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006106,
+    "gn:latitude":13.98739,
+    "gn:longitude":44.00938,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"\u1e28anamah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006106: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006106"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075250,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28anamah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

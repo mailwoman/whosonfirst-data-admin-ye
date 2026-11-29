@@ -9,6 +9,18 @@
     "geom:bbox":"44.17629,13.27786,44.17629,13.27786",
     "geom:latitude":13.27786,
     "geom:longitude":44.17629,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Dar al Harf",
+    "gn:country_code":"YE",
+    "gn:dem":1766,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958731,
+    "gn:latitude":13.27786,
+    "gn:longitude":44.17629,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"D\u0101r al \u1e28arf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926325 (Al Mawasit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958731"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895072034,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"D\u0101r al \u1e28arf",
     "wof:parent_id":1091926325,
     "wof:placetype":"locality",

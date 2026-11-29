@@ -9,7 +9,20 @@
     "geom:bbox":"49.13601,15.59166,49.13601,15.59166",
     "geom:latitude":15.59166,
     "geom:longitude":49.13601,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1909",
+    "gn:asciiname":"CPF",
+    "gn:country_code":"YE",
+    "gn:dem":993,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12217890,
+    "gn:latitude":15.59166,
+    "gn:longitude":49.13601,
+    "gn:modification_date":"2021-07-27",
+    "gn:name":"CPF",
     "gn:population":6000,
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923127 (Sah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217890: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217890"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895086961,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"CPF",
     "wof:parent_id":1091923127,
     "wof:placetype":"locality",

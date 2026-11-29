@@ -9,6 +9,18 @@
     "geom:bbox":"44.18164,13.32455,44.18164,13.32455",
     "geom:latitude":13.32455,
     "geom:longitude":44.18164,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Masharifah",
+    "gn:country_code":"YE",
+    "gn:dem":1842,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11958289,
+    "gn:latitude":13.32455,
+    "gn:longitude":44.18164,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Mash\u0101rifah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926439 (As Silw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11958289: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11958289"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071735,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mash\u0101rifah",
     "wof:parent_id":1091926439,
     "wof:placetype":"locality",

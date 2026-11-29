@@ -9,6 +9,19 @@
     "geom:bbox":"44.21704,13.26854,44.21704,13.26854",
     "geom:latitude":13.26854,
     "geom:longitude":44.21704,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1517",
+    "gn:asciiname":"As Sarhah",
+    "gn:country_code":"YE",
+    "gn:dem":1122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443423,
+    "gn:latitude":13.26854,
+    "gn:longitude":44.21704,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"A\u015f \u015ear\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926543 (Hayfan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443423"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088088,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015ear\u1e29ah",
     "wof:parent_id":1091926543,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.96716,14.64574,43.96716,14.64574",
     "geom:latitude":14.64574,
     "geom:longitude":43.96716,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Majarayn",
+    "gn:country_code":"YE",
+    "gn:dem":1353,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051877,
+    "gn:latitude":14.64574,
+    "gn:longitude":43.96716,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Maj\u0101rayn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051877: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051877"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079920,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maj\u0101rayn",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

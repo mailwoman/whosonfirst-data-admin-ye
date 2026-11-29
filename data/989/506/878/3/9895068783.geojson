@@ -9,6 +9,18 @@
     "geom:bbox":"43.99397,13.83273,43.99397,13.83273",
     "geom:latitude":13.83273,
     "geom:longitude":43.99397,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Buyut al Adwar",
+    "gn:country_code":"YE",
+    "gn:dem":2067,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11918725,
+    "gn:latitude":13.83273,
+    "gn:longitude":43.99397,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Buy\u016bt al Adw\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11918725: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11918725"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068783,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Buy\u016bt al Adw\u0101r",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

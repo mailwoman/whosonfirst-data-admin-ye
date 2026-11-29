@@ -9,6 +9,18 @@
     "geom:bbox":"43.74499,15.99293,43.74499,15.99293",
     "geom:latitude":15.99293,
     "geom:longitude":43.74499,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bayt ar Rukn",
+    "gn:country_code":"YE",
+    "gn:dem":1077,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050669,
+    "gn:latitude":15.99293,
+    "gn:longitude":43.74499,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt ar Rukn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921861 (Habur Zulaymah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050669: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050669"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079407,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt ar Rukn",
     "wof:parent_id":1091921861,
     "wof:placetype":"locality",

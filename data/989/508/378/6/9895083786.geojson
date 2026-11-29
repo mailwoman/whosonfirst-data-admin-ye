@@ -9,6 +9,18 @@
     "geom:bbox":"44.60702,13.98364,44.60702,13.98364",
     "geom:latitude":13.98364,
     "geom:longitude":44.60702,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Dhi Badir",
+    "gn:country_code":"YE",
+    "gn:dem":2195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097816,
+    "gn:latitude":13.98364,
+    "gn:longitude":44.60702,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Dh\u012b B\u0101dir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097816: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097816"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083786,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b B\u0101dir",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

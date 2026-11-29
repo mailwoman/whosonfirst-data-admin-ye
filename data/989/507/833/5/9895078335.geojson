@@ -9,6 +9,18 @@
     "geom:bbox":"43.78595,15.65223,43.78595,15.65223",
     "geom:latitude":15.65223,
     "geom:longitude":43.78595,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Bayt Huzamah",
+    "gn:country_code":"YE",
+    "gn:dem":3172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12048917,
+    "gn:latitude":15.65223,
+    "gn:longitude":43.78595,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Huz\u0101mah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922171 (Thula), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12048917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12048917"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078335,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Huz\u0101mah",
     "wof:parent_id":1091922171,
     "wof:placetype":"locality",

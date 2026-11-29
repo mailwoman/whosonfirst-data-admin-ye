@@ -9,6 +9,18 @@
     "geom:bbox":"44.14585,13.45458,44.14585,13.45458",
     "geom:latitude":13.45458,
     "geom:longitude":44.14585,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Akamat al Mawz",
+    "gn:country_code":"YE",
+    "gn:dem":1346,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11956721,
+    "gn:latitude":13.45458,
+    "gn:longitude":44.14585,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Akamat al Mawz",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11956721: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11956721"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071504,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat al Mawz",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.47199,15.90929,43.47199,15.90929",
     "geom:latitude":15.90929,
     "geom:longitude":43.47199,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Warik",
+    "gn:country_code":"YE",
+    "gn:dem":1335,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028111,
+    "gn:latitude":15.90929,
+    "gn:longitude":43.47199,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al W\u0101rik",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028111"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077050,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al W\u0101rik",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

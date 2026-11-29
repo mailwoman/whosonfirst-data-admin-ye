@@ -9,6 +9,18 @@
     "geom:bbox":"44.13108,13.91079,44.13108,13.91079",
     "geom:latitude":13.91079,
     "geom:longitude":44.13108,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Juyubah",
+    "gn:country_code":"YE",
+    "gn:dem":2243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065749,
+    "gn:latitude":13.91079,
+    "gn:longitude":44.13108,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al Juy\u016bbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924651 (Jiblah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065749"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082042,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Juy\u016bbah",
     "wof:parent_id":1091924651,
     "wof:placetype":"locality",

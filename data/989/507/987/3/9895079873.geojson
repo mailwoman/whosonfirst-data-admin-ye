@@ -9,6 +9,18 @@
     "geom:bbox":"43.86528,14.93617,43.86528,14.93617",
     "geom:latitude":14.93617,
     "geom:longitude":43.86528,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Hawd Kafkaf",
+    "gn:country_code":"YE",
+    "gn:dem":1253,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051723,
+    "gn:latitude":14.93617,
+    "gn:longitude":43.86528,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u1e28awd Kafkaf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051723: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051723"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079873,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28awd Kafkaf",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

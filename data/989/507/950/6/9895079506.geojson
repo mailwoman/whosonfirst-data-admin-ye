@@ -9,6 +9,18 @@
     "geom:bbox":"43.88626,15.91207,43.88626,15.91207",
     "geom:latitude":15.91207,
     "geom:longitude":43.88626,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Marajil",
+    "gn:country_code":"YE",
+    "gn:dem":2377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050830,
+    "gn:latitude":15.91207,
+    "gn:longitude":43.88626,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mar\u0101jil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921953 (Iyal Surayh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050830: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050830"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079506,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mar\u0101jil",
     "wof:parent_id":1091921953,
     "wof:placetype":"locality",

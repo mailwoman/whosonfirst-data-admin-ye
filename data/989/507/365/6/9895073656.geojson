@@ -9,6 +9,18 @@
     "geom:bbox":"44.38462,13.21899,44.38462,13.21899",
     "geom:latitude":13.21899,
     "geom:longitude":44.38462,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Hujaylat",
+    "gn:country_code":"YE",
+    "gn:dem":780,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967604,
+    "gn:latitude":13.21899,
+    "gn:longitude":44.38462,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al \u1e28ujayl\u0101t",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967604: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967604"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073656,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ujayl\u0101t",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

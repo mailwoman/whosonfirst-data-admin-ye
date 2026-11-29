@@ -9,6 +9,19 @@
     "geom:bbox":"44.17353,14.75943,44.17353,14.75943",
     "geom:latitude":14.75943,
     "geom:longitude":44.17353,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2011",
+    "gn:asciiname":"Ad Dabyani",
+    "gn:country_code":"YE",
+    "gn:dem":2155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447103,
+    "gn:latitude":14.75943,
+    "gn:longitude":44.17353,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"A\u1e11 \u1e10aby\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447103: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447103"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895089398,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10aby\u0101n\u012b",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

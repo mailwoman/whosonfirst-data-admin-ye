@@ -9,6 +9,18 @@
     "geom:bbox":"43.43292,15.93034,43.43292,15.93034",
     "geom:latitude":15.93034,
     "geom:longitude":43.43292,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Jahili",
+    "gn:country_code":"YE",
+    "gn:dem":1582,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028058,
+    "gn:latitude":15.93034,
+    "gn:longitude":43.43292,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al J\u0101hil\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923675 (Al Mahabishah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077008,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al J\u0101hil\u012b",
     "wof:parent_id":1091923675,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.18588,15.22971,44.18588,15.22971",
     "geom:latitude":15.22971,
     "geom:longitude":44.18588,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Lulah",
+    "gn:country_code":"YE",
+    "gn:dem":2406,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971451,
+    "gn:latitude":15.22971,
+    "gn:longitude":44.18588,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"L\u016blah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925875 (Sanhan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971451: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971451"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074546,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"L\u016blah",
     "wof:parent_id":1091925875,
     "wof:placetype":"locality",

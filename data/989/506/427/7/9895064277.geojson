@@ -9,6 +9,18 @@
     "geom:bbox":"43.80815,14.22416,43.80815,14.22416",
     "geom:latitude":14.22416,
     "geom:longitude":43.80815,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Kart",
+    "gn:country_code":"YE",
+    "gn:dem":968,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894703,
+    "gn:latitude":14.22416,
+    "gn:longitude":43.80815,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Kart",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894703"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064277,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kart",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

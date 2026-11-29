@@ -9,6 +9,18 @@
     "geom:bbox":"43.28512,15.92358,43.28512,15.92358",
     "geom:latitude":15.92358,
     "geom:longitude":43.28512,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Habil al Burud",
+    "gn:country_code":"YE",
+    "gn:dem":339,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029122,
+    "gn:latitude":15.92358,
+    "gn:longitude":43.28512,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"\u1e28ab\u012bl al Bur\u016bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029122: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029122"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077740,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28ab\u012bl al Bur\u016bd",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

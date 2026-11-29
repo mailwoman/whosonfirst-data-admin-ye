@@ -9,6 +9,18 @@
     "geom:bbox":"44.82622,14.36057,44.82622,14.36057",
     "geom:latitude":14.36057,
     "geom:longitude":44.82622,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Al Harf",
+    "gn:country_code":"YE",
+    "gn:dem":2171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11879062,
+    "gn:latitude":14.36057,
+    "gn:longitude":44.82622,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al \u1e28arf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091918965 (Al A'rsh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11879062: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11879062"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061263,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28arf",
     "wof:parent_id":1091918965,
     "wof:placetype":"locality",

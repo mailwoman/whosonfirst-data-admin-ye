@@ -9,6 +9,18 @@
     "geom:bbox":"43.62777,15.67392,43.62777,15.67392",
     "geom:latitude":15.67392,
     "geom:longitude":43.62777,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Shamhan",
+    "gn:country_code":"YE",
+    "gn:dem":1415,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049601,
+    "gn:latitude":15.67392,
+    "gn:longitude":43.62777,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Shamh\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923885 (Hajjah City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049601"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078730,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Shamh\u0101n",
     "wof:parent_id":1091923885,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.49828,13.76609,44.49828,13.76609",
     "geom:latitude":13.76609,
     "geom:longitude":44.49828,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Dhi ash Shah",
+    "gn:country_code":"YE",
+    "gn:dem":2257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12072156,
+    "gn:latitude":13.76609,
+    "gn:longitude":44.49828,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Dh\u012b ash Sha\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12072156: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12072156"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082713,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b ash Sha\u1e29",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

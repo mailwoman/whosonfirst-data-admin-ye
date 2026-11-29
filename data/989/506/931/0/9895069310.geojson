@@ -9,6 +9,18 @@
     "geom:bbox":"43.82979,13.77371,43.82979,13.77371",
     "geom:latitude":13.77371,
     "geom:longitude":43.82979,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Hayjat az Zaribah",
+    "gn:country_code":"YE",
+    "gn:dem":1556,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946654,
+    "gn:latitude":13.77371,
+    "gn:longitude":43.82979,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Hayjat az\u0327 Z\u0327\u0101ribah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926675 (Shara'b Ar Rawnah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946654: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946654"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069310,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Hayjat az\u0327 Z\u0327\u0101ribah",
     "wof:parent_id":1091926675,
     "wof:placetype":"locality",

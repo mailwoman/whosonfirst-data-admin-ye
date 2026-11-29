@@ -9,6 +9,18 @@
     "geom:bbox":"44.07123,13.94665,44.07123,13.94665",
     "geom:latitude":13.94665,
     "geom:longitude":44.07123,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Qurbat al Hawd",
+    "gn:country_code":"YE",
+    "gn:dem":1783,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006002,
+    "gn:latitude":13.94665,
+    "gn:longitude":44.07123,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Qurbat al \u1e28aw\u1e11",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006002: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006002"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075193,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qurbat al \u1e28aw\u1e11",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

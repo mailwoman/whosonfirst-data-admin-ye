@@ -9,6 +9,18 @@
     "geom:bbox":"43.41545,15.54825,43.41545,15.54825",
     "geom:latitude":15.54825,
     "geom:longitude":43.41545,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Hawamir al Jubayriyah",
+    "gn:country_code":"YE",
+    "gn:dem":592,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028312,
+    "gn:latitude":15.54825,
+    "gn:longitude":43.41545,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"\u1e28aw\u0101mir al Jubayr\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028312"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077190,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28aw\u0101mir al Jubayr\u012byah",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

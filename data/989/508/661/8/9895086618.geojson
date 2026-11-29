@@ -9,6 +9,18 @@
     "geom:bbox":"44.1563,15.47769,44.1563,15.47769",
     "geom:latitude":15.47769,
     "geom:longitude":44.1563,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Hammah Maqlab al Qummamah",
+    "gn:country_code":"YE",
+    "gn:dem":2238,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12120372,
+    "gn:latitude":15.47769,
+    "gn:longitude":44.1563,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Al \u1e28ammah Maqlab al Qumm\u0101mah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925797 (Hamdan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12120372: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12120372"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086618,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28ammah Maqlab al Qumm\u0101mah",
     "wof:parent_id":1091925797,
     "wof:placetype":"locality",

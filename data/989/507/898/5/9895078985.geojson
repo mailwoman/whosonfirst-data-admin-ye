@@ -9,6 +9,18 @@
     "geom:bbox":"43.59201,15.76812,43.59201,15.76812",
     "geom:latitude":15.76812,
     "geom:longitude":43.59201,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Nassar",
+    "gn:country_code":"YE",
+    "gn:dem":1738,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049987,
+    "gn:latitude":15.76812,
+    "gn:longitude":43.59201,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Na\u015f\u015f\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049987"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078985,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Na\u015f\u015f\u0101r",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

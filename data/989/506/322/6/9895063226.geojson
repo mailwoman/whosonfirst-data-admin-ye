@@ -9,6 +9,18 @@
     "geom:bbox":"43.98074,14.44139,43.98074,14.44139",
     "geom:latitude":14.44139,
     "geom:longitude":43.98074,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Mahruq",
+    "gn:country_code":"YE",
+    "gn:dem":1566,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11884009,
+    "gn:latitude":14.44139,
+    "gn:longitude":43.98074,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Ma\u1e29r\u016bq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11884009: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11884009"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063226,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ma\u1e29r\u016bq",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

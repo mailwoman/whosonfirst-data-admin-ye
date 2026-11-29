@@ -9,6 +9,18 @@
     "geom:bbox":"44.23537,14.22557,44.23537,14.22557",
     "geom:latitude":14.22557,
     "geom:longitude":44.23537,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi Wahbi",
+    "gn:country_code":"YE",
+    "gn:dem":1765,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12014529,
+    "gn:latitude":14.22557,
+    "gn:longitude":44.23537,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Dh\u012b Wahb\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12014529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12014529"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076295,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b Wahb\u012b",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

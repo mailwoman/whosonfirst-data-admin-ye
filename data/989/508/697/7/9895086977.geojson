@@ -9,6 +9,19 @@
     "geom:bbox":"43.5731,15.68691,43.5731,15.68691",
     "geom:latitude":15.68691,
     "geom:longitude":43.5731,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1728",
+    "gn:asciiname":"Al Qararah",
+    "gn:country_code":"YE",
+    "gn:dem":1474,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406424,
+    "gn:latitude":15.68691,
+    "gn:longitude":43.5731,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Al Qar\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923885 (Hajjah City), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406424"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895086977,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qar\u0101rah",
     "wof:parent_id":1091923885,
     "wof:placetype":"locality",

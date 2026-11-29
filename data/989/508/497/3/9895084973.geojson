@@ -9,6 +9,18 @@
     "geom:bbox":"44.18995,14.80194,44.18995,14.80194",
     "geom:latitude":14.80194,
     "geom:longitude":44.18995,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Arhab",
+    "gn:country_code":"YE",
+    "gn:dem":2153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12099583,
+    "gn:latitude":14.80194,
+    "gn:longitude":44.18995,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Ar\u1e29ab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12099583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12099583"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084973,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ar\u1e29ab",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

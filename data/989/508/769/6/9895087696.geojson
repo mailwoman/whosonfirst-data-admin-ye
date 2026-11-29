@@ -9,6 +9,19 @@
     "geom:bbox":"44.01451,14.03058,44.01451,14.03058",
     "geom:latitude":14.03058,
     "geom:longitude":44.01451,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1111",
+    "gn:asciiname":"Al Miqdahah",
+    "gn:country_code":"YE",
+    "gn:dem":2178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442673,
+    "gn:latitude":14.03058,
+    "gn:longitude":44.01451,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Miqd\u0101\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442673"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087696,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Miqd\u0101\u1e29ah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

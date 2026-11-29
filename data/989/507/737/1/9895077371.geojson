@@ -9,6 +9,18 @@
     "geom:bbox":"43.35257,15.92842,43.35257,15.92842",
     "geom:latitude":15.92842,
     "geom:longitude":43.35257,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mahall al Mahnab",
+    "gn:country_code":"YE",
+    "gn:dem":440,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028594,
+    "gn:latitude":15.92842,
+    "gn:longitude":43.35257,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ma\u1e29all al Ma\u1e29nab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924209 (Qafl Shamer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028594"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077371,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29all al Ma\u1e29nab",
     "wof:parent_id":1091924209,
     "wof:placetype":"locality",

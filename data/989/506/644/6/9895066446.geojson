@@ -9,6 +9,18 @@
     "geom:bbox":"44.4228,14.12546,44.4228,14.12546",
     "geom:latitude":14.12546,
     "geom:longitude":44.4228,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi Daniq",
+    "gn:country_code":"YE",
+    "gn:dem":2235,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11901270,
+    "gn:latitude":14.12546,
+    "gn:longitude":44.4228,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Dh\u012b D\u0101niq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924507 (As Saddah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11901270: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11901270"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066446,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b D\u0101niq",
     "wof:parent_id":1091924507,
     "wof:placetype":"locality",

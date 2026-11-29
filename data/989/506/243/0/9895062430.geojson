@@ -9,6 +9,18 @@
     "geom:bbox":"43.83243,14.46796,43.83243,14.46796",
     "geom:latitude":14.46796,
     "geom:longitude":43.83243,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Salfah",
+    "gn:country_code":"YE",
+    "gn:dem":1284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11881993,
+    "gn:latitude":14.46796,
+    "gn:longitude":43.83243,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"As Salfah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881993"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062430,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Salfah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

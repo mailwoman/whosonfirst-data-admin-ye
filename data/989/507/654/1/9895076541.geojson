@@ -9,6 +9,18 @@
     "geom:bbox":"43.41055,15.9324,43.41055,15.9324",
     "geom:latitude":15.9324,
     "geom:longitude":43.41055,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Hawiyah",
+    "gn:country_code":"YE",
+    "gn:dem":1159,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027354,
+    "gn:latitude":15.9324,
+    "gn:longitude":43.41055,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al H\u0101wiyah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923413 (Aflah Al Yaman), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027354: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027354"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076541,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al H\u0101wiyah",
     "wof:parent_id":1091923413,
     "wof:placetype":"locality",

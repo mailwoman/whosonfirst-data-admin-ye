@@ -9,6 +9,18 @@
     "geom:bbox":"43.43239,15.69862,43.43239,15.69862",
     "geom:latitude":15.69862,
     "geom:longitude":43.43239,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ghallat al Khawlani",
+    "gn:country_code":"YE",
+    "gn:dem":532,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027820,
+    "gn:latitude":15.69862,
+    "gn:longitude":43.43239,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ghallat al Khawl\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027820"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076860,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ghallat al Khawl\u0101n\u012b",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

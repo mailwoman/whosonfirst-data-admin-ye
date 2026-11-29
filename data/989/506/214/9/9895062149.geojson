@@ -9,6 +9,18 @@
     "geom:bbox":"43.64586,14.32445,43.64586,14.32445",
     "geom:latitude":14.32445,
     "geom:longitude":43.64586,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Kudaymi",
+    "gn:country_code":"YE",
+    "gn:dem":1082,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880613,
+    "gn:latitude":14.32445,
+    "gn:longitude":43.64586,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Kudaym\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922519 (Wusab As Safil), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880613"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062149,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kudaym\u012b",
     "wof:parent_id":1091922519,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.07251,13.84142,44.07251,13.84142",
     "geom:latitude":13.84142,
     "geom:longitude":44.07251,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Bayt Salah",
+    "gn:country_code":"YE",
+    "gn:dem":2102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138428,
+    "gn:latitude":13.84142,
+    "gn:longitude":44.07251,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Bayt \u015eal\u0101\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138428"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086952,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u015eal\u0101\u1e29",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

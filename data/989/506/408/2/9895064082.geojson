@@ -9,6 +9,18 @@
     "geom:bbox":"43.9346,14.32878,43.9346,14.32878",
     "geom:latitude":14.32878,
     "geom:longitude":43.9346,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Akamat Munada",
+    "gn:country_code":"YE",
+    "gn:dem":1307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894246,
+    "gn:latitude":14.32878,
+    "gn:longitude":43.9346,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Akamat Mun\u0101d\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894246: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894246"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064082,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat Mun\u0101d\u00e1",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

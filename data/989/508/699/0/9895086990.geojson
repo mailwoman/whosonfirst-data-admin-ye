@@ -9,6 +9,19 @@
     "geom:bbox":"43.83161,13.58398,43.83161,13.58398",
     "geom:latitude":13.58398,
     "geom:longitude":43.83161,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1505",
+    "gn:asciiname":"As Salamah",
+    "gn:country_code":"YE",
+    "gn:dem":1062,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406502,
+    "gn:latitude":13.58398,
+    "gn:longitude":43.83161,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"As Sal\u0101mah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926573 (Maqbanah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406502: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406502"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895086990,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sal\u0101mah",
     "wof:parent_id":1091926573,
     "wof:placetype":"locality",

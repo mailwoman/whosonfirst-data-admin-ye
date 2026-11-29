@@ -9,6 +9,18 @@
     "geom:bbox":"43.42058,15.96514,43.42058,15.96514",
     "geom:latitude":15.96514,
     "geom:longitude":43.42058,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ash Shadanah",
+    "gn:country_code":"YE",
+    "gn:dem":866,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027177,
+    "gn:latitude":15.96514,
+    "gn:longitude":43.42058,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Ash Shadanah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923413 (Aflah Al Yaman), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027177"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076423,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shadanah",
     "wof:parent_id":1091923413,
     "wof:placetype":"locality",

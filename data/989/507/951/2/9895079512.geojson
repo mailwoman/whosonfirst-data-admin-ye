@@ -9,6 +9,18 @@
     "geom:bbox":"43.83354,15.91721,43.83354,15.91721",
     "geom:latitude":15.91721,
     "geom:longitude":43.83354,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Mahfad",
+    "gn:country_code":"YE",
+    "gn:dem":1715,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050839,
+    "gn:latitude":15.91721,
+    "gn:longitude":43.83354,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Ma\u1e29fad",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921953 (Iyal Surayh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050839: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050839"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079512,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29fad",
     "wof:parent_id":1091921953,
     "wof:placetype":"locality",

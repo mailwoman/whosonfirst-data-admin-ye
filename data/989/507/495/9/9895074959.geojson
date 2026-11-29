@@ -9,6 +9,18 @@
     "geom:bbox":"43.61765,14.99507,43.61765,14.99507",
     "geom:latitude":14.99507,
     "geom:longitude":43.61765,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Maghna",
+    "gn:country_code":"YE",
+    "gn:dem":638,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005085,
+    "gn:latitude":14.99507,
+    "gn:longitude":43.61765,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Maghn\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925849 (Sa'fan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005085"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074959,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maghn\u00e1",
     "wof:parent_id":1091925849,
     "wof:placetype":"locality",

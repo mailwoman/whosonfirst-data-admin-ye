@@ -9,6 +9,18 @@
     "geom:bbox":"43.21822,15.6698,43.21822,15.6698",
     "geom:latitude":15.6698,
     "geom:longitude":43.21822,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Abkar",
+    "gn:country_code":"YE",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12029235,
+    "gn:latitude":15.6698,
+    "gn:longitude":43.21822,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Abkar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920353 (Az Zuhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12029235: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12029235"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077820,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Abkar",
     "wof:parent_id":1091920353,
     "wof:placetype":"locality",

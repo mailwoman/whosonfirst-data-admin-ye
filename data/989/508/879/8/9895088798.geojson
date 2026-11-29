@@ -9,6 +9,19 @@
     "geom:bbox":"43.88132,14.91251,43.88132,14.91251",
     "geom:latitude":14.91251,
     "geom:longitude":43.88132,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"2309",
+    "gn:asciiname":"Al Kharabah",
+    "gn:country_code":"YE",
+    "gn:dem":1152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445618,
+    "gn:latitude":14.91251,
+    "gn:longitude":43.88132,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Khar\u0101bah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445618"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088798,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khar\u0101bah",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

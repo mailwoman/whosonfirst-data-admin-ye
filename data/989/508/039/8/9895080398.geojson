@@ -9,6 +9,18 @@
     "geom:bbox":"43.79603,14.59577,43.79603,14.59577",
     "geom:latitude":14.59577,
     "geom:longitude":43.79603,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Husayniyah",
+    "gn:country_code":"YE",
+    "gn:dem":1896,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052520,
+    "gn:latitude":14.59577,
+    "gn:longitude":43.79603,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al \u1e28usayn\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052520"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080398,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28usayn\u012byah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

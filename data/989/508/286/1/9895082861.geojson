@@ -9,6 +9,18 @@
     "geom:bbox":"44.40314,13.85752,44.40314,13.85752",
     "geom:latitude":13.85752,
     "geom:longitude":44.40314,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Akamat as Sulb",
+    "gn:country_code":"YE",
+    "gn:dem":1458,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12072394,
+    "gn:latitude":13.85752,
+    "gn:longitude":44.40314,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Akamat a\u015f \u015eulb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12072394: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12072394"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082861,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat a\u015f \u015eulb",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

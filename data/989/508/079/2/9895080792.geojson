@@ -9,6 +9,18 @@
     "geom:bbox":"43.80475,14.61558,43.80475,14.61558",
     "geom:latitude":14.61558,
     "geom:longitude":43.80475,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Marwah",
+    "gn:country_code":"YE",
+    "gn:dem":1875,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12053034,
+    "gn:latitude":14.61558,
+    "gn:longitude":43.80475,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Marwah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925307 (As Salafiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12053034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12053034"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080792,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Marwah",
     "wof:parent_id":1091925307,
     "wof:placetype":"locality",

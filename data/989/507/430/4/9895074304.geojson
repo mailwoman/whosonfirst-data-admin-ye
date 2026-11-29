@@ -9,6 +9,18 @@
     "geom:bbox":"44.28763,14.89182,44.28763,14.89182",
     "geom:latitude":14.89182,
     "geom:longitude":44.28763,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Surrat al Batil",
+    "gn:country_code":"YE",
+    "gn:dem":2377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11970512,
+    "gn:latitude":14.89182,
+    "gn:longitude":44.28763,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Surrat al Bat\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922371 (Jahran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11970512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11970512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074304,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Surrat al Bat\u012bl",
     "wof:parent_id":1091922371,
     "wof:placetype":"locality",

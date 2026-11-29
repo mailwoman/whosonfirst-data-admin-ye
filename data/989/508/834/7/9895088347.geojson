@@ -9,6 +9,19 @@
     "geom:bbox":"43.50958,14.92452,43.50958,14.92452",
     "geom:latitude":14.92452,
     "geom:longitude":43.50958,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1812",
+    "gn:asciiname":"Al Qaranah",
+    "gn:country_code":"YE",
+    "gn:dem":1560,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13444100,
+    "gn:latitude":14.92452,
+    "gn:longitude":43.50958,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Qar\u0101nah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920387 (Bura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13444100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13444100"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088347,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qar\u0101nah",
     "wof:parent_id":1091920387,
     "wof:placetype":"locality",

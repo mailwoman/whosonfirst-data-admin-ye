@@ -9,6 +9,18 @@
     "geom:bbox":"43.86263,15.19943,43.86263,15.19943",
     "geom:latitude":15.19943,
     "geom:longitude":43.86263,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Mahall Hajjar",
+    "gn:country_code":"YE",
+    "gn:dem":1355,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102535,
+    "gn:latitude":15.19943,
+    "gn:longitude":43.86263,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Ma\u1e29all \u1e28ajj\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102535"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085929,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ma\u1e29all \u1e28ajj\u0101r",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

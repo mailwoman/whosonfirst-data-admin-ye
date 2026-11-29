@@ -9,6 +9,19 @@
     "geom:bbox":"43.34612,15.83936,43.34612,15.83936",
     "geom:latitude":15.83936,
     "geom:longitude":43.34612,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1722",
+    "gn:asciiname":"Bayt al Jabal",
+    "gn:country_code":"YE",
+    "gn:dem":1078,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13444998,
+    "gn:latitude":15.83936,
+    "gn:longitude":43.34612,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bayt al Jabal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13444998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13444998"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088668,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Jabal",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

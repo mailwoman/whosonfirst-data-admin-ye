@@ -9,6 +9,18 @@
     "geom:bbox":"43.9504,14.06859,43.9504,14.06859",
     "geom:latitude":14.06859,
     "geom:longitude":43.9504,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Taraf az Zahr",
+    "gn:country_code":"YE",
+    "gn:dem":1579,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11896191,
+    "gn:latitude":14.06859,
+    "gn:longitude":43.9504,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"\u0162araf az\u0327 Z\u0327ahr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11896191: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11896191"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064793,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u0162araf az\u0327 Z\u0327ahr",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

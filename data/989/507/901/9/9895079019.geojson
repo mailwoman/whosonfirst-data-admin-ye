@@ -9,6 +9,18 @@
     "geom:bbox":"43.55853,15.79057,43.55853,15.79057",
     "geom:latitude":15.79057,
     "geom:longitude":43.55853,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Hawmar",
+    "gn:country_code":"YE",
+    "gn:dem":1117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050043,
+    "gn:latitude":15.79057,
+    "gn:longitude":43.55853,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al \u1e28awmar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050043: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050043"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079019,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28awmar",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.80576,14.22561,43.80576,14.22561",
     "geom:latitude":14.22561,
     "geom:longitude":43.80576,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Sabal al Hassani",
+    "gn:country_code":"YE",
+    "gn:dem":1009,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894709,
+    "gn:latitude":14.22561,
+    "gn:longitude":43.80576,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"\u015eabal al \u1e28ass\u0101n\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894709"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064282,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u015eabal al \u1e28ass\u0101n\u012b",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

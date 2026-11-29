@@ -9,6 +9,18 @@
     "geom:bbox":"43.43093,15.60124,43.43093,15.60124",
     "geom:latitude":15.60124,
     "geom:longitude":43.43093,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Zahr al Qaym",
+    "gn:country_code":"YE",
+    "gn:dem":426,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027776,
+    "gn:latitude":15.60124,
+    "gn:longitude":43.43093,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Z\u0327ahr al Qaym",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027776: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027776"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076827,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahr al Qaym",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

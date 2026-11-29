@@ -9,6 +9,18 @@
     "geom:bbox":"43.48385,13.72573,43.48385,13.72573",
     "geom:latitude":13.72573,
     "geom:longitude":43.48385,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ash Shutayt",
+    "gn:country_code":"YE",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11915694,
+    "gn:latitude":13.72573,
+    "gn:longitude":43.48385,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Ash Shu\u0163ay\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926373 (Al Mukha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915694"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067795,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Shu\u0163ay\u0163",
     "wof:parent_id":1091926373,
     "wof:placetype":"locality",

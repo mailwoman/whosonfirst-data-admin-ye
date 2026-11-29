@@ -9,6 +9,19 @@
     "geom:bbox":"43.62694,15.62952,43.62694,15.62952",
     "geom:latitude":15.62952,
     "geom:longitude":43.62694,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"1729",
+    "gn:asciiname":"Bayt Mahmud",
+    "gn:country_code":"YE",
+    "gn:dem":1830,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13445355,
+    "gn:latitude":15.62952,
+    "gn:longitude":43.62694,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bayt Ma\u1e29m\u016bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13445355: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13445355"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895088726,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Ma\u1e29m\u016bd",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

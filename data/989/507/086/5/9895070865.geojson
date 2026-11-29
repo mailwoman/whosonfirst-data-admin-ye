@@ -9,6 +9,18 @@
     "geom:bbox":"44.00832,13.40938,44.00832,13.40938",
     "geom:latitude":13.40938,
     "geom:longitude":44.00832,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Kubbah",
+    "gn:country_code":"YE",
+    "gn:dem":1512,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955178,
+    "gn:latitude":13.40938,
+    "gn:longitude":44.00832,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Kubbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926297 (Al Ma'afer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955178"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895070865,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kubbah",
     "wof:parent_id":1091926297,
     "wof:placetype":"locality",

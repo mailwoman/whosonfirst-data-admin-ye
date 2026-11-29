@@ -9,6 +9,18 @@
     "geom:bbox":"44.41064,13.36149,44.41064,13.36149",
     "geom:latitude":13.36149,
     "geom:longitude":44.41064,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Khaydarah",
+    "gn:country_code":"YE",
+    "gn:dem":878,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967246,
+    "gn:latitude":13.36149,
+    "gn:longitude":44.41064,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al Khay\u1e11arah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967246: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967246"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073444,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Khay\u1e11arah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

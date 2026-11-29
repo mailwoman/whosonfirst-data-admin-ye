@@ -9,6 +9,18 @@
     "geom:bbox":"43.61673,14.57701,43.61673,14.57701",
     "geom:latitude":14.57701,
     "geom:longitude":43.61673,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Adh Dhahab",
+    "gn:country_code":"YE",
+    "gn:dem":1488,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118999,
+    "gn:latitude":14.57701,
+    "gn:longitude":43.61673,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Adh Dhahab",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118999: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118999"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086562,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Adh Dhahab",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"43.74634,14.00932,43.74634,14.00932",
     "geom:latitude":14.00932,
     "geom:longitude":43.74634,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"1110",
+    "gn:asciiname":"As Sufla",
+    "gn:country_code":"YE",
+    "gn:dem":612,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442324,
+    "gn:latitude":14.00932,
+    "gn:longitude":43.74634,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"As Sufl\u00e1",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442324: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442324"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087478,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sufl\u00e1",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

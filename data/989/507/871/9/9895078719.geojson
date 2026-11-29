@@ -9,6 +9,18 @@
     "geom:bbox":"43.56771,15.6619,43.56771,15.6619",
     "geom:latitude":15.6619,
     "geom:longitude":43.56771,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Jubjub",
+    "gn:country_code":"YE",
+    "gn:dem":947,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049539,
+    "gn:latitude":15.6619,
+    "gn:longitude":43.56771,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Jubjub",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049539: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049539"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078719,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jubjub",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

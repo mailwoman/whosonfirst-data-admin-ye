@@ -9,6 +9,18 @@
     "geom:bbox":"44.09895,13.41505,44.09895,13.41505",
     "geom:latitude":13.41505,
     "geom:longitude":44.09895,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Al Akhdad",
+    "gn:country_code":"YE",
+    "gn:dem":1568,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11955586,
+    "gn:latitude":13.41505,
+    "gn:longitude":44.09895,
+    "gn:modification_date":"2018-10-06",
+    "gn:name":"Al Akhd\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926525 (Dimnat Khadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11955586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11955586"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895071129,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Akhd\u0101d",
     "wof:parent_id":1091926525,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.80254,14.33043,43.80254,14.33043",
     "geom:latitude":14.33043,
     "geom:longitude":43.80254,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Marzamah",
+    "gn:country_code":"YE",
+    "gn:dem":1286,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008453,
+    "gn:latitude":14.33043,
+    "gn:longitude":43.80254,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Marzamah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008453"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076078,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Marzamah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

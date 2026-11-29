@@ -9,6 +9,19 @@
     "geom:bbox":"43.39051,14.8923,43.39051,14.8923",
     "geom:latitude":14.8923,
     "geom:longitude":43.39051,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1812",
+    "gn:asciiname":"Dayr at Tubayn",
+    "gn:country_code":"YE",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406391,
+    "gn:latitude":14.8923,
+    "gn:longitude":43.39051,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Dayr at Tubayn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920065 (Al Marawi'ah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406391: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406391"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895086970,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dayr at Tubayn",
     "wof:parent_id":1091920065,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.94971,14.36144,43.94971,14.36144",
     "geom:latitude":14.36144,
     "geom:longitude":43.94971,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Manawib",
+    "gn:country_code":"YE",
+    "gn:dem":1247,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894315,
+    "gn:latitude":14.36144,
+    "gn:longitude":43.94971,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Man\u0101wib",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894315: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894315"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064122,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Man\u0101wib",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

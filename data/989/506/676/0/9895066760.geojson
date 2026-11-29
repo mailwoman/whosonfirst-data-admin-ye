@@ -9,6 +9,18 @@
     "geom:bbox":"44.11675,14.1844,44.11675,14.1844",
     "geom:latitude":14.1844,
     "geom:longitude":44.11675,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Mayazib",
+    "gn:country_code":"YE",
+    "gn:dem":1311,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911580,
+    "gn:latitude":14.1844,
+    "gn:longitude":44.11675,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al May\u0101z\u012bb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924597 (Hubaysh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911580: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911580"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066760,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al May\u0101z\u012bb",
     "wof:parent_id":1091924597,
     "wof:placetype":"locality",

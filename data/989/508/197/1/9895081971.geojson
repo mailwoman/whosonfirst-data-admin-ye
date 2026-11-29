@@ -9,6 +9,18 @@
     "geom:bbox":"44.23429,13.91787,44.23429,13.91787",
     "geom:latitude":13.91787,
     "geom:longitude":44.23429,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Az Ziyatah",
+    "gn:country_code":"YE",
+    "gn:dem":1806,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12065531,
+    "gn:latitude":13.91787,
+    "gn:longitude":44.23429,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Az Ziy\u0101\u0163ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924621 (Ibb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12065531: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12065531"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081971,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az Ziy\u0101\u0163ah",
     "wof:parent_id":1091924621,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.08667,15.36414,44.08667,15.36414",
     "geom:latitude":15.36414,
     "geom:longitude":44.08667,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Qammah",
+    "gn:country_code":"YE",
+    "gn:dem":2539,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12120361,
+    "gn:latitude":15.36414,
+    "gn:longitude":44.08667,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Qamma\u1e29",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925797 (Hamdan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12120361: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12120361"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086611,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qamma\u1e29",
     "wof:parent_id":1091925797,
     "wof:placetype":"locality",

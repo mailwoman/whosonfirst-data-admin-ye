@@ -9,6 +9,18 @@
     "geom:bbox":"43.63658,14.48896,43.63658,14.48896",
     "geom:latitude":14.48896,
     "geom:longitude":43.63658,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Muraymidah",
+    "gn:country_code":"YE",
+    "gn:dem":745,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880839,
+    "gn:latitude":14.48896,
+    "gn:longitude":43.63658,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Muraymidah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925305 (Al Jafariyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880839: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880839"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062313,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Muraymidah",
     "wof:parent_id":1091925305,
     "wof:placetype":"locality",

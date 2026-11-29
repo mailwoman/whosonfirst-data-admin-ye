@@ -9,6 +9,18 @@
     "geom:bbox":"43.99308,14.74441,43.99308,14.74441",
     "geom:latitude":14.74441,
     "geom:longitude":43.99308,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"As Sirr",
+    "gn:country_code":"YE",
+    "gn:dem":1985,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052017,
+    "gn:latitude":14.74441,
+    "gn:longitude":43.99308,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"As Sirr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922277 (Dawran Aness), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052017: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052017"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080013,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"As Sirr",
     "wof:parent_id":1091922277,
     "wof:placetype":"locality",

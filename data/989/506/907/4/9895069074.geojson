@@ -9,6 +9,18 @@
     "geom:bbox":"43.87233,13.83645,43.87233,13.83645",
     "geom:latitude":13.83645,
     "geom:longitude":43.87233,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Dhi Majad",
+    "gn:country_code":"YE",
+    "gn:dem":1324,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11946289,
+    "gn:latitude":13.83645,
+    "gn:longitude":43.87233,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Dh\u012b Maj\u0101d",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11946289: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11946289"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895069074,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dh\u012b Maj\u0101d",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

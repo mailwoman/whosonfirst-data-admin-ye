@@ -9,6 +9,18 @@
     "geom:bbox":"43.46554,15.66492,43.46554,15.66492",
     "geom:latitude":15.66492,
     "geom:longitude":43.46554,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Ad Dabrah",
+    "gn:country_code":"YE",
+    "gn:dem":703,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027889,
+    "gn:latitude":15.66492,
+    "gn:longitude":43.46554,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"A\u1e11 \u1e10abrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027889: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027889"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076908,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u1e11 \u1e10abrah",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

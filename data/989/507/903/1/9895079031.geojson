@@ -9,6 +9,18 @@
     "geom:bbox":"43.52813,15.7172,43.52813,15.7172",
     "geom:latitude":15.7172,
     "geom:longitude":43.52813,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Hassan",
+    "gn:country_code":"YE",
+    "gn:dem":824,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050063,
+    "gn:latitude":15.7172,
+    "gn:longitude":43.52813,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt \u1e28ass\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050063: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050063"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079031,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt \u1e28ass\u0101n",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

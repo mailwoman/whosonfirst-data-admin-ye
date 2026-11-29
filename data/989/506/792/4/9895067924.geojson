@@ -9,6 +9,18 @@
     "geom:bbox":"43.67133,13.91351,43.67133,13.91351",
     "geom:latitude":13.91351,
     "geom:longitude":43.67133,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"An Nakhil",
+    "gn:country_code":"YE",
+    "gn:dem":463,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11916829,
+    "gn:latitude":13.91351,
+    "gn:longitude":43.67133,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"An Nakh\u012bl",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11916829: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11916829"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067924,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Nakh\u012bl",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

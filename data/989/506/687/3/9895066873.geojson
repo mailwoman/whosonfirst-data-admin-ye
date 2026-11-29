@@ -9,6 +9,18 @@
     "geom:bbox":"44.03397,14.20504,44.03397,14.20504",
     "geom:latitude":14.20504,
     "geom:longitude":44.03397,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Rakb Nasir",
+    "gn:country_code":"YE",
+    "gn:dem":1163,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911753,
+    "gn:latitude":14.20504,
+    "gn:longitude":44.03397,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Rakb N\u0101\u015fir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924581 (Hazm Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911753"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066873,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Rakb N\u0101\u015fir",
     "wof:parent_id":1091924581,
     "wof:placetype":"locality",

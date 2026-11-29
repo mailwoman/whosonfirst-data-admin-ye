@@ -9,6 +9,18 @@
     "geom:bbox":"44.3674,13.35823,44.3674,13.35823",
     "geom:latitude":13.35823,
     "geom:longitude":44.3674,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Kadhat al Halif",
+    "gn:country_code":"YE",
+    "gn:dem":981,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11966764,
+    "gn:latitude":13.35823,
+    "gn:longitude":44.3674,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Kad\u1e29at al \u1e28al\u012bf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11966764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11966764"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073210,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Kad\u1e29at al \u1e28al\u012bf",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.16884,14.43648,44.16884,14.43648",
     "geom:latitude":14.43648,
     "geom:longitude":44.16884,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Wadi Khubzah",
+    "gn:country_code":"YE",
+    "gn:dem":1532,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898570,
+    "gn:latitude":14.43648,
+    "gn:longitude":44.16884,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"W\u0101d\u012b Khubzah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922403 (Maghirib Ans), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898570: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898570"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065890,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b Khubzah",
     "wof:parent_id":1091922403,
     "wof:placetype":"locality",

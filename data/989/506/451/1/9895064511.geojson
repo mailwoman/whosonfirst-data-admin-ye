@@ -9,6 +9,18 @@
     "geom:bbox":"43.80118,14.24423,43.80118,14.24423",
     "geom:latitude":14.24423,
     "geom:longitude":43.80118,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Qarn",
+    "gn:country_code":"YE",
+    "gn:dem":1396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11895044,
+    "gn:latitude":14.24423,
+    "gn:longitude":43.80118,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Qarn",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11895044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11895044"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895064511,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qarn",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

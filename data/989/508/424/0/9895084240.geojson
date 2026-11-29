@@ -9,6 +9,18 @@
     "geom:bbox":"43.93102,13.90391,43.93102,13.90391",
     "geom:latitude":13.90391,
     "geom:longitude":43.93102,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Qaranah",
+    "gn:country_code":"YE",
+    "gn:dem":1915,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098523,
+    "gn:latitude":13.90391,
+    "gn:longitude":43.93102,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Qar\u0101nah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098523: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098523"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084240,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qar\u0101nah",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"43.47278,13.94612,43.47278,13.94612",
     "geom:latitude":13.94612,
     "geom:longitude":43.47278,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"1819",
+    "gn:asciiname":"Bayt Bisharah",
+    "gn:country_code":"YE",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442771,
+    "gn:latitude":13.94612,
+    "gn:longitude":43.47278,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bayt Bish\u0101rah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920423 (Hays), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442771: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442771"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087752,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Bish\u0101rah",
     "wof:parent_id":1091920423,
     "wof:placetype":"locality",

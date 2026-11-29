@@ -9,6 +9,18 @@
     "geom:bbox":"44.56977,14.74119,44.56977,14.74119",
     "geom:latitude":14.74119,
     "geom:longitude":44.56977,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Qandah",
+    "gn:country_code":"YE",
+    "gn:dem":2472,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11872896,
+    "gn:latitude":14.74119,
+    "gn:longitude":44.56977,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Qandah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922199 (Al Hada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11872896: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11872896"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061136,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Qandah",
     "wof:parent_id":1091922199,
     "wof:placetype":"locality",

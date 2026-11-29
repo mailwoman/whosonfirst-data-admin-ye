@@ -9,6 +9,18 @@
     "geom:bbox":"44.1405,13.65085,44.1405,13.65085",
     "geom:latitude":13.65085,
     "geom:longitude":44.1405,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Ad Daqduq",
+    "gn:country_code":"YE",
+    "gn:dem":1412,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097550,
+    "gn:latitude":13.65085,
+    "gn:longitude":44.1405,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Ad Daqd\u016bq",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926479 (At Ta'iziyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097550: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097550"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083610,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Daqd\u016bq",
     "wof:parent_id":1091926479,
     "wof:placetype":"locality",

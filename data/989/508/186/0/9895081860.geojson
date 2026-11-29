@@ -9,6 +9,18 @@
     "geom:bbox":"43.68174,14.58185,43.68174,14.58185",
     "geom:latitude":14.58185,
     "geom:longitude":43.68174,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ilah",
+    "gn:country_code":"YE",
+    "gn:dem":1749,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12064766,
+    "gn:latitude":14.58185,
+    "gn:longitude":43.68174,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"\u012alah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12064766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12064766"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081860,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u012alah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

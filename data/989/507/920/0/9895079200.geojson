@@ -9,6 +9,18 @@
     "geom:bbox":"43.80958,15.84623,43.80958,15.84623",
     "geom:latitude":15.84623,
     "geom:longitude":43.80958,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Al Khawir",
+    "gn:country_code":"YE",
+    "gn:dem":1381,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050319,
+    "gn:latitude":15.84623,
+    "gn:longitude":43.80958,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Kh\u0101wir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921745 (As Sawd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050319"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079200,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kh\u0101wir",
     "wof:parent_id":1091921745,
     "wof:placetype":"locality",

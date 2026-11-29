@@ -9,6 +9,18 @@
     "geom:bbox":"44.00989,14.21669,44.00989,14.21669",
     "geom:latitude":14.21669,
     "geom:longitude":44.00989,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Zahrat Taha",
+    "gn:country_code":"YE",
+    "gn:dem":1076,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911466,
+    "gn:latitude":14.21669,
+    "gn:longitude":44.00989,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Z\u0327ahrat \u0162\u0101h\u0101",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924405 (Al Qafr), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911466: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911466"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066685,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Z\u0327ahrat \u0162\u0101h\u0101",
     "wof:parent_id":1091924405,
     "wof:placetype":"locality",

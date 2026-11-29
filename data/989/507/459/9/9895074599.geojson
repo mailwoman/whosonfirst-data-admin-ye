@@ -9,6 +9,18 @@
     "geom:bbox":"43.64553,14.97162,43.64553,14.97162",
     "geom:latitude":14.97162,
     "geom:longitude":43.64553,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Bani Salim",
+    "gn:country_code":"YE",
+    "gn:dem":662,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004601,
+    "gn:latitude":14.97162,
+    "gn:longitude":43.64553,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ban\u012b S\u0101lim",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919927 (Al Hajjaylah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004601"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074599,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ban\u012b S\u0101lim",
     "wof:parent_id":1091919927,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.60098,14.65197,43.60098,14.65197",
     "geom:latitude":14.65197,
     "geom:longitude":43.60098,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Dajrah",
+    "gn:country_code":"YE",
+    "gn:dem":1924,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118718,
+    "gn:latitude":14.65197,
+    "gn:longitude":43.60098,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Dajrah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118718: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118718"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086353,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Dajrah",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

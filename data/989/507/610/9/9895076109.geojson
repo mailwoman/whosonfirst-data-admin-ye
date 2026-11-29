@@ -9,6 +9,18 @@
     "geom:bbox":"44.22295,14.14942,44.22295,14.14942",
     "geom:latitude":14.14942,
     "geom:longitude":44.22295,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Manzar",
+    "gn:country_code":"YE",
+    "gn:dem":1786,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12013597,
+    "gn:latitude":14.14942,
+    "gn:longitude":44.22295,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Al Manz\u0327ar",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12013597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12013597"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076109,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Manz\u0327ar",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

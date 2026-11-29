@@ -9,6 +9,18 @@
     "geom:bbox":"44.46023,13.82191,44.46023,13.82191",
     "geom:latitude":13.82191,
     "geom:longitude":44.46023,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Akamat al Karbah",
+    "gn:country_code":"YE",
+    "gn:dem":1346,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12072170,
+    "gn:latitude":13.82191,
+    "gn:longitude":44.46023,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"Akamat al Karbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919657 (Al Husha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12072170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12072170"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082725,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat al Karbah",
     "wof:parent_id":1091919657,
     "wof:placetype":"locality",

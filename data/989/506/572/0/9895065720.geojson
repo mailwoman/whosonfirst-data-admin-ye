@@ -9,6 +9,18 @@
     "geom:bbox":"44.00293,14.41728,44.00293,14.41728",
     "geom:latitude":14.41728,
     "geom:longitude":44.00293,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Najd al Barid",
+    "gn:country_code":"YE",
+    "gn:dem":1306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11898308,
+    "gn:latitude":14.41728,
+    "gn:longitude":44.00293,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Najd al B\u0101rid",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11898308: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11898308"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065720,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Najd al B\u0101rid",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

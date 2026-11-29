@@ -9,6 +9,18 @@
     "geom:bbox":"43.78117,14.59874,43.78117,14.59874",
     "geom:latitude":14.59874,
     "geom:longitude":43.78117,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Mawbilah",
+    "gn:country_code":"YE",
+    "gn:dem":1248,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052512,
+    "gn:latitude":14.59874,
+    "gn:longitude":43.78117,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Mawbilah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080392,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mawbilah",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

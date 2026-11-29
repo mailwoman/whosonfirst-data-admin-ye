@@ -9,6 +9,18 @@
     "geom:bbox":"43.43823,15.63135,43.43823,15.63135",
     "geom:latitude":15.63135,
     "geom:longitude":43.43823,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Mujawir",
+    "gn:country_code":"YE",
+    "gn:dem":479,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027541,
+    "gn:latitude":15.63135,
+    "gn:longitude":43.43823,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Muj\u0101wir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027541"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076675,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Muj\u0101wir",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

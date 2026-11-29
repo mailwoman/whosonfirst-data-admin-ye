@@ -9,6 +9,18 @@
     "geom:bbox":"43.02888,15.68719,43.02888,15.68719",
     "geom:latitude":15.68719,
     "geom:longitude":43.02888,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Buyut Suwayd",
+    "gn:country_code":"YE",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027163,
+    "gn:latitude":15.68719,
+    "gn:longitude":43.02888,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Buy\u016bt Suwayd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091920353 (Az Zuhrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027163"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076416,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Buy\u016bt Suwayd",
     "wof:parent_id":1091920353,
     "wof:placetype":"locality",

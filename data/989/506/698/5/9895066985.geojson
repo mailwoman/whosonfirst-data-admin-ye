@@ -9,6 +9,18 @@
     "geom:bbox":"44.16362,14.0652,44.16362,14.0652",
     "geom:latitude":14.0652,
     "geom:longitude":44.16362,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Az Zahrah wa an Nasirah",
+    "gn:country_code":"YE",
+    "gn:dem":1542,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912095,
+    "gn:latitude":14.0652,
+    "gn:longitude":44.16362,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Az\u0327 Z\u0327ahrah wa an N\u0101\u015firah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924377 (Al Makhadir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912095: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912095"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895066985,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327ahrah wa an N\u0101\u015firah",
     "wof:parent_id":1091924377,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.83811,15.1702,43.83811,15.1702",
     "geom:latitude":15.1702,
     "geom:longitude":43.83811,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Muhlak",
+    "gn:country_code":"YE",
+    "gn:dem":1240,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102291,
+    "gn:latitude":15.1702,
+    "gn:longitude":43.83811,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Muhlak",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925615 (Al Haymah Ad Dakhiliyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102291: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102291"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085758,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Muhlak",
     "wof:parent_id":1091925615,
     "wof:placetype":"locality",

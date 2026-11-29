@@ -9,6 +9,18 @@
     "geom:bbox":"43.75589,14.65014,43.75589,14.65014",
     "geom:latitude":14.65014,
     "geom:longitude":43.75589,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Humr",
+    "gn:country_code":"YE",
+    "gn:dem":1372,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12052400,
+    "gn:latitude":14.65014,
+    "gn:longitude":43.75589,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u1e28umr",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12052400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12052400"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895080301,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"\u1e28umr",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

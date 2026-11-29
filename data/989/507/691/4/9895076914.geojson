@@ -9,6 +9,18 @@
     "geom:bbox":"43.4607,15.67807,43.4607,15.67807",
     "geom:latitude":15.67807,
     "geom:longitude":43.4607,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Sharqi Bazighah",
+    "gn:country_code":"YE",
+    "gn:dem":712,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027897,
+    "gn:latitude":15.67807,
+    "gn:longitude":43.4607,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Sharq\u012b B\u0101zighah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923859 (Hajjah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027897: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027897"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076914,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sharq\u012b B\u0101zighah",
     "wof:parent_id":1091923859,
     "wof:placetype":"locality",

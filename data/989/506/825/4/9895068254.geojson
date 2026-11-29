@@ -9,6 +9,18 @@
     "geom:bbox":"43.81302,13.93306,43.81302,13.93306",
     "geom:latitude":13.93306,
     "geom:longitude":43.81302,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Wadi Khurshubah",
+    "gn:country_code":"YE",
+    "gn:dem":1154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11917786,
+    "gn:latitude":13.93306,
+    "gn:longitude":43.81302,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"W\u0101d\u012b Khursh\u016bbah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924557 (Far Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11917786: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11917786"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895068254,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b Khursh\u016bbah",
     "wof:parent_id":1091924557,
     "wof:placetype":"locality",

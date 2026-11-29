@@ -9,6 +9,18 @@
     "geom:bbox":"43.67491,14.66609,43.67491,14.66609",
     "geom:latitude":14.66609,
     "geom:longitude":43.67491,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Madrat Khajaf",
+    "gn:country_code":"YE",
+    "gn:dem":2573,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12063765,
+    "gn:latitude":14.66609,
+    "gn:longitude":43.67491,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Madrat Khajaf",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925345 (Mazhar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12063765: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12063765"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895081113,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Madrat Khajaf",
     "wof:parent_id":1091925345,
     "wof:placetype":"locality",

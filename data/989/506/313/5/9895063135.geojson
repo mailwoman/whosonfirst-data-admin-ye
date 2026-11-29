@@ -9,6 +9,18 @@
     "geom:bbox":"43.96448,14.42744,43.96448,14.42744",
     "geom:latitude":14.42744,
     "geom:longitude":43.96448,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Miqtarah",
+    "gn:country_code":"YE",
+    "gn:dem":1703,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11883885,
+    "gn:latitude":14.42744,
+    "gn:longitude":43.96448,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Miq\u0163arah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922467 (Utmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11883885: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11883885"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895063135,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Miq\u0163arah",
     "wof:parent_id":1091922467,
     "wof:placetype":"locality",

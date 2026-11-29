@@ -9,6 +9,19 @@
     "geom:bbox":"43.93431,13.74403,43.93431,13.74403",
     "geom:latitude":13.74403,
     "geom:longitude":43.93431,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"1503",
+    "gn:asciiname":"Al Muqaybirah",
+    "gn:country_code":"YE",
+    "gn:dem":1377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443140,
+    "gn:latitude":13.74403,
+    "gn:longitude":43.93431,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Muqaybirah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926691 (Shara'b As Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443140: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443140"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087953,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Muqaybirah",
     "wof:parent_id":1091926691,
     "wof:placetype":"locality",

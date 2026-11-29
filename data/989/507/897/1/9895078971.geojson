@@ -9,6 +9,18 @@
     "geom:bbox":"43.6004,15.72996,43.6004,15.72996",
     "geom:latitude":15.72996,
     "geom:longitude":43.6004,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Jihari",
+    "gn:country_code":"YE",
+    "gn:dem":1361,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049967,
+    "gn:latitude":15.72996,
+    "gn:longitude":43.6004,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Ji\u1e29\u0101r\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049967"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078971,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Ji\u1e29\u0101r\u012b",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

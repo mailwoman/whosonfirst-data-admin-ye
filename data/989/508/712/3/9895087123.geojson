@@ -9,6 +9,19 @@
     "geom:bbox":"43.32422,17.23091,43.32422,17.23091",
     "geom:latitude":17.23091,
     "geom:longitude":43.32422,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"2203",
+    "gn:asciiname":"Ad Darb",
+    "gn:country_code":"YE",
+    "gn:dem":1548,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13410620,
+    "gn:latitude":17.23091,
+    "gn:longitude":43.32422,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ad Darb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925457 (Monabbih), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13410620: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13410620"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087123,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad Darb",
     "wof:parent_id":1091925457,
     "wof:placetype":"locality",

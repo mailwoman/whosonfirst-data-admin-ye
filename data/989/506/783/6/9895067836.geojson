@@ -9,6 +9,18 @@
     "geom:bbox":"43.45959,13.98288,43.45959,13.98288",
     "geom:latitude":13.98288,
     "geom:longitude":43.45959,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Baqil al Asfal",
+    "gn:country_code":"YE",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11915837,
+    "gn:latitude":13.98288,
+    "gn:longitude":43.45959,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Al Baq\u012bl al Asfal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421174007 (Zabid), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915837: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915837"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895067836,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Baq\u012bl al Asfal",
     "wof:parent_id":421174007,
     "wof:placetype":"locality",

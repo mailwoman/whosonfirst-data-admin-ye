@@ -9,6 +9,18 @@
     "geom:bbox":"43.85602,14.30504,43.85602,14.30504",
     "geom:latitude":14.30504,
     "geom:longitude":43.85602,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"An Nayhah",
+    "gn:country_code":"YE",
+    "gn:dem":1984,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12007989,
+    "gn:latitude":14.30504,
+    "gn:longitude":43.85602,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"An Nay\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12007989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12007989"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075735,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Nay\u1e29ah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

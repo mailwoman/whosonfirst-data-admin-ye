@@ -9,6 +9,18 @@
     "geom:bbox":"43.55568,14.69398,43.55568,14.69398",
     "geom:latitude":14.69398,
     "geom:longitude":43.55568,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Al Qiflah",
+    "gn:country_code":"YE",
+    "gn:dem":1385,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118237,
+    "gn:latitude":14.69398,
+    "gn:longitude":43.55568,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Al Qiflah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925303 (Al Jabin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118237: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118237"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085983,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Qiflah",
     "wof:parent_id":1091925303,
     "wof:placetype":"locality",

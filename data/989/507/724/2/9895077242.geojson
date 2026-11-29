@@ -9,6 +9,18 @@
     "geom:bbox":"43.30184,15.71601,43.30184,15.71601",
     "geom:latitude":15.71601,
     "geom:longitude":43.30184,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Saran",
+    "gn:country_code":"YE",
+    "gn:dem":424,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028414,
+    "gn:latitude":15.71601,
+    "gn:longitude":43.30184,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Sar\u0101n",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028414: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028414"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077242,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sar\u0101n",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

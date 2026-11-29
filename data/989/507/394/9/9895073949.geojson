@@ -9,6 +9,18 @@
     "geom:bbox":"43.57213,15.08771,43.57213,15.08771",
     "geom:latitude":15.08771,
     "geom:longitude":43.57213,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Ad Dar",
+    "gn:country_code":"YE",
+    "gn:dem":1360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11968395,
+    "gn:latitude":15.08771,
+    "gn:longitude":43.57213,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Ad D\u0101r",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925849 (Sa'fan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11968395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11968395"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073949,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ad D\u0101r",
     "wof:parent_id":1091925849,
     "wof:placetype":"locality",

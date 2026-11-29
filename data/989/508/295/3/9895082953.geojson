@@ -9,6 +9,18 @@
     "geom:bbox":"44.40926,13.54925,44.40926,13.54925",
     "geom:latitude":13.54925,
     "geom:longitude":44.40926,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"An Najd",
+    "gn:country_code":"YE",
+    "gn:dem":1175,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12072818,
+    "gn:latitude":13.54925,
+    "gn:longitude":44.40926,
+    "gn:modification_date":"2019-08-10",
+    "gn:name":"An Najd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091926607 (Mawiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12072818: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12072818"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082953,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Najd",
     "wof:parent_id":1091926607,
     "wof:placetype":"locality",

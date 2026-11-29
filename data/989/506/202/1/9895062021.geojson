@@ -9,6 +9,18 @@
     "geom:bbox":"43.71065,14.44355,43.71065,14.44355",
     "geom:latitude":14.44355,
     "geom:longitude":43.71065,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Juba ash Sharqi",
+    "gn:country_code":"YE",
+    "gn:dem":1458,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880422,
+    "gn:latitude":14.44355,
+    "gn:longitude":43.71065,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Jub\u00e1 ash Sharq\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880422: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880422"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895062021,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Jub\u00e1 ash Sharq\u012b",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

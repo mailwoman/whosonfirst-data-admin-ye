@@ -9,6 +9,18 @@
     "geom:bbox":"44.10668,13.83602,44.10668,13.83602",
     "geom:latitude":13.83602,
     "geom:longitude":44.10668,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Mabil",
+    "gn:country_code":"YE",
+    "gn:dem":1935,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138342,
+    "gn:latitude":13.83602,
+    "gn:longitude":44.10668,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Al M\u0101bil",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924529 (Dhi As Sufal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138342: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138342"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086893,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al M\u0101bil",
     "wof:parent_id":1091924529,
     "wof:placetype":"locality",

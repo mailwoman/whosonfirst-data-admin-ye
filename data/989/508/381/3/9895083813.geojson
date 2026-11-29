@@ -9,6 +9,18 @@
     "geom:bbox":"44.71032,13.99801,44.71032,13.99801",
     "geom:latitude":13.99801,
     "geom:longitude":44.71032,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Adh Dhaniyah",
+    "gn:country_code":"YE",
+    "gn:dem":2112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12097856,
+    "gn:latitude":13.99801,
+    "gn:longitude":44.71032,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Adh Dhan\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091919801 (Qa'atabah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12097856: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12097856"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895083813,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Adh Dhan\u012byah",
     "wof:parent_id":1091919801,
     "wof:placetype":"locality",

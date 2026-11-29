@@ -9,6 +9,18 @@
     "geom:bbox":"43.69386,15.73574,43.69386,15.73574",
     "geom:latitude":15.73574,
     "geom:longitude":43.69386,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Tarhalah",
+    "gn:country_code":"YE",
+    "gn:dem":2013,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049851,
+    "gn:latitude":15.73574,
+    "gn:longitude":43.69386,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Tar\u1e29alah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924013 (Kuhlan Affar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049851: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049851"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078893,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Tar\u1e29alah",
     "wof:parent_id":1091924013,
     "wof:placetype":"locality",

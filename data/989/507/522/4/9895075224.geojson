@@ -9,6 +9,18 @@
     "geom:bbox":"44.0174,13.97438,44.0174,13.97438",
     "geom:latitude":13.97438,
     "geom:longitude":44.0174,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Akamat adh Dhib",
+    "gn:country_code":"YE",
+    "gn:dem":1437,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006058,
+    "gn:latitude":13.97438,
+    "gn:longitude":44.0174,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Akamat adh Dh\u012bb",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895075224,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat adh Dh\u012bb",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

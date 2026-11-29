@@ -9,6 +9,18 @@
     "geom:bbox":"43.80538,14.33095,43.80538,14.33095",
     "geom:latitude":14.33095,
     "geom:longitude":43.80538,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Nawbiyah",
+    "gn:country_code":"YE",
+    "gn:dem":1400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008437,
+    "gn:latitude":14.33095,
+    "gn:longitude":43.80538,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Nawb\u012byah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008437"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076066,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Nawb\u012byah",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

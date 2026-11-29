@@ -9,6 +9,18 @@
     "geom:bbox":"43.59266,14.61482,43.59266,14.61482",
     "geom:latitude":14.61482,
     "geom:longitude":43.59266,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"As Salibah",
+    "gn:country_code":"YE",
+    "gn:dem":1404,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118919,
+    "gn:latitude":14.61482,
+    "gn:longitude":43.59266,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"A\u015f \u015e\u0101libah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118919: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118919"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086505,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015e\u0101libah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

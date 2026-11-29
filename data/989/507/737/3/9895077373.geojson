@@ -9,6 +9,18 @@
     "geom:bbox":"43.32746,15.80491,43.32746,15.80491",
     "geom:latitude":15.80491,
     "geom:longitude":43.32746,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Jimakh",
+    "gn:country_code":"YE",
+    "gn:dem":706,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12028597,
+    "gn:latitude":15.80491,
+    "gn:longitude":43.32746,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"Al Jim\u0101kh",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923981 (Ku'aydinah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12028597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12028597"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895077373,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Jim\u0101kh",
     "wof:parent_id":1091923981,
     "wof:placetype":"locality",

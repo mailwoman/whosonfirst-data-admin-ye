@@ -9,6 +9,18 @@
     "geom:bbox":"44.00286,13.87009,44.00286,13.87009",
     "geom:latitude":13.87009,
     "geom:longitude":44.00286,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Az Zabari",
+    "gn:country_code":"YE",
+    "gn:dem":1632,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12138373,
+    "gn:latitude":13.87009,
+    "gn:longitude":44.00286,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Az\u0327 Z\u0327ab\u0101r\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924675 (Mudhaykhirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12138373: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12138373"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Az\u0327 Z\u0327ab\u0101r\u012b",
     "wof:parent_id":1091924675,
     "wof:placetype":"locality",

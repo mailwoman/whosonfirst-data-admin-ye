@@ -9,6 +9,19 @@
     "geom:bbox":"43.81503,16.24934,43.81503,16.24934",
     "geom:latitude":16.24934,
     "geom:longitude":43.81503,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"2904",
+    "gn:asciiname":"Al Hazah",
+    "gn:country_code":"YE",
+    "gn:dem":1264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13423435,
+    "gn:latitude":16.24934,
+    "gn:longitude":43.81503,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al \u1e28\u0101zah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921677 (Al Qaflah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13423435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13423435"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087198,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28\u0101zah",
     "wof:parent_id":1091921677,
     "wof:placetype":"locality",

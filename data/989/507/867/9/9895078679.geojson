@@ -9,6 +9,18 @@
     "geom:bbox":"43.6285,15.57838,43.6285,15.57838",
     "geom:latitude":15.57838,
     "geom:longitude":43.6285,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt Mabkarat Mansur Hamid",
+    "gn:country_code":"YE",
+    "gn:dem":1730,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049484,
+    "gn:latitude":15.57838,
+    "gn:longitude":43.6285,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt Mabkarat Man\u015f\u016br \u1e28am\u012bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923795 (Bani Al Awam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049484: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049484"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078679,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt Mabkarat Man\u015f\u016br \u1e28am\u012bd",
     "wof:parent_id":1091923795,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.96876,14.71995,43.96876,14.71995",
     "geom:latitude":14.71995,
     "geom:longitude":43.96876,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Tayazal",
+    "gn:country_code":"YE",
+    "gn:dem":2218,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051993,
+    "gn:latitude":14.71995,
+    "gn:longitude":43.96876,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Tay\u0101zal",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051993"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079994,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Tay\u0101zal",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

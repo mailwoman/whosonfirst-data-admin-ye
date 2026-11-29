@@ -9,6 +9,18 @@
     "geom:bbox":"43.62269,14.57781,43.62269,14.57781",
     "geom:latitude":14.57781,
     "geom:longitude":43.62269,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Sahlulah",
+    "gn:country_code":"YE",
+    "gn:dem":1974,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119025,
+    "gn:latitude":14.57781,
+    "gn:longitude":43.62269,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Sa\u1e29l\u016blah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925331 (Kusmah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119025: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119025"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895086583,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Sa\u1e29l\u016blah",
     "wof:parent_id":1091925331,
     "wof:placetype":"locality",

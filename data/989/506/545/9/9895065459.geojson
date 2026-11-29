@@ -9,6 +9,18 @@
     "geom:bbox":"43.74993,14.24638,43.74993,14.24638",
     "geom:latitude":14.24638,
     "geom:longitude":43.74993,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Al Mazhak",
+    "gn:country_code":"YE",
+    "gn:dem":882,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11897354,
+    "gn:latitude":14.24638,
+    "gn:longitude":43.74993,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Al Maz\u0327\u1e29ak",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922499 (Wusab Al Ali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11897354: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11897354"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895065459,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maz\u0327\u1e29ak",
     "wof:parent_id":1091922499,
     "wof:placetype":"locality",

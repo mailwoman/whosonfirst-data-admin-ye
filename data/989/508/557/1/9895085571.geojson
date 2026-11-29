@@ -9,6 +9,18 @@
     "geom:bbox":"43.8828,15.01837,43.8828,15.01837",
     "geom:latitude":15.01837,
     "geom:longitude":43.8828,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Al Wathan",
+    "gn:country_code":"YE",
+    "gn:dem":1693,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102001,
+    "gn:latitude":15.01837,
+    "gn:longitude":43.8828,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Al Wathan",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925637 (Al Haymah Al Kharijiyah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102001: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102001"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895085571,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Wathan",
     "wof:parent_id":1091925637,
     "wof:placetype":"locality",

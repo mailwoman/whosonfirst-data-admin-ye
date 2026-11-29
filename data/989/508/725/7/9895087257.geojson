@@ -9,6 +9,19 @@
     "geom:bbox":"44.2323,13.21214,44.2323,13.21214",
     "geom:latitude":13.21214,
     "geom:longitude":44.2323,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"2512",
+    "gn:asciiname":"Al Musallah",
+    "gn:country_code":"YE",
+    "gn:dem":1151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13429512,
+    "gn:latitude":13.21214,
+    "gn:longitude":44.2323,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al Mu\u015fallah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924801 (Al Maqatirah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13429512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13429512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895087257,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Mu\u015fallah",
     "wof:parent_id":1091924801,
     "wof:placetype":"locality",

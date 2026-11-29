@@ -9,6 +9,18 @@
     "geom:bbox":"44.3086,13.78253,44.3086,13.78253",
     "geom:latitude":13.78253,
     "geom:longitude":44.3086,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Al Bajirah",
+    "gn:country_code":"YE",
+    "gn:dem":1780,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12066810,
+    "gn:latitude":13.78253,
+    "gn:longitude":44.3086,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Al B\u0101jirah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924503 (As Sabrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12066810: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12066810"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895082464,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al B\u0101jirah",
     "wof:parent_id":1091924503,
     "wof:placetype":"locality",

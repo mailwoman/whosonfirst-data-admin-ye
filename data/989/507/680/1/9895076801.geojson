@@ -9,6 +9,18 @@
     "geom:bbox":"43.37296,15.65131,43.37296,15.65131",
     "geom:latitude":15.65131,
     "geom:longitude":43.37296,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Wadi Qihat",
+    "gn:country_code":"YE",
+    "gn:dem":314,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12027733,
+    "gn:latitude":15.65131,
+    "gn:longitude":43.37296,
+    "gn:modification_date":"2019-02-23",
+    "gn:name":"W\u0101d\u012b Qi\u1e29\u0101\u0163",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091923827 (Bani Qa'is), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12027733: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12027733"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895076801,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"W\u0101d\u012b Qi\u1e29\u0101\u0163",
     "wof:parent_id":1091923827,
     "wof:placetype":"locality",

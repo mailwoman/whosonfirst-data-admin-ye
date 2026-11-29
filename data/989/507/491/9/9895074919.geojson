@@ -9,6 +9,18 @@
     "geom:bbox":"43.6,14.76035,43.6,14.76035",
     "geom:latitude":14.76035,
     "geom:longitude":43.6,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Maymunah",
+    "gn:country_code":"YE",
+    "gn:dem":1528,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005028,
+    "gn:latitude":14.76035,
+    "gn:longitude":43.6,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Maym\u016bnah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005028"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Maym\u016bnah",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.41221,13.22049,44.41221,13.22049",
     "geom:latitude":13.22049,
     "geom:longitude":44.41221,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Al Hurayd",
+    "gn:country_code":"YE",
+    "gn:dem":1009,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967555,
+    "gn:latitude":13.22049,
+    "gn:longitude":44.41221,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Al \u1e28urayd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967555: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967555"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073623,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al \u1e28urayd",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",

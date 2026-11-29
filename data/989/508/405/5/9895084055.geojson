@@ -9,6 +9,18 @@
     "geom:bbox":"43.90301,13.95108,43.90301,13.95108",
     "geom:latitude":13.95108,
     "geom:longitude":43.90301,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Suq ar Ramid",
+    "gn:country_code":"YE",
+    "gn:dem":1134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12098233,
+    "gn:latitude":13.95108,
+    "gn:longitude":43.90301,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"S\u016bq ar Ram\u012bd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924435 (Al Udayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12098233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12098233"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895084055,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"S\u016bq ar Ram\u012bd",
     "wof:parent_id":1091924435,
     "wof:placetype":"locality",

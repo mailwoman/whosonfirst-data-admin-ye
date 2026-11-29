@@ -9,6 +9,18 @@
     "geom:bbox":"43.5579,14.80307,43.5579,14.80307",
     "geom:latitude":14.80307,
     "geom:longitude":43.5579,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Ash Sharqi",
+    "gn:country_code":"YE",
+    "gn:dem":803,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12004793,
+    "gn:latitude":14.80307,
+    "gn:longitude":43.5579,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ash Sharq\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925309 (Bilad At Ta'am), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12004793: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12004793"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074743,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Ash Sharq\u012b",
     "wof:parent_id":1091925309,
     "wof:placetype":"locality",

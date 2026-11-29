@@ -9,6 +9,18 @@
     "geom:bbox":"44.38389,15.30057,44.38389,15.30057",
     "geom:latitude":15.30057,
     "geom:longitude":44.38389,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"An Najd",
+    "gn:country_code":"YE",
+    "gn:dem":2517,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11971336,
+    "gn:latitude":15.30057,
+    "gn:longitude":44.38389,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"An Najd",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091925875 (Sanhan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11971336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11971336"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895074468,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"An Najd",
     "wof:parent_id":1091925875,
     "wof:placetype":"locality",

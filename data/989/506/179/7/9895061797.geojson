@@ -9,6 +9,18 @@
     "geom:bbox":"43.54109,14.42421,43.54109,14.42421",
     "geom:latitude":14.42421,
     "geom:longitude":43.54109,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Al Majadir",
+    "gn:country_code":"YE",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880111,
+    "gn:latitude":14.42421,
+    "gn:longitude":43.54109,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Al Maj\u0101dir",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202517 (Bayt Al Faqiah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880111"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895061797,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Maj\u0101dir",
     "wof:parent_id":421202517,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.75391,15.96787,43.75391,15.96787",
     "geom:latitude":15.96787,
     "geom:longitude":43.75391,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"As Sawmalah",
+    "gn:country_code":"YE",
+    "gn:dem":1450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049008,
+    "gn:latitude":15.96787,
+    "gn:longitude":43.75391,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"A\u015f \u015eawmalah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091921779 (As Sudah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049008: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049008"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078392,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u015f \u015eawmalah",
     "wof:parent_id":1091921779,
     "wof:placetype":"locality",

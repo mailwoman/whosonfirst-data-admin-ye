@@ -9,6 +9,18 @@
     "geom:bbox":"43.8476,14.74175,43.8476,14.74175",
     "geom:latitude":14.74175,
     "geom:longitude":43.8476,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"At Tarhah",
+    "gn:country_code":"YE",
+    "gn:dem":1019,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12051909,
+    "gn:latitude":14.74175,
+    "gn:longitude":43.8476,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"A\u0163 \u0162ar\u1e29ah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091922337 (Jabal Ash sharq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12051909: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12051909"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079941,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"A\u0163 \u0162ar\u1e29ah",
     "wof:parent_id":1091922337,
     "wof:placetype":"locality",

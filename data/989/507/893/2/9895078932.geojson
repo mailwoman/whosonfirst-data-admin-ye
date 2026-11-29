@@ -9,6 +9,18 @@
     "geom:bbox":"43.51456,15.72663,43.51456,15.72663",
     "geom:latitude":15.72663,
     "geom:longitude":43.51456,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Al Kubayshi",
+    "gn:country_code":"YE",
+    "gn:dem":807,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12049910,
+    "gn:latitude":15.72663,
+    "gn:longitude":43.51456,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Al Kubaysh\u012b",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924089 (Mabyan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12049910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12049910"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895078932,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Al Kubaysh\u012b",
     "wof:parent_id":1091924089,
     "wof:placetype":"locality",

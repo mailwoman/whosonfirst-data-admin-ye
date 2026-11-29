@@ -9,6 +9,18 @@
     "geom:bbox":"43.52649,15.66856,43.52649,15.66856",
     "geom:latitude":15.66856,
     "geom:longitude":43.52649,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bayt al Qaryah",
+    "gn:country_code":"YE",
+    "gn:dem":743,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12050229,
+    "gn:latitude":15.66856,
+    "gn:longitude":43.52649,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Bayt al Qaryah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924177 (Najrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12050229: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12050229"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895079143,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Bayt al Qaryah",
     "wof:parent_id":1091924177,
     "wof:placetype":"locality",

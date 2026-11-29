@@ -9,6 +9,18 @@
     "geom:bbox":"44.44019,13.27676,44.44019,13.27676",
     "geom:latitude":13.27676,
     "geom:longitude":44.44019,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Akamat al Qaryah",
+    "gn:country_code":"YE",
+    "gn:dem":1352,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11967152,
+    "gn:latitude":13.27676,
+    "gn:longitude":44.44019,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Akamat al Qaryah",
+    "gn:timezone":"Asia/Aden",
     "iso:country":"YE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091924859 (Al Qabbaytah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11967152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11967152"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895073376,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795933270,
     "wof:name":"Akamat al Qaryah",
     "wof:parent_id":1091924859,
     "wof:placetype":"locality",
